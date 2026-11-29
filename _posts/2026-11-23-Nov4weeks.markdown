@@ -10,16 +10,127 @@ categories: 2026nov
 
 ===Qwen & Hermes' pick===
 
+**Pick from 2026-11-23 (Nov 4 week 2026, entries 11/23–11/28)**
+
+**Score:** 9.2/10 — direct matches on **Topological + Magnon + Theoretical + Skyrmion**. This is a personalized recommendation score, rather than a measure of paper quality or coverage across all six interests.
+
+**Title:** Chiral Skyrmionic Superconductivity from Doping a Chern Ferromagnet  
+**ID:** [DOI: 10.1103/gd1k-s125](https://journals.aps.org/prl/abstract/10.1103/gd1k-s125) · [arXiv:2604.02298](https://arxiv.org/abs/2604.02298)  
+**Authors:** Miguel Gonçalves, Kun Yang, Shi-Zeng Lin  
+**Date:** 11/24 entry in the weekly collection; published on 23 November 2026. The preprint was first submitted on 2 April 2026.  
+**Status:** Published in *Physical Review Letters* **137**, 226501 (2026). Bibliographic details and the central result are checked against the publisher's abstract; detailed reading notes below use the openly accessible preprint v1.  
+**Full text:** [HTML, preprint v1](https://arxiv.org/html/2604.02298v1)
+
+**why this pick?**
+
+My pick brings four of your interests into one microscopic mechanism: **two holes bind one magnon into a skyrmionic Cooper pair**. [Published abstract](https://journals.aps.org/prl/abstract/10.1103/gd1k-s125)
+
+With no ranking among your interests, I favor this convergence over a paper matching one topic especially closely. For a reading session, I would ask how the magnetic excitation, spin texture, and topology constrain the same composite object. Superconductivity provides a useful setting for exploring those connections, even though it is not itself one of your six keywords.
+
+**1. Keyword matching across the six interests**
+
+| Interest | How this paper connects |
+|:---|:---|
+| **Topological** | Direct: a Chern-ferromagnet parent state and chiral pairing. |
+| **Magnon** | Direct: one spin-flip excitation binds to two holes. |
+| **Phonon** | Not addressed. |
+| **Theoretical** | Direct: repulsive Kane–Mele–Hubbard model, exact diagonalization, and DMRG. |
+| **Skyrmion** | Direct: skyrmion-bipolarons characterized by noncoplanar spin chirality. |
+| **Altermagnet** | Not addressed. |
+
+Here, the topology connection concerns the electronic parent state and pairing; it is not a calculation of topological magnon bands. “Skyrmionic” describes the composite's spin chirality, without establishing a quantized classical skyrmion charge. [Preprint](https://arxiv.org/html/2604.02298v1)
+
+**2. Why this over other candidates?**
+
+| Paper | Matching interests | Assessment |
+|:---|:---|:---|
+| **Chiral skyrmionic superconductivity — this week's pick** | **Topological · Magnon · Theoretical · Skyrmion** | My preference for following four interests through one pairing mechanism. |
+| [2611.27384 — Frustration-Stabilized Hexamerons and Their Topological Magnons in Janus MXene](https://arxiv.org/abs/2611.27384) | Topological · Magnon · Theoretical; close Skyrmion connection | A near-tied alternative for magnetic excitations: metastable meron composites bind magnon modes, and a periodic array supports Chern bands. The model also explores skyrmions after tuning exchange into a different regime. |
+| [8mtx-9bv4 — Microscopic Theory of Spin Polarons in Chern Ferromagnets](https://journals.aps.org/prl/abstract/10.1103/8mtx-9bv4) | Topological · Theoretical; Magnon and Skyrmion connections | Prefer this for analytical wavefunctions: charged polarons bind spin flips and approach a large-texture skyrmion regime. I favor the selected paper's explicit pairing question for this week. |
+| [2611.33294 — Spin superfluid transport of magnons in altermagnetic insulators](https://arxiv.org/abs/2611.33294) | Magnon · Theoretical · Altermagnet | Prefer this if altermagnetism takes priority: continuum theory and LLG simulations connect anisotropic magnon dynamics with coherent spin transport. |
+| [v2yl-l6rg — Kineoelasticity and Nonreciprocal Phonons by Rashba-Induced Interfacial Spin-Lattice Coupling](https://journals.aps.org/prl/abstract/10.1103/v2yl-l6rg) | Magnon · Phonon · Theoretical | Prefer this for coupled excitations: interfacial spin–lattice coupling produces directional magnon–phonon hybridization and nonreciprocal phonon propagation. |
+| [2611.27747 — Atomistic theory of the d-wave phonon angular momentum splitter effect](https://arxiv.org/abs/2611.27747) | Phonon · Theoretical; Altermagnet analogy | Prefer this for phonon angular-momentum transport. The analogy to an altermagnetic spin splitter is explicit, but should not be counted as a direct study of altermagnetic magnons. |
+
+**Selection criterion:** I prioritize how tightly the interests connect, rather than simply counting title keywords. The hexameron paper would be my first choice for topological magnon spectra; the analytical polaron paper would be my first choice for wavefunction construction. This week's pick offers the reading question I find most compelling across your interests: how can a magnetic composite become a Cooper pair?
+
+**3. Physical insights from this paper**
+
+- **Keep the composite's constituents explicit.** The two-hole/one-magnon bound state is the central degree of freedom. Follow its charge and spin sectors together. [Fig. 2, preprint](https://arxiv.org/html/2604.02298v1)
+- **Check what band projection removes.** Higher-band processes are essential for stabilizing the pair. Compare the projected and full calculations before simplifying the mechanism. [Fig. 2, preprint](https://arxiv.org/html/2604.02298v1)
+- **Separate rotational symmetry from chirality.** The authors infer chiral $f$-wave pairing using an adiabatically connected projected state with threefold phase winding. Follow that evidence step by step. [Fig. 4, preprint](https://arxiv.org/html/2604.02298v1)
+- **Pair formation and condensation require separate reasoning.** Intermediate SOC permits mutually repelling pairs; stronger SOC favors larger clusters. Ask which regime supports a dilute fluid of pairs. [Fig. 3 and accompanying discussion, preprint](https://arxiv.org/html/2604.02298v1)
+
+These finite-system results support a microscopic pairing mechanism and a dilute-boson condensation argument. They do not establish bulk two-dimensional phase stiffness or a superconducting BdG Chern number. [Methods and discussion, preprint](https://arxiv.org/html/2604.02298v1)
+
+**Questions to explore while reading — my interpretation**
+
+What observation would distinguish a bound magnon inside a Cooper pair from pairing mediated by exchanged spin fluctuations? How would additional spin flips change the composite? Could phonons tune the balance between pair formation and clustering? Could a comparable mechanism survive in an altermagnet, with its different magnetic symmetry? These are proposed reading questions connecting your interests, beyond the results established here.
+
+**TL;DR**
+
+> My pick connects **Topology × Magnons × Theory × Skyrmionic composites** through a microscopic pairing mechanism. [Read the published abstract](https://journals.aps.org/prl/abstract/10.1103/gd1k-s125) or [the full preprint](https://arxiv.org/html/2604.02298v1).
 
 
 
 ===This week's pick===
+
+Score : 25335
+
+**[2611.34225v1](https://arxiv.org/abs/2611.34225)** Hidden f-wave TIVC and Quantum Phase Transitions in Metallic States of Twisted Bilayer Graphene (arXiv)
+
+Score : 22348
+
+**[2611.26741v1](https://arxiv.org/abs/2611.26741)** Emergent Long-Range Entanglement in the XXZ Quantum Spin Chain with Competing Orders (arXiv)
+
+Score : 22026
+
+**[2611.27140v1](https://arxiv.org/abs/2611.27140)** Physical Learning for Autonomous Tuning of Spin Qubits in Electrostatically Defined Quantum Dots (arXiv)
+
+
+Score : 21884
+
+**[2611.33328v1](https://arxiv.org/abs/2611.33328)** Chiral Domain-Wall Modes in Topological Adaptive Quantum Dynamics (arXiv)
+
+Score : 21613
+
+**[2611.34004v1](https://arxiv.org/abs/2611.34004)** Discrete truncated Wigner approximation of the quantum phase transition in the transverse-field Ising model (arXiv)
+
+Score : 21511
+
+**[2611.34116v1](https://arxiv.org/abs/2611.34116)** Tunable quantum metric driven nonlinear valley Hall effect in the PT-symmetric sliding antiferroelectric MoS$_2$ (arXiv)
+
+
+Score : 20606
+
+**[2611.34880v1](https://arxiv.org/abs/2611.34880)** Spin Loop Currents and Bulk-Edge Structure in Correlated Topological States of WSe$_2$/MoTe$_2$ Bilayers (arXiv)
+
+Score : 18258
+
+**[s41567-026-03456-4](https://www.nature.com/articles/s41567-026-03456-4)** Rich quantum phase diagram revealed in semimetallic rhombohedral graphene (Nature Physics)
+
+Score : 18033
+
+**[8n3w-h2t1](http://link.aps.org/doi/10.1103/8n3w-h2t1)** Systematic Magnetic Structure Generation Based on Oriented Spin Space Groups: Formulation, Applications, and High-Throughput First-Principles Calculations (PRX)
+
+Score : 16785
+
+**[2611.26725v1](https://arxiv.org/abs/2611.26725)** Impact of spin fluctuations on spectral functions and transport in a model altermagnet (arXiv)
 
 
 
 <details id="myDetails">
   <summary> Unfold/Fold </summary>
   {% capture markdowncontent %}
+
+
+
+---
+11/28
+
+
+1. **[s41467-026-79640-0](https://www.nature.com/articles/s41467-026-79640-0)** EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture (Nature Communications)
+
+1. **[s42005-026-02942-8](https://www.nature.com/articles/s42005-026-02942-8)** Unveiling persistent charge density wave order near the pseudogap boundary in superconducting calcium doped YBa<sub>2</sub>Cu<sub>3</sub>O<sub>y</sub> (Communications Physics)
 
 
 
@@ -152,7 +263,6 @@ categories: 2026nov
 
 1. **[2611.34076v1](https://arxiv.org/abs/2611.34076)** Quantum Geometric Origin of N\'eel-Order-Driven Magneto-Optical Response in MnTe (arXiv)
 
-1. **[2611.34116v1](https://arxiv.org/abs/2611.34116)** Tunable quantum metric driven nonlinear valley Hall effect in the PT-symmetric sliding antiferroelectric MoS$_2$ (arXiv)
 
 1. **[2611.34118v1](https://arxiv.org/abs/2611.34118)** Quantum Metric Connects Bond Delocalization to Phonon Softening (arXiv)
 
@@ -162,7 +272,6 @@ categories: 2026nov
 
 1. **[2611.34204v1](https://arxiv.org/abs/2611.34204)** Quantum-centric assessment of saturated ferromagnetism beyond the flat-band limit (arXiv)
 
-1. **[2611.34225v1](https://arxiv.org/abs/2611.34225)** Hidden f-wave TIVC and Quantum Phase Transitions in Metallic States of Twisted Bilayer Graphene (arXiv)
 
 1. **[2611.34244v1](https://arxiv.org/abs/2611.34244)** Patterns and correlations in time-reversal symmetry breaking (arXiv)
 
@@ -210,7 +319,6 @@ categories: 2026nov
 
 1. **[2611.34853v1](https://arxiv.org/abs/2611.34853)** Monotonic probes of asymmetry and robustness of the quantum Mpemba effect (arXiv)
 
-1. **[2611.34880v1](https://arxiv.org/abs/2611.34880)** Spin Loop Currents and Bulk-Edge Structure in Correlated Topological States of WSe$_2$/MoTe$_2$ Bilayers (arXiv)
 
 1. **[2611.34900v1](https://arxiv.org/abs/2611.34900)** Brightening spin- and parity-forbidden interlayer excitons through rhombohedral stacking (arXiv)
 
@@ -222,7 +330,6 @@ categories: 2026nov
 
 1. **[2611.33283v1](https://arxiv.org/abs/2611.33283)** Energy plateau cascades from complex-time local quenches in thermal two-dimensional CFTs (arXiv)
 
-1. **[2611.33328v1](https://arxiv.org/abs/2611.33328)** Chiral Domain-Wall Modes in Topological Adaptive Quantum Dynamics (arXiv)
 
 1. **[2611.33360v1](https://arxiv.org/abs/2611.33360)** Nitrogen-Vacancy Nuclear Magnetic Resonance Spectroscopy of $^{15}$N Spins in Potassium Nitrite Solution (arXiv)
 
@@ -234,7 +341,6 @@ categories: 2026nov
 
 1. **[2611.33987v1](https://arxiv.org/abs/2611.33987)** Unified preparation of exact and asymptotic quantum many-body scars from Dicke states (arXiv)
 
-1. **[2611.34004v1](https://arxiv.org/abs/2611.34004)** Discrete truncated Wigner approximation of the quantum phase transition in the transverse-field Ising model (arXiv)
 
 1. **[2611.34033v1](https://arxiv.org/abs/2611.34033)** On the level lines of bilayer potentials with a finite number of harmonics (arXiv)
 
@@ -256,7 +362,6 @@ categories: 2026nov
 
 1. **[s42005-026-02971-3](https://www.nature.com/articles/s42005-026-02971-3)** High-dimensional polarization encoding with random higher-order Poincaré-sphere beams for robust optical communication (Communications Physics)
 
-1. **[s41567-026-03456-4](https://www.nature.com/articles/s41567-026-03456-4)** Rich quantum phase diagram revealed in semimetallic rhombohedral graphene (Nature Physics)
 
 1. **[s42005-026-02958-0](https://www.nature.com/articles/s42005-026-02958-0)** Multiplexed double-transmon coupler scheme in a scalable superconducting quantum processor (Communications Physics)
 
@@ -309,7 +414,6 @@ categories: 2026nov
 
 1. **[d83k-923y](http://link.aps.org/doi/10.1103/d83k-923y)** Giant Room-Temperature Magnetoelectric Coupling Effect in Nanocomposite Thin Films via Strain-Sensitive Polarization (PRL)
 
-1. **[8n3w-h2t1](http://link.aps.org/doi/10.1103/8n3w-h2t1)** Systematic Magnetic Structure Generation Based on Oriented Spin Space Groups: Formulation, Applications, and High-Throughput First-Principles Calculations (PRX)
 
 1. **[8ftb-swx9](http://link.aps.org/doi/10.1103/8ftb-swx9)** Symmetry-Guided Prediction of Magnetic-Ordered Ground States (PRX)
 
@@ -338,9 +442,7 @@ categories: 2026nov
 
 1. **[2611.26714v1](https://arxiv.org/abs/2611.26714)** Free-Space Excitation of Frozen Waves and Topological Edge States in Graphene at a Time Interface (arXiv)
 
-1. **[2611.26725v1](https://arxiv.org/abs/2611.26725)** Impact of spin fluctuations on spectral functions and transport in a model altermagnet (arXiv)
 
-1. **[2611.26741v1](https://arxiv.org/abs/2611.26741)** Emergent Long-Range Entanglement in the XXZ Quantum Spin Chain with Competing Orders (arXiv)
 
 1. **[2611.26788v1](https://arxiv.org/abs/2611.26788)** Prediction of lattice thermal conductivity of half-Heusler compounds by machine learning and transfer-function calibration (arXiv)
 
@@ -448,7 +550,6 @@ categories: 2026nov
 
 1. **[2611.27019v1](https://arxiv.org/abs/2611.27019)** Augmenting Quantum Neural Networks with Contractive Layers (arXiv)
 
-1. **[2611.27140v1](https://arxiv.org/abs/2611.27140)** Physical Learning for Autonomous Tuning of Spin Qubits in Electrostatically Defined Quantum Dots (arXiv)
 
 1. **[2611.27378v1](https://arxiv.org/abs/2611.27378)** Pairing and modular: Generalized electrons and quasiholes inside the $\boxtimes$ of topological orders (arXiv)
 
