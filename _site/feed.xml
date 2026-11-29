@@ -6,8 +6,8 @@
 </description>
     <link>http://jinhong-park.github.io/</link>
     <atom:link href="http://jinhong-park.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 29 Nov 2026 10:16:35 +0900</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 10:16:35 +0900</lastBuildDate>
+    <pubDate>Sun, 29 Nov 2026 10:25:15 +0900</pubDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:25:15 +0900</lastBuildDate>
     <generator>Jekyll v4.4.1</generator>
     
       <item>
@@ -107,11 +107,6 @@
       &lt;td style=&quot;text-align: left&quot;&gt;&lt;a href=&quot;https://arxiv.org/abs/2611.33294&quot;&gt;2611.33294 — Spin superfluid transport of magnons in altermagnetic insulators&lt;/a&gt;&lt;/td&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;Magnon · Theoretical · Altermagnet&lt;/td&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;Prefer this if altermagnetism takes priority: continuum theory and LLG simulations connect anisotropic magnon dynamics with coherent spin transport.&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;&lt;a href=&quot;https://journals.aps.org/prl/abstract/10.1103/v2yl-l6rg&quot;&gt;v2yl-l6rg — Kineoelasticity and Nonreciprocal Phonons by Rashba-Induced Interfacial Spin-Lattice Coupling&lt;/a&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;Magnon · Phonon · Theoretical&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;Prefer this for coupled excitations: interfacial spin–lattice coupling produces directional magnon–phonon hybridization and nonreciprocal phonon propagation.&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;&lt;a href=&quot;https://arxiv.org/abs/2611.27747&quot;&gt;2611.27747 — Atomistic theory of the d-wave phonon angular momentum splitter effect&lt;/a&gt;&lt;/td&gt;
