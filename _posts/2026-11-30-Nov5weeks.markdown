@@ -10,17 +10,145 @@ categories: 2026nov
 
 ===Qwen & Hermes' pick===
 
+**Pick from 2026-11-30 (Nov 5 week 2026, entries 11/30–12/05)**
+
+**Score:** 9.0/10 — my personalized fit assessment: **Topological + Magnon + Theoretical**, with a close **Altermagnet** connection. This score expresses reading preference, rather than paper quality or coverage of all six interests.
+
+**Title:** Enhancement of magnon-mediated nodal topological superconductivity in antialtermagnets  
+**ID:** [arXiv:2612.00165v1](https://arxiv.org/abs/2612.00165v1)  
+**Authors:** Kristian Mæland, Björn Trauzettel  
+**Date:** 12/02 collection entry; submitted 30 November 2026.  
+**Status:** Preprint v1 ([arXiv record](https://arxiv.org/abs/2612.00165)).  
+**Full text:** [HTML, preprint v1](https://arxiv.org/html/2612.00165v1)
+
+**why this pick?**
+
+I would spend this week's reading session on the connection between magnetic symmetry, pairing, and topology. With no priority specified among your interests, this is my strongest overall choice for following several of them through one mechanism. Superconductivity supplies the setting; my reason for choosing it is the opportunity to connect your magnetic and topological interests.
+
+**1. Keyword matching across the six interests**
+
+| Interest | How this paper connects |
+|:---|:---|
+| **Topological** | Direct: superconducting nodes and Majorana edge bands. |
+| **Magnon** | Direct: pairing through magnon exchange. |
+| **Phonon** | Not addressed. |
+| **Theoretical** | Direct: spin-wave theory, BCS pairing, winding numbers. |
+| **Skyrmion** | Not addressed. |
+| **Altermagnet** | Closely related: an antialtermagnet. |
+
+The model has noncollinear order and odd-parity spin splitting; conventional altermagnets have collinear order and even-parity splitting. Here topology concerns superconductivity, rather than magnon Chern bands. [Secs. I–III and VII](https://arxiv.org/html/2612.00165v1)
+
+**2. Why this over other candidates?**
+
+| Paper | Matching interests | Assessment |
+|:---|:---|:---|
+| **2612.00165 — this week's pick** | **Topological · Magnon · Theoretical; Altermagnet connection** | My overall preference for connecting the interests. |
+| [61pk-p3vr — Topological magnonic black-white hole crystal](https://journals.aps.org/prresearch/accepted/10.1103/61pk-p3vr) | Topological · Magnon · Theoretical | The closest alternative. A current-controlled antiferromagnetic magnon crystal undergoes a Zak-phase transition with hybrid magnon–antimagnon edge states. I would choose this first for magnon band topology itself. |
+| [9vy6-cs4t — Topologically Protected Surface Altermagnetism on Antiferromagnets](https://arxiv.org/abs/2602.10108) | Topological · Altermagnet · Theoretical | Surface symmetry and electronic topology protect an altermagnetic spin spectral density. I would choose this first if conventional altermagnetism takes priority. The linked preprint identifies the DOI listed in your collection. |
+| [2612.04511 — Two-dimensional coherent spectroscopy for nonlinear magnetophononic dynamics](https://arxiv.org/abs/2612.04511) | Phonon · Theoretical; magnetic excitations | The strongest spin–lattice alternative: nonlinear spectroscopy resolves hybrid excitations. Its CuGeO$_3$ example involves triplons, so I would keep this connection distinct from ordinary magnon bands. |
+| [2611.36781 — Topologically compensated polar skyrmions in twisted oxide membranes](https://arxiv.org/abs/2611.36781) | Topological · Skyrmion; atomistic modeling | A strong texture-focused alternative combining microscopy and modeling. These are electric-polarization skyrmions; I favor the selected paper for your magnetic-excitation interests. |
+| [2611.35784 — Inverse Design of Topological Interface and Corner States in Two-Dimensional Phononic Crystals via Deep Learning](https://arxiv.org/abs/2611.35784) | Topological · Phonon; computational design | A strong option for elastic-wave topology, with experimentally validated interface and corner states. I favor the selected paper's microscopic magnetic question for this week. |
+
+**Selection criterion:** I prioritize a connected physical question over the number of matching words. The first two alternatives are close competitors. My choice assumes that exploring the intersection of your interests is more useful this week than concentrating on either magnon bands or conventional altermagnets alone.
+
+**3. Physical insights from this paper**
+
+- **Track the pairing process.** Single-magnon exchange suffices here. Follow the interaction into the gap equation. [Secs. IV–V](https://arxiv.org/html/2612.00165v1)
+- **Compare Fermi surfaces.** Brillouin-zone boundary crossings enhance pairing. Inspect Fig. 6 before interpreting absolute temperatures. [Sec. V](https://arxiv.org/html/2612.00165v1)
+- **Keep the basis explicit.** Band-basis $p_y$ and time-reversal-adapted $d_{xy}$ descriptions coexist with singlet–triplet mixing. [Secs. V–VI](https://arxiv.org/html/2612.00165v1)
+- **Connect bulk and boundary.** Compare winding numbers with ribbon edge spectra. [Figs. 7–9](https://arxiv.org/html/2612.00165v1)
+
+BCS temperature estimates assume weak coupling; ribbon spectra use representative intersublattice singlet pairing and enlarged gaps. [Secs. V and VII](https://arxiv.org/html/2612.00165v1)
+
+**Questions to explore while reading — my interpretation**
+
+Which symmetry change would most alter the pairing mechanism in a conventional altermagnet? What would adding phonons change about the competition between pairing channels? Could a skyrmion texture offer another way to control the boundary spectrum? These are proposed extensions connecting your interests, beyond the results established here.
+
+**TL;DR**
+
+> My pick for connecting **Topology × Magnons × Theory**, with an **antialtermagnetic** connection to your altermagnet interest. [Read the full preprint](https://arxiv.org/html/2612.00165v1).
+
+
 
 
 ===This week's pick===
 
+Score : 35152
 
+
+**[2612.02086v1](https://arxiv.org/abs/2612.02086)** Gravitational angular response of a spin and topological matter through quantum optics and the magnetic field (arXiv)
+
+
+Score : 21919
+
+**[2612.05902v1](https://arxiv.org/abs/2612.05902)** Edge Fluctuations in Quantum Spin Chains (arXiv)
+
+
+Score : 20561
+
+**[2612.00151v1](https://arxiv.org/abs/2612.00151)** Thermal quantum criticality of the Ising model in two spatial dimensions (arXiv)
+
+
+Score : 18519
+
+**[2612.06307v1](https://arxiv.org/abs/2612.06307)** Quantum Geometric Bounds in Topological Matter from Calibrated Geometry (arXiv)
+
+Score : 18379
+
+**[2612.00705v1](https://arxiv.org/abs/2612.00705)** Interatomic Spin-Orbit Coupling Controls Floquet Spin Splitting and Multiple Topological Transitions (arXiv)
 
 
 
 <details id="myDetails">
   <summary> Unfold/Fold </summary>
   {% capture markdowncontent %}
+
+
+
+
+---
+12/05
+
+
+1. **[s41467-026-79842-6](https://www.nature.com/articles/s41467-026-79842-6)** Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems (Nature Communications)
+
+
+1. **[s41567-026-03546-3](https://www.nature.com/articles/s41567-026-03546-3)** Quantum skyrmion topology outlives entanglement (Nature Physics)
+
+1. **[s41567-026-03498-8](https://www.nature.com/articles/s41567-026-03498-8)** Local spectroscopy of loop current order in a kagome metal (Nature Physics)
+
+1. **[s41563-026-02807-z](https://www.nature.com/articles/s41563-026-02807-z)** Quantum entanglement in two-dimensional materials (Nature Materials)
+
+1. **[s41563-026-02805-1](https://www.nature.com/articles/s41563-026-02805-1)** Room-temperature quantum entanglement in a van der Waals material (Nature Materials)
+
+1. **[s41586-026-11503-6](https://www.nature.com/articles/s41586-026-11503-6)** Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor (Nature)
+
+1. **[8jyg-m72v](http://link.aps.org/doi/10.1103/8jyg-m72v)** Quantum Energetic Advantage before Computational Advantage in Boson Sampling (PRL)
+
+1. **[w2f2-syng](http://link.aps.org/doi/10.1103/w2f2-syng)** Sound Propagation in Striped Supersolid Gases at Zero Temperature (PRL)
+
+1. **[qtf9-lpgg](http://link.aps.org/doi/10.1103/qtf9-lpgg)** Exceedingly Large In-Plane Critical Field of Finite-Momentum Pairing State in Bulk Superlattices (PRL)
+
+1. **[6mmg-k9yp](http://link.aps.org/doi/10.1103/6mmg-k9yp)** Optical Conductivity Signatures of Strong Correlations and Multiband Electronic Structure in Infinite-Layer Nickelates (PRL)
+
+1. **[k23n-yfdc](http://link.aps.org/doi/10.1103/k23n-yfdc)** In-Plane Orbital Magnetization with Layer Hybridization (PRL)
+
+1. **[lc2c-ydvj](http://link.aps.org/doi/10.1103/lc2c-ydvj)** Robust Probes of the Anyonic Time-Domain Exchange Phase despite Its Splitting (PRL)
+
+1. **[n961-7qx3](http://link.aps.org/doi/10.1103/n961-7qx3)** Quantum Anomalous Hall Metals with Interface-Governed Plateau Hierarchy (PRL)
+
+1. **[hmzs-tcqj](http://link.aps.org/doi/10.1103/hmzs-tcqj)** How Governing Equations Shape the Wave Scattering at Temporal Interfaces (PRL)
+
+1. **[9vy6-cs4t](http://link.aps.org/doi/10.1103/9vy6-cs4t)** Topologically Protected Surface Altermagnetism on Antiferromagnets (PRL)
+
+1. **[wn1p-v6jt](http://link.aps.org/doi/10.1103/wn1p-v6jt)** Electrically and Optically Induced Fractional Hybrid-Layer Generalized Wigner Crystals in Moiré Heterostructures (PRL)
+
+1. **[vlh4-qgrz](http://link.aps.org/doi/10.1103/vlh4-qgrz)** Optical Switching of Two-Dimensional Charge-Density-Wave Chirality (PRX)
+
+1. **[qbmw-c2pg](http://link.aps.org/doi/10.1103/qbmw-c2pg)** Spectrally Selective Dynamic Thermal Emission via Optical Phase Engineering (PRX)
+
+
+
 
 
 
@@ -152,7 +280,6 @@ categories: 2026nov
 
 1. **[2612.05900v1](https://arxiv.org/abs/2612.05900)** Dimensional and compositional control of coherent transport in direct-bandgap GeSn (arXiv)
 
-1. **[2612.05902v1](https://arxiv.org/abs/2612.05902)** Edge Fluctuations in Quantum Spin Chains (arXiv)
 
 1. **[2612.05943v1](https://arxiv.org/abs/2612.05943)** Modeling and design of rotation sensors based on Sagnac interference in graphene (arXiv)
 
@@ -176,7 +303,6 @@ categories: 2026nov
 
 1. **[2612.06242v1](https://arxiv.org/abs/2612.06242)** Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids (arXiv)
 
-1. **[2612.06307v1](https://arxiv.org/abs/2612.06307)** Quantum Geometric Bounds in Topological Matter from Calibrated Geometry (arXiv)
 
 1. **[2611.39668v1](https://arxiv.org/abs/2611.39668)** A two-number rule for spin squeezing in imperfect atom arrays (arXiv)
 
@@ -486,7 +612,6 @@ categories: 2026nov
 
 1. **[2612.00133v1](https://arxiv.org/abs/2612.00133)** Luttinger relation in charge-$4e$ superconductors at weak and strong coupling (arXiv)
 
-1. **[2612.00151v1](https://arxiv.org/abs/2612.00151)** Thermal quantum criticality of the Ising model in two spatial dimensions (arXiv)
 
 1. **[2612.00162v1](https://arxiv.org/abs/2612.00162)** Irreversibility of Learning: Monotonicity Theorems for Universal Quantities under Measurement-Induced RG flow (arXiv)
 
@@ -514,7 +639,6 @@ categories: 2026nov
 
 1. **[2612.00635v1](https://arxiv.org/abs/2612.00635)** Orbital contribution to the inverse Faraday effect of metals from the modern theory of orbital magnetization (arXiv)
 
-1. **[2612.00705v1](https://arxiv.org/abs/2612.00705)** Interatomic Spin-Orbit Coupling Controls Floquet Spin Splitting and Multiple Topological Transitions (arXiv)
 
 1. **[2612.00718v1](https://arxiv.org/abs/2612.00718)** Direct interferometric measurement of a quantized rank-3 many-body twist invariant across a magnetization-plateau transition (arXiv)
 
@@ -580,7 +704,6 @@ categories: 2026nov
 
 1. **[2612.02067v1](https://arxiv.org/abs/2612.02067)** Paramagnon-induced triplet superconductivity in three- and two-dimensional Fermi liquids: self-energy suppression of the pairing scale (arXiv)
 
-1. **[2612.02086v1](https://arxiv.org/abs/2612.02086)** Gravitational angular response of a spin and topological matter through quantum optics and the magnetic field (arXiv)
 
 1. **[2612.02092v1](https://arxiv.org/abs/2612.02092)** Surface-Bulk Topology of Bloch Points (arXiv)
 
