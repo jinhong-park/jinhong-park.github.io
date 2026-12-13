@@ -248,6 +248,12 @@
         /* 명시적으로 조절할 때만 원의 테두리가 입력을 받습니다. */
         #clock svg, #clock circle { pointer-events: none; cursor: default; }
         #clock { margin: 22px 0 30px; }
+        #clock, #clock * {
+            -webkit-user-select: none;
+            user-select: none;
+            -webkit-touch-callout: none;
+            -webkit-user-drag: none;
+        }
         #clock svg { overflow: visible; }
         #clock .bg-circle, #clock .progress-circle { stroke-width: 70; }
         #clock .timer-hit-ring { stroke: transparent; stroke-width: 70; }
@@ -697,6 +703,11 @@ It took: <br>
         const timerPresetButtons = document.querySelectorAll('[data-timer-minutes]');
         const focusStartBtn = document.getElementById('focus-start-btn');
         const focusStatus = document.getElementById('focus-status');
+
+        // 타이머 안에서만 텍스트 선택과 브라우저 기본 드래그를 막습니다.
+        ['selectstart', 'dragstart', 'contextmenu'].forEach(type => {
+            clock.addEventListener(type, event => event.preventDefault());
+        });
 
         const radius = 140;
         const circumference = 2 * Math.PI * radius;
