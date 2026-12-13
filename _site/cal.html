@@ -152,7 +152,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            touch-action: none; /* 브라우저 기본 터치 액션 비활성화 */
+            touch-action: pan-y pinch-zoom; /* 기본 동작은 세로 스크롤 */
         }
         /* 시계 배경 및 SVG 설정 */
         svg {
@@ -244,6 +244,19 @@
             #writing-mindset { padding: 19px; }
             #mindset-message { font-size: 1.15rem; }
         }
+
+        /* 명시적으로 조절할 때만 원의 테두리가 입력을 받습니다. */
+        #clock svg, #clock circle { pointer-events: none; cursor: default; }
+        #clock .timer-hit-ring { stroke: transparent; stroke-width: 24; }
+        #clock.is-adjusting svg { touch-action: none; }
+        #clock.is-adjusting .timer-hit-ring { pointer-events: stroke; touch-action: none; cursor: grab; }
+        #clock.is-adjusting .bg-circle { stroke: #c6d5ca; }
+        .controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: calc(100% - 24px); }
+        #adjust-time-btn { padding: 10px 16px; border: 1px solid #c7ceca; background: #fff; color: #536359; font-size: 0.9rem; }
+        #adjust-time-btn[aria-pressed="true"] { background: #e4ede6; border-color: #8caa95; }
+        #adjust-time-btn:disabled { background: #eee; color: #888; cursor: default; }
+        #adjust-time-btn:focus-visible { outline: 3px solid #8da997; outline-offset: 3px; }
+        #timer-hint { max-width: 400px; margin: 0 16px 12px; color: #727b75; text-align: center; font-size: 0.82rem; }
     </style>
 </head>
 <body>
@@ -340,6 +353,7 @@ It took: <br>
         <svg width="300" height="300">
             <circle class="bg-circle" cx="150" cy="150" r="140"></circle>
             <circle class="progress-circle" id="progress" cx="150" cy="150" r="140"></circle>
+            <circle class="timer-hit-ring" id="timer-hit-ring" cx="150" cy="150" r="140" aria-hidden="true"></circle>
         </svg>
         <div class="time-display" id="time-text">00:00</div>
     </div>
@@ -347,8 +361,9 @@ It took: <br>
     <div class="controls">
         <button id="start-btn">시작</button>
         <button id="reset-btn" style="background-color: #666;">초기화</button>
+        <button id="adjust-time-btn" type="button" aria-pressed="false" aria-controls="clock" aria-describedby="timer-hint">시간 조절</button>
     </div>
-  <!--  <p>원형 테두리를 마우스로 돌려 시간을 설정하세요!</p>-->
+    <p id="timer-hint">시간을 바꾸려면 ‘시간 조절’을 눌러주세요.</p>
 
   
 	
@@ -661,6 +676,9 @@ It took: <br>
         const startBtn = document.getElementById('start-btn');
         const resetBtn = document.getElementById('reset-btn');
         const clock = document.getElementById('clock');
+        const timerHitRing = document.getElementById('timer-hit-ring');
+        const adjustTimeBtn = document.getElementById('adjust-time-btn');
+        const timerHint = document.getElementById('timer-hint');
         const focusStartBtn = document.getElementById('focus-start-btn');
         const focusStatus = document.getElementById('focus-status');
 
@@ -669,18 +687,78 @@ It took: <br>
         let totalSeconds = 0;
         let timerInterval = null;
         let isDragging = false;
+        let isAdjusting = false;
+        let activePointerId = null;
+        let dragOrigin = null;
 
         // 초기화
         progressCircle.style.strokeDasharray = circumference;
         updateDisplay(0);
 
-        // 마우스 이벤트: 시간 설정
-        clock.addEventListener('mousedown', () => isDragging = true);
-        window.addEventListener('mouseup', () => isDragging = false);
-        window.addEventListener('mousemove', handleSetTime);
+        function stopTimerDrag() {
+            const pointerId = activePointerId;
+            activePointerId = null;
+            dragOrigin = null;
+            isDragging = false;
+            if (pointerId !== null && timerHitRing.hasPointerCapture(pointerId)) {
+                timerHitRing.releasePointerCapture(pointerId);
+            }
+        }
+
+        function updateAdjustmentState() {
+            if (timerInterval && isAdjusting) {
+                isAdjusting = false;
+                stopTimerDrag();
+            }
+            clock.classList.toggle('is-adjusting', isAdjusting);
+            adjustTimeBtn.disabled = Boolean(timerInterval);
+            adjustTimeBtn.setAttribute('aria-pressed', String(isAdjusting));
+            adjustTimeBtn.textContent = isAdjusting ? '조절 완료' : '시간 조절';
+            const hint = timerInterval ? '타이머 실행 중에는 시간이 잠겨 있어요.'
+                : isAdjusting ? '원 테두리를 잡고 돌리세요. 손을 떼면 다시 잠겨요.'
+                : '시간을 바꾸려면 ‘시간 조절’을 눌러주세요.';
+            if (timerHint.textContent !== hint) timerHint.textContent = hint;
+        }
+
+        adjustTimeBtn.addEventListener('click', () => {
+            if (timerInterval) return;
+            isAdjusting = !isAdjusting;
+            if (!isAdjusting) stopTimerDrag();
+            updateAdjustmentState();
+        });
+
+        timerHitRing.addEventListener('pointerdown', event => {
+            if (!isAdjusting || timerInterval || !event.isPrimary || event.button !== 0 || activePointerId !== null) return;
+            activePointerId = event.pointerId;
+            dragOrigin = { x: event.clientX, y: event.clientY };
+            timerHitRing.setPointerCapture(event.pointerId);
+            event.preventDefault();
+        });
+        timerHitRing.addEventListener('pointermove', event => {
+            if (event.pointerId !== activePointerId || !dragOrigin) return;
+            if (!isDragging && Math.hypot(event.clientX - dragOrigin.x, event.clientY - dragOrigin.y) < 8) return;
+            isDragging = true;
+            handleSetTime(event);
+        });
+        ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(type => {
+            timerHitRing.addEventListener(type, event => {
+                if (event.pointerId !== activePointerId) return;
+                stopTimerDrag();
+                isAdjusting = false;
+                updateAdjustmentState();
+            });
+        });
+
+        // 조절 중에도 테두리 밖에서 시작한 동작은 화면 스크롤로 둡니다.
+        document.addEventListener('pointerdown', event => {
+            if (!isAdjusting || event.target === timerHitRing || adjustTimeBtn.contains(event.target)) return;
+            isAdjusting = false;
+            stopTimerDrag();
+            updateAdjustmentState();
+        });
 
         function handleSetTime(e) {
-            if (!isDragging || timerInterval) return;
+            if (!isAdjusting || !isDragging || timerInterval) return;
 
             const rect = clock.getBoundingClientRect();
             const centerX = rect.left + rect.width / 2;
@@ -715,6 +793,7 @@ It took: <br>
                 : totalSeconds > 0 ? '설정한 시간을 그대로 이어갈 수 있어.'
                 : '초고는 메모처럼 써도 괜찮아. 다듬는 건 나중에.';
             if (focusStatus.textContent !== message) focusStatus.textContent = message;
+            updateAdjustmentState();
         }
 
         focusStartBtn.addEventListener('click', () => {
@@ -755,35 +834,12 @@ It took: <br>
             clearInterval(timerInterval);
             timerInterval = null;
             totalSeconds = 0;
+            isAdjusting = false;
+            stopTimerDrag();
             updateDisplay(0);
             startBtn.innerText = '시작';
         });
      
-
-     // 기존 마우스 이벤트 유지
-clock.addEventListener('mousedown', () => isDragging = true);
-window.addEventListener('mouseup', () => isDragging = false);
-window.addEventListener('mousemove', handleSetTime);
-
-// --- 터치 이벤트 추가 ---
-clock.addEventListener('touchstart', (e) => {
-    isDragging = true;
-    // 터치 시 화면 스크롤 방지
-    e.preventDefault(); 
-}, { passive: false });
-
-window.addEventListener('touchend', () => isDragging = false);
-
-window.addEventListener('touchmove', (e) => {
-    if (isDragging) {
-        // 터치 지점 좌표 전달
-        handleSetTime(e.touches[0]);
-        // 드래그 중 화면 스크롤 방지
-        e.preventDefault();
-    }
-}, { passive: false });
-
-
 
 // --- 글쓰기 종류에 맞는 짧은 안내 ---
 (function () {
