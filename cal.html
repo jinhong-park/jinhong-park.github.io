@@ -247,7 +247,9 @@
 
         /* 명시적으로 조절할 때만 원의 테두리가 입력을 받습니다. */
         #clock svg, #clock circle { pointer-events: none; cursor: default; }
-        #clock .timer-hit-ring { stroke: transparent; stroke-width: 24; }
+        #clock svg { overflow: visible; }
+        #clock .bg-circle, #clock .progress-circle { stroke-width: 30; }
+        #clock .timer-hit-ring { stroke: transparent; stroke-width: 30; }
         #clock.is-adjusting svg { touch-action: none; }
         #clock.is-adjusting .timer-hit-ring { pointer-events: stroke; touch-action: none; cursor: grab; }
         #clock.is-adjusting .bg-circle { stroke: #c6d5ca; }
@@ -257,6 +259,12 @@
         #adjust-time-btn:disabled { background: #eee; color: #888; cursor: default; }
         #adjust-time-btn:focus-visible { outline: 3px solid #8da997; outline-offset: 3px; }
         #timer-hint { max-width: 400px; margin: 0 16px 12px; color: #727b75; text-align: center; font-size: 0.82rem; }
+
+        .timer-presets { display: flex; justify-content: center; gap: 8px; margin: 10px 0 4px; }
+        .timer-presets button { min-width: 80px; min-height: 44px; margin: 0; padding: 8px 18px; border: 1px solid #c7ceca; border-radius: 22px; background: #fff; color: #536359; font-size: 1rem; }
+        .timer-presets button:hover { background: #e4ede6; }
+        .timer-presets button:disabled { background: #eee; color: #888; cursor: default; }
+        .timer-presets button:focus-visible { outline: 3px solid #8da997; outline-offset: 3px; }
     </style>
 </head>
 <body>
@@ -358,12 +366,18 @@ It took: <br>
         <div class="time-display" id="time-text">00:00</div>
     </div>
 
+    <div class="timer-presets" role="group" aria-label="타이머 시간 바로 선택">
+        <button type="button" data-timer-minutes="15">15분</button>
+        <button type="button" data-timer-minutes="25">25분</button>
+        <button type="button" data-timer-minutes="50">50분</button>
+    </div>
+
     <div class="controls">
         <button id="start-btn">시작</button>
         <button id="reset-btn" style="background-color: #666;">초기화</button>
         <button id="adjust-time-btn" type="button" aria-pressed="false" aria-controls="clock" aria-describedby="timer-hint">시간 조절</button>
     </div>
-    <p id="timer-hint">시간을 바꾸려면 ‘시간 조절’을 눌러주세요.</p>
+    <p id="timer-hint">버튼으로 시간을 고르거나 ‘시간 조절’을 눌러주세요.</p>
 
   
 	
@@ -679,6 +693,7 @@ It took: <br>
         const timerHitRing = document.getElementById('timer-hit-ring');
         const adjustTimeBtn = document.getElementById('adjust-time-btn');
         const timerHint = document.getElementById('timer-hint');
+        const timerPresetButtons = document.querySelectorAll('[data-timer-minutes]');
         const focusStartBtn = document.getElementById('focus-start-btn');
         const focusStatus = document.getElementById('focus-status');
 
@@ -712,11 +727,12 @@ It took: <br>
             }
             clock.classList.toggle('is-adjusting', isAdjusting);
             adjustTimeBtn.disabled = Boolean(timerInterval);
+            timerPresetButtons.forEach(button => { button.disabled = Boolean(timerInterval); });
             adjustTimeBtn.setAttribute('aria-pressed', String(isAdjusting));
             adjustTimeBtn.textContent = isAdjusting ? '조절 완료' : '시간 조절';
             const hint = timerInterval ? '타이머 실행 중에는 시간이 잠겨 있어요.'
                 : isAdjusting ? '원 테두리를 잡고 돌리세요. 손을 떼면 다시 잠겨요.'
-                : '시간을 바꾸려면 ‘시간 조절’을 눌러주세요.';
+                : '버튼으로 시간을 고르거나 ‘시간 조절’을 눌러주세요.';
             if (timerHint.textContent !== hint) timerHint.textContent = hint;
         }
 
@@ -725,6 +741,17 @@ It took: <br>
             isAdjusting = !isAdjusting;
             if (!isAdjusting) stopTimerDrag();
             updateAdjustmentState();
+        });
+
+        timerPresetButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                if (timerInterval) return;
+                isAdjusting = false;
+                stopTimerDrag();
+                totalSeconds = Number(button.dataset.timerMinutes) * 60;
+                startBtn.innerText = '시작';
+                updateDisplay(totalSeconds);
+            });
         });
 
         timerHitRing.addEventListener('pointerdown', event => {
