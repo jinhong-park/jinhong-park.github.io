@@ -267,6 +267,14 @@ It took: <br>
                oninput="bgMusic.volume=this.value">
     </div>
     	-->
+<div id="music-player" style="width: 90%; max-width: 400px; text-align: center;">
+    <audio id="bg-music" controls loop preload="metadata" src="./audio/Plato.mp3"
+           aria-label="Plato 오디오" style="width: 100%;">
+        <a href="./audio/Plato.mp3">Plato.mp3 다운로드</a>
+    </audio>
+    <p id="music-status" role="status" style="font-size: 0.9em;">재생 버튼을 눌러 음악을 시작하세요.</p>
+</div>
+
 <div id="journal-container">
     <h3>✍️ Journal</h3>
 	<h4 id="week"></h4>
@@ -681,53 +689,54 @@ document.getElementById("week").innerText =
 
 //---------------------------------------//
 
-  (function(){
-      // 재생할 음악 파일 목록 (순서대로 재생됨)
-      const playlist = [
-         'audio/Plato.mp3' //'audio/DHLee.mp3','audio/DHLee-SCZhang.mp3','audio/DLoss.mp3','audio/01-01.mp3','audio/01-02.mp3','audio/01-03.mp3','audio/01-04.mp3','audio/01-05.mp3',
-  //        'audio/01-06.mp3','audio/01-07.mp3','audio/01-08.mp3','audio/01-09.mp3','audio/01-10.mp3',	
-  //        'audio/01-11.mp3','audio/01-12.mp3','audio/01-13.mp3',		
-  //        'audio/02-01.mp3','audio/02-02.mp3','audio/02-03.mp3','audio/02-04.mp3','audio/02-05.mp3',
-  //        'audio/02-06.mp3','audio/02-07.mp3','audio/02-08.mp3','audio/02-09.mp3','audio/02-10.mp3',	
-  //        'audio/02-11.mp3','audio/02-12.mp3','audio/02-13.mp3',				    	  
-  //        'audio/fall.m4a'
-          // 원하는 만큼 추가
-      ];
+  (function () {
+      const audio = document.getElementById('bg-music');
+      const player = document.getElementById('music-player');
+      const status = document.getElementById('music-status');
+      const interactionEvents = ['click', 'touchend', 'keydown'];
+      let starting = false;
 
-      let currentIndex = 0;
-      const audio = document.createElement('audio');
       audio.volume = 0.8;
-      audio.preload = 'auto';
       window.bgMusic = audio;
 
-      // 다음 곡 재생 함수
-      function playNext() {
-          if (currentIndex >= playlist.length) {
-              currentIndex = 0; // 마지막 곡 끝나면 처음으로
+      function stopAutoStart() {
+          interactionEvents.forEach(type => document.removeEventListener(type, startOnInteraction));
+      }
+
+      // 재생에 성공할 때까지 사용자 입력으로 다시 시도할 수 있게 유지합니다.
+      async function startOnInteraction(event) {
+          if (starting || player.contains(event.target)) return;
+          if (event.type === 'keydown' && event.key !== 'Enter' && event.key !== ' ') return;
+          if (audio.error) audio.load();
+          starting = true;
+          try {
+              await audio.play();
+              stopAutoStart();
+          } catch (error) {
+              status.textContent = error.name === 'NotAllowedError'
+                  ? '재생 버튼을 눌러 음악을 시작하세요.'
+                  : '음악을 재생하지 못했습니다. 재생 버튼을 눌러 다시 시도하세요.';
+              console.warn('음악 재생 실패:', error);
+          } finally {
+              starting = false;
           }
-          audio.src = playlist[currentIndex];
-          audio.play().catch(e => console.log('재생 실패:', e));
-          currentIndex++;
       }
 
-      // 곡이 끝났을 때 다음 곡 재생
-      audio.addEventListener('ended', playNext);
+      audio.addEventListener('playing', () => {
+          stopAutoStart();
+          status.textContent = '음악 재생 중';
+      });
+      audio.addEventListener('pause', () => {
+          status.textContent = '음악 일시정지됨';
+      });
+      audio.addEventListener('error', () => {
+          status.textContent = '음악 파일을 불러오지 못했습니다. 페이지를 새로고침해 주세요.';
+      });
+      interactionEvents.forEach(type => document.addEventListener(type, startOnInteraction));
 
-      // 첫 클릭/터치 시 재생 시작
-      function autoPlay(){
-          playNext(); // 첫 번째 곡부터 시작
-          document.removeEventListener('click', autoPlay);
-          document.removeEventListener('touchstart', autoPlay);
-      }
-      document.addEventListener('click', autoPlay);
-      document.addEventListener('touchstart', autoPlay);
-
-      // 볼륨 슬라이더
       const slider = document.getElementById('vol');
-      if(slider) {
-          slider.addEventListener('input', function(){ 
-              audio.volume = this.value; 
-          });
+      if (slider) {
+          slider.addEventListener('input', () => { audio.volume = Number(slider.value); });
       }
   })();
 
