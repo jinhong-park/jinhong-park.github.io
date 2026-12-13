@@ -10,64 +10,61 @@ categories: 2026dec
 
 ===Qwen & Hermes' pick===
 
-
-
 **Pick from 2026-12-07 (Dec 1 week 2026, entries 12/07–12/11)**
 
-**Score:** 9.5/10 — my personalized fit assessment: **Topological + Magnon + Theoretical + Altermagnet**. This score expresses reading preference, rather than paper quality or coverage of all six interests.
+**Score:** 9.0/10 — my personalized fit assessment: **Topological + Magnon + Theoretical + Skyrmion**. This is a reading-priority score based on your interests.
 
-**Title:** Chirality-selective boundary modes of topological altermagnons in a Su--Schrieffer--Heeger square lattice  
-**ID:** [arXiv:2612.14666v1](https://arxiv.org/abs/2612.14666v1)  
-**Authors:** Changhyeok Kim, Kyoung-Min Kim, Hee Chul Park  
-**Date:** 12/10 collection entry; submitted 9 December 2026.  
-**Status:** Preprint v1 ([arXiv record](https://arxiv.org/abs/2612.14666)).  
-**Full text:** [HTML, preprint v1](https://arxiv.org/html/2612.14666v1)
+**Title:** Physical-spin vortex reconstruction in topological skyrmion-crystal magnons  
+**ID:** [arXiv:2612.12127v1](https://arxiv.org/abs/2612.12127v1)  
+**Authors:** Doried Ghader, Bilal Jabakhanji  
+**Date:** 12/09 collection entry; submitted 7 December 2026.  
+**Status:** Preprint v1 ([arXiv record](https://arxiv.org/abs/2612.12127)).  
+**Full text:** [PDF, preprint v1](https://arxiv.org/pdf/2612.12127v1)
 
 **why this pick?**
 
-I would spend this week's reading session connecting magnetic symmetry with boundary excitations. My guiding question is: which boundaries let us select a magnon's chirality? This gives me a focused way to explore the intersection of your interests, with a clear comparison between bulk theory and finite samples.
+I would use this week's reading session to ask what a topological magnon actually carries as physical spin. This is the direction I would prioritize for connecting your interest in magnetic excitations with skyrmion textures. The appeal is a concrete theoretical question that rewards following both the eigenstates and the observable.
 
 **1. Keyword matching across the six interests**
 
 | Interest | How this paper connects |
 |:---|:---|
-| **Topological** | Direct: sector Zak phases and obstructed atomic limits. |
-| **Magnon** | Direct: spin-wave excitations. |
-| **Phonon** | Not included in the analyzed model. |
-| **Theoretical** | Direct: analytical modeling and numerics. |
-| **Skyrmion** | Not addressed. |
-| **Altermagnet** | Direct: collinear altermagnetic order. |
+| **Topological** | Direct: Berry geometry and spin winding. |
+| **Magnon** | Direct: bosonic BdG excitations. |
+| **Phonon** | Not included. |
+| **Theoretical** | Direct: analytical laws and numerics. |
+| **Skyrmion** | Direct: ferromagnetic skyrmion-crystal background. |
+| **Altermagnet** | Not studied. |
 
-See the [model and topology analysis](https://arxiv.org/html/2612.14666v1).
+The skyrmion background is in real space; the physical-spin vortices are in momentum space. [Secs. I–II](https://arxiv.org/pdf/2612.12127v1#page=2)
 
 **2. Why this over other candidates?**
 
 | Paper | Matching interests | Assessment |
 |:---|:---|:---|
-| **2612.14666 — this week's pick** | **Topological · Magnon · Theoretical · Altermagnet** | My preference for a focused reading session on magnon boundaries. |
-| [2612.12127 — Physical-spin vortex reconstruction in topological skyrmion-crystal magnons](https://arxiv.org/abs/2612.12127) | Topological · Magnon · Theoretical · Skyrmion | An equally close four-interest match. Bosonic BdG calculations distinguish physical-spin vortex reconstruction from band Chern topology. I would choose this first if skyrmions take priority. |
+| **2612.12127 — this week's pick** | **Topological · Magnon · Theoretical · Skyrmion** | My preference for following the physical spin carried by magnetic excitations. |
 | [2612.08362 — Topological defects in altermagnets in three dimensions](https://arxiv.org/abs/2612.08362) | Topological · Theoretical · Skyrmion · Altermagnet | Landau theory classifies defects and textures, including skyrmions and hopfions; particular energy terms support predicted periodic lattices. I would choose this first for continuum texture theory. |
 | [2612.09703 — Magnon topology in dice-lattice Kitaev magnets: Flat-band constraints and distinct transverse responses](https://arxiv.org/abs/2612.09703) | Topological · Magnon · Theoretical | Linear spin-wave theory connects flat-band constraints with Chern sectors, thermal Hall transport, and spin Nernst responses. I would choose this first for magnon Chern bands and transport. |
 | [2612.09611 — True Chiral Phonons in Two Dimensions: Helicity Textures and Thermal Responses](https://arxiv.org/abs/2612.09611) | Phonon · Theoretical | Symmetry classification and first-principles calculations distinguish phonon helicity from circular polarization. I would choose this first for lattice angular momentum; chirality alone does not establish band topology. |
 
-**Selection criterion:** With no priority specified among the six interests, I favor a connected physical question over a keyword count. The first two alternatives are close competitors. My choice gives this week's reading an altermagnetic-magnon focus; a preference for skyrmion dynamics or defect classification would change the ranking.
+**Selection criterion:** I prioritize an intersection of your interests that can guide a single reading session. The defect-classification paper is a close competitor, but I favor starting from excitations and asking what additional information is needed to interpret their spin. If continuum texture theory becomes the priority, I would move that alternative to the top.
 
 **3. Physical insights from this paper**
 
-- **Tune the exchange pattern.** SSH dimerization controls the $d$-wave chirality splitting. [Figs. 1–3](https://arxiv.org/html/2612.14666v1)
-- **Resolve chirality sectors.** Their Zak phases expose topology missed by the vanishing full-band $w_2$. [Fig. 5 and invariant analysis](https://arxiv.org/html/2612.14666v1)
-- **Compare sample shapes.** In the studied geometries, diamond edges and square corners can select chirality at each energy; square edges and diamond corners retain both. [Figs. 6–7](https://arxiv.org/html/2612.14666v1)
-- **Check the assumptions.** Boundary results use specified terminations; chirality relies on axial spin-rotation symmetry. [Results and Discussion](https://arxiv.org/html/2612.14666v1)
+- **Distinguish the invariants.** Band Chern numbers alone do not determine physical-spin winding. [Sec. II C](https://arxiv.org/pdf/2612.12127v1#page=5)
+- **Follow the observable.** Project the physical-spin operators together with the Hamiltonian. [Sec. IV](https://arxiv.org/pdf/2612.12127v1)
+- **Compare exchange classes.** A conditional local law describes equal-index exchange and opposite-index pair transfer. [Sec. V](https://arxiv.org/pdf/2612.12127v1#page=15)
+- **Inspect separated bands.** Spin vortices can reorganize without a local spectral degeneracy. [Sec. VI](https://arxiv.org/pdf/2612.12127v1)
 
-Spectrally isolated boundary modes require a full bulk gap; square corner modes occupy only part of that regime. Quantitative material realization remains open. [Results and Discussion](https://arxiv.org/html/2612.14666v1)
+The fixed-period, site-centered reference uses harmonic stabilization for several high-field results. These are not an optimized equilibrium phase diagram. [Secs. II B and VII](https://arxiv.org/pdf/2612.12127v1#page=28)
 
 **Questions to explore while reading — my interpretation**
 
-How much chirality mixing would a realistic boundary tolerate? Could magnetoelastic coupling make the exchange pattern tunable, bringing phonons into the problem? What changes if the magnetic background becomes a skyrmion texture? These are proposed extensions connecting your interests, beyond the results established here.
+Which polarization-sensitive measurement would best distinguish the spin textures discussed here? How would allowing the skyrmion period to relax affect the reconstruction? Could magnon–phonon coupling or an altermagnetic skyrmion background change the spin-vortex exchange? These are proposed directions connecting your interests, beyond the results established here.
 
 **TL;DR**
 
-> My pick for exploring **Topology × Magnons × Theory × Altermagnetism**, with boundary geometry as the reading theme. [Read the full preprint](https://arxiv.org/html/2612.14666v1).
+> My pick for exploring **Topology × Magnons × Theory × Skyrmions**, with physical spin as the reading theme. [Read the full preprint](https://arxiv.org/pdf/2612.12127v1).
 
 
 

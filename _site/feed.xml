@@ -6,8 +6,8 @@
 </description>
     <link>http://jinhong-park.github.io/</link>
     <atom:link href="http://jinhong-park.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 13 Dec 2026 16:19:56 +0900</pubDate>
-    <lastBuildDate>Sun, 13 Dec 2026 16:19:56 +0900</lastBuildDate>
+    <pubDate>Sun, 13 Dec 2026 16:28:08 +0900</pubDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:28:08 +0900</lastBuildDate>
     <generator>Jekyll v4.4.1</generator>
     
       <item>
@@ -23,18 +23,18 @@
 
 &lt;p&gt;&lt;strong&gt;Pick from 2026-12-07 (Dec 1 week 2026, entries 12/07–12/11)&lt;/strong&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Score:&lt;/strong&gt; 9.5/10 — my personalized fit assessment: &lt;strong&gt;Topological + Magnon + Theoretical + Altermagnet&lt;/strong&gt;. This score expresses reading preference, rather than paper quality or coverage of all six interests.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Score:&lt;/strong&gt; 9.0/10 — my personalized fit assessment: &lt;strong&gt;Topological + Magnon + Theoretical + Skyrmion&lt;/strong&gt;. This is a reading-priority score based on your interests.&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; Chirality-selective boundary modes of topological altermagnons in a Su–Schrieffer–Heeger square lattice&lt;br /&gt;
-&lt;strong&gt;ID:&lt;/strong&gt; &lt;a href=&quot;https://arxiv.org/abs/2612.14666v1&quot;&gt;arXiv:2612.14666v1&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Authors:&lt;/strong&gt; Changhyeok Kim, Kyoung-Min Kim, Hee Chul Park&lt;br /&gt;
-&lt;strong&gt;Date:&lt;/strong&gt; 12/10 collection entry; submitted 9 December 2026.&lt;br /&gt;
-&lt;strong&gt;Status:&lt;/strong&gt; Preprint v1 (&lt;a href=&quot;https://arxiv.org/abs/2612.14666&quot;&gt;arXiv record&lt;/a&gt;).&lt;br /&gt;
-&lt;strong&gt;Full text:&lt;/strong&gt; &lt;a href=&quot;https://arxiv.org/html/2612.14666v1&quot;&gt;HTML, preprint v1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; Physical-spin vortex reconstruction in topological skyrmion-crystal magnons&lt;br /&gt;
+&lt;strong&gt;ID:&lt;/strong&gt; &lt;a href=&quot;https://arxiv.org/abs/2612.12127v1&quot;&gt;arXiv:2612.12127v1&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;Authors:&lt;/strong&gt; Doried Ghader, Bilal Jabakhanji&lt;br /&gt;
+&lt;strong&gt;Date:&lt;/strong&gt; 12/09 collection entry; submitted 7 December 2026.&lt;br /&gt;
+&lt;strong&gt;Status:&lt;/strong&gt; Preprint v1 (&lt;a href=&quot;https://arxiv.org/abs/2612.12127&quot;&gt;arXiv record&lt;/a&gt;).&lt;br /&gt;
+&lt;strong&gt;Full text:&lt;/strong&gt; &lt;a href=&quot;https://arxiv.org/pdf/2612.12127v1&quot;&gt;PDF, preprint v1&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;why this pick?&lt;/strong&gt;&lt;/p&gt;
 
-&lt;p&gt;I would spend this week’s reading session connecting magnetic symmetry with boundary excitations. My guiding question is: which boundaries let us select a magnon’s chirality? This gives me a focused way to explore the intersection of your interests, with a clear comparison between bulk theory and finite samples.&lt;/p&gt;
+&lt;p&gt;I would use this week’s reading session to ask what a topological magnon actually carries as physical spin. This is the direction I would prioritize for connecting your interest in magnetic excitations with skyrmion textures. The appeal is a concrete theoretical question that rewards following both the eigenstates and the observable.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;1. Keyword matching across the six interests&lt;/strong&gt;&lt;/p&gt;
 
@@ -48,32 +48,32 @@
   &lt;tbody&gt;
     &lt;tr&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Topological&lt;/strong&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;Direct: sector Zak phases and obstructed atomic limits.&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Direct: Berry geometry and spin winding.&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Magnon&lt;/strong&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;Direct: spin-wave excitations.&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Direct: bosonic BdG excitations.&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Phonon&lt;/strong&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;Not included in the analyzed model.&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Not included.&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Theoretical&lt;/strong&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;Direct: analytical modeling and numerics.&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Direct: analytical laws and numerics.&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Skyrmion&lt;/strong&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;Not addressed.&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Direct: ferromagnetic skyrmion-crystal background.&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Altermagnet&lt;/strong&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;Direct: collinear altermagnetic order.&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Not studied.&lt;/td&gt;
     &lt;/tr&gt;
   &lt;/tbody&gt;
 &lt;/table&gt;
 
-&lt;p&gt;See the &lt;a href=&quot;https://arxiv.org/html/2612.14666v1&quot;&gt;model and topology analysis&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The skyrmion background is in real space; the physical-spin vortices are in momentum space. &lt;a href=&quot;https://arxiv.org/pdf/2612.12127v1#page=2&quot;&gt;Secs. I–II&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;2. Why this over other candidates?&lt;/strong&gt;&lt;/p&gt;
 
@@ -87,14 +87,9 @@
   &lt;/thead&gt;
   &lt;tbody&gt;
     &lt;tr&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;2612.14666 — this week’s pick&lt;/strong&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Topological · Magnon · Theoretical · Altermagnet&lt;/strong&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;My preference for a focused reading session on magnon boundaries.&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.12127&quot;&gt;2612.12127 — Physical-spin vortex reconstruction in topological skyrmion-crystal magnons&lt;/a&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;Topological · Magnon · Theoretical · Skyrmion&lt;/td&gt;
-      &lt;td style=&quot;text-align: left&quot;&gt;An equally close four-interest match. Bosonic BdG calculations distinguish physical-spin vortex reconstruction from band Chern topology. I would choose this first if skyrmions take priority.&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;2612.12127 — this week’s pick&lt;/strong&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Topological · Magnon · Theoretical · Skyrmion&lt;/strong&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;My preference for following the physical spin carried by magnetic excitations.&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
       &lt;td style=&quot;text-align: left&quot;&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.08362&quot;&gt;2612.08362 — Topological defects in altermagnets in three dimensions&lt;/a&gt;&lt;/td&gt;
@@ -114,27 +109,27 @@
   &lt;/tbody&gt;
 &lt;/table&gt;
 
-&lt;p&gt;&lt;strong&gt;Selection criterion:&lt;/strong&gt; With no priority specified among the six interests, I favor a connected physical question over a keyword count. The first two alternatives are close competitors. My choice gives this week’s reading an altermagnetic-magnon focus; a preference for skyrmion dynamics or defect classification would change the ranking.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Selection criterion:&lt;/strong&gt; I prioritize an intersection of your interests that can guide a single reading session. The defect-classification paper is a close competitor, but I favor starting from excitations and asking what additional information is needed to interpret their spin. If continuum texture theory becomes the priority, I would move that alternative to the top.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;3. Physical insights from this paper&lt;/strong&gt;&lt;/p&gt;
 
 &lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Tune the exchange pattern.&lt;/strong&gt; SSH dimerization controls the $d$-wave chirality splitting. &lt;a href=&quot;https://arxiv.org/html/2612.14666v1&quot;&gt;Figs. 1–3&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Resolve chirality sectors.&lt;/strong&gt; Their Zak phases expose topology missed by the vanishing full-band $w_2$. &lt;a href=&quot;https://arxiv.org/html/2612.14666v1&quot;&gt;Fig. 5 and invariant analysis&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Compare sample shapes.&lt;/strong&gt; In the studied geometries, diamond edges and square corners can select chirality at each energy; square edges and diamond corners retain both. &lt;a href=&quot;https://arxiv.org/html/2612.14666v1&quot;&gt;Figs. 6–7&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Check the assumptions.&lt;/strong&gt; Boundary results use specified terminations; chirality relies on axial spin-rotation symmetry. &lt;a href=&quot;https://arxiv.org/html/2612.14666v1&quot;&gt;Results and Discussion&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Distinguish the invariants.&lt;/strong&gt; Band Chern numbers alone do not determine physical-spin winding. &lt;a href=&quot;https://arxiv.org/pdf/2612.12127v1#page=5&quot;&gt;Sec. II C&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Follow the observable.&lt;/strong&gt; Project the physical-spin operators together with the Hamiltonian. &lt;a href=&quot;https://arxiv.org/pdf/2612.12127v1&quot;&gt;Sec. IV&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Compare exchange classes.&lt;/strong&gt; A conditional local law describes equal-index exchange and opposite-index pair transfer. &lt;a href=&quot;https://arxiv.org/pdf/2612.12127v1#page=15&quot;&gt;Sec. V&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Inspect separated bands.&lt;/strong&gt; Spin vortices can reorganize without a local spectral degeneracy. &lt;a href=&quot;https://arxiv.org/pdf/2612.12127v1&quot;&gt;Sec. VI&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
-&lt;p&gt;Spectrally isolated boundary modes require a full bulk gap; square corner modes occupy only part of that regime. Quantitative material realization remains open. &lt;a href=&quot;https://arxiv.org/html/2612.14666v1&quot;&gt;Results and Discussion&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The fixed-period, site-centered reference uses harmonic stabilization for several high-field results. These are not an optimized equilibrium phase diagram. &lt;a href=&quot;https://arxiv.org/pdf/2612.12127v1#page=28&quot;&gt;Secs. II B and VII&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;Questions to explore while reading — my interpretation&lt;/strong&gt;&lt;/p&gt;
 
-&lt;p&gt;How much chirality mixing would a realistic boundary tolerate? Could magnetoelastic coupling make the exchange pattern tunable, bringing phonons into the problem? What changes if the magnetic background becomes a skyrmion texture? These are proposed extensions connecting your interests, beyond the results established here.&lt;/p&gt;
+&lt;p&gt;Which polarization-sensitive measurement would best distinguish the spin textures discussed here? How would allowing the skyrmion period to relax affect the reconstruction? Could magnon–phonon coupling or an altermagnetic skyrmion background change the spin-vortex exchange? These are proposed directions connecting your interests, beyond the results established here.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;TL;DR&lt;/strong&gt;&lt;/p&gt;
 
 &lt;blockquote&gt;
-  &lt;p&gt;My pick for exploring &lt;strong&gt;Topology × Magnons × Theory × Altermagnetism&lt;/strong&gt;, with boundary geometry as the reading theme. &lt;a href=&quot;https://arxiv.org/html/2612.14666v1&quot;&gt;Read the full preprint&lt;/a&gt;.&lt;/p&gt;
+  &lt;p&gt;My pick for exploring &lt;strong&gt;Topology × Magnons × Theory × Skyrmions&lt;/strong&gt;, with physical spin as the reading theme. &lt;a href=&quot;https://arxiv.org/pdf/2612.12127v1&quot;&gt;Read the full preprint&lt;/a&gt;.&lt;/p&gt;
 &lt;/blockquote&gt;
 
 &lt;p&gt;===This week’s pick===&lt;/p&gt;
