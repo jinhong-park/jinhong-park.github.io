@@ -731,12 +731,12 @@ It took: <br>
         const timerHapticLayer = document.getElementById('timer-haptic-layer');
         const timerHapticSwitch = document.getElementById('timer-haptic-switch');
         const timerHapticsEnabled = document.getElementById('timer-haptics-enabled');
-        const timerHapticControls = document.getElementById('timer-haptic-controls');
         const appleTouchDevice = /iPhone|iPad|iPod/.test(navigator.userAgent)
             || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
         const nativeHapticClip = getComputedStyle(timerHapticLayer).clipPath;
         const nativeHapticsAvailable = appleTouchDevice && 'switch' in timerHapticSwitch
             && nativeHapticClip !== 'none' && CSS.supports('clip-path', nativeHapticClip);
+        document.getElementById('timer-haptic-controls').hidden = !nativeHapticsAvailable;
         try { timerHapticsEnabled.checked = localStorage.getItem('cal-minute-haptics') !== 'off'; } catch (_) {}
 
 
@@ -818,7 +818,6 @@ It took: <br>
                 stopTimerDrag();
             }
             clock.classList.toggle('is-adjusting', isAdjusting);
-            timerHapticControls.hidden = !nativeHapticsAvailable || !isAdjusting || Boolean(timerInterval);
             adjustTimeBtn.disabled = Boolean(timerInterval);
             timerPresetButtons.forEach(button => { button.disabled = Boolean(timerInterval); });
             adjustTimeBtn.setAttribute('aria-pressed', String(isAdjusting));
@@ -939,8 +938,7 @@ It took: <br>
 
         // 테두리 밖에서 시작한 동작은 화면 스크롤로 둡니다.
         document.addEventListener('pointerdown', event => {
-            if (!isAdjusting || event.target === timerHitRing || event.target === timerHapticSwitch
-                || adjustTimeBtn.contains(event.target) || timerHapticControls.contains(event.target)) return;
+            if (!isAdjusting || event.target === timerHitRing || event.target === timerHapticSwitch || adjustTimeBtn.contains(event.target)) return;
             isAdjusting = false;
             stopTimerDrag();
             updateAdjustmentState();
