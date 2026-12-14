@@ -247,7 +247,7 @@
 
         /* 명시적으로 조절할 때만 원의 테두리가 입력을 받습니다. */
         #clock svg, #clock circle { pointer-events: none; cursor: default; }
-        #clock { margin: 22px 0 30px; }
+        #clock { margin: 12px 0 20px; }
         #time-text {
             -webkit-user-select: none;
             user-select: none;
@@ -255,8 +255,8 @@
             -webkit-user-drag: none;
         }
         #clock svg { overflow: visible; }
-        #clock .bg-circle, #clock .progress-circle { stroke-width: 70; }
-        #clock .timer-hit-ring { stroke: transparent; stroke-width: 70; }
+        #clock .bg-circle, #clock .progress-circle { stroke-width: 40; }
+        #clock .timer-hit-ring { stroke: transparent; stroke-width: 40; }
         #clock.is-adjusting svg { touch-action: none; }
         #clock.is-adjusting .timer-hit-ring { pointer-events: stroke; touch-action: none; cursor: grab; }
         #clock.is-adjusting .bg-circle { stroke: #c6d5ca; }
@@ -272,6 +272,24 @@
         .timer-presets button:hover { background: #e4ede6; }
         .timer-presets button:disabled { background: #eee; color: #888; cursor: default; }
         .timer-presets button:focus-visible { outline: 3px solid #8da997; outline-offset: 3px; }
+
+        /* 가운데에 실제 구멍이 있는 입력 영역: 마스킹으로 스크롤을 가리지 않습니다. */
+        #timer-haptic-layer {
+            position: absolute; left: -10px; top: -10px; width: 320px; height: 320px;
+            opacity: 0; pointer-events: none; z-index: 1;
+            clip-path: path(evenodd, "M160 0 A160 160 0 1 0 160 320 A160 160 0 1 0 160 0 Z M160 40 A120 120 0 1 1 160 280 A120 120 0 1 1 160 40 Z");
+        }
+        #timer-haptic-switch {
+            appearance: auto; -webkit-appearance: auto;
+            position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+            margin: 0; padding: 0; direction: ltr; touch-action: none; pointer-events: none;
+        }
+        #clock.has-haptic-overlay #timer-haptic-switch { pointer-events: auto; }
+        #clock.has-haptic-overlay #timer-haptic-layer { touch-action: none; }
+        #time-text { z-index: 2; }
+        #timer-haptic-controls { max-width: 360px; margin: 0 16px 12px; text-align: center; color: #66736a; font-size: 0.82rem; }
+        #timer-haptic-controls label { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; cursor: pointer; }
+        #timer-haptic-controls small { display: block; line-height: 1.5; }
     </style>
 </head>
 <body>
@@ -370,6 +388,9 @@ It took: <br>
             <circle class="progress-circle" id="progress" cx="150" cy="150" r="140"></circle>
             <circle class="timer-hit-ring" id="timer-hit-ring" cx="150" cy="150" r="140" aria-hidden="true"></circle>
         </svg>
+        <div id="timer-haptic-layer" aria-hidden="true">
+            <input id="timer-haptic-switch" type="checkbox" switch tabindex="-1" aria-hidden="true" disabled>
+        </div>
         <div class="time-display" id="time-text">00:00</div>
     </div>
 
@@ -385,6 +406,10 @@ It took: <br>
         <button id="adjust-time-btn" type="button" aria-pressed="false" aria-controls="clock" aria-describedby="timer-hint">시간 조절</button>
     </div>
     <p id="timer-hint">시간 버튼으로 바로 시작하거나 ‘시간 조절’을 눌러주세요.</p>
+    <div id="timer-haptic-controls" hidden>
+        <label><input id="timer-haptics-enabled" type="checkbox" checked>1분마다 햅틱(실험)</label>
+        <small>테두리를 잠깐 누른 뒤 돌려보세요. 기기·iOS에 따라 진동이 없을 수 있어요.</small>
+    </div>
 
   
 	
@@ -703,6 +728,17 @@ It took: <br>
         const timerPresetButtons = document.querySelectorAll('[data-timer-minutes]');
         const focusStartBtn = document.getElementById('focus-start-btn');
         const focusStatus = document.getElementById('focus-status');
+        const timerHapticLayer = document.getElementById('timer-haptic-layer');
+        const timerHapticSwitch = document.getElementById('timer-haptic-switch');
+        const timerHapticsEnabled = document.getElementById('timer-haptics-enabled');
+        const appleTouchDevice = /iPhone|iPad|iPod/.test(navigator.userAgent)
+            || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        const nativeHapticClip = getComputedStyle(timerHapticLayer).clipPath;
+        const nativeHapticsAvailable = appleTouchDevice && 'switch' in timerHapticSwitch
+            && nativeHapticClip !== 'none' && CSS.supports('clip-path', nativeHapticClip);
+        document.getElementById('timer-haptic-controls').hidden = !nativeHapticsAvailable;
+        try { timerHapticsEnabled.checked = localStorage.getItem('cal-minute-haptics') !== 'off'; } catch (_) {}
+
 
         // 가운데 숫자에만 선택 방지를 적용하고, 테두리의 입력은 그대로 둡니다.
         ['selectstart', 'dragstart', 'contextmenu'].forEach(type => {
@@ -717,19 +753,63 @@ It took: <br>
         let isAdjusting = false;
         let activePointerId = null;
         let dragOrigin = null;
+        let dragTarget = null;
+        let nativeHapticGesture = false;
+        let nativeCleanupPending = false;
+        let nativeTouchId = null;
+        let nativeTouchStartedAt = 0;
+        let nativeHapticPhase = false;
+        let lastHapticMinute = null;
+
 
         // 초기화
         progressCircle.style.strokeDasharray = circumference;
         updateDisplay(0);
 
+        function resetNativeHapticGeometry() {
+            timerHapticSwitch.style.removeProperty('left');
+            timerHapticSwitch.style.removeProperty('top');
+            timerHapticSwitch.style.removeProperty('width');
+            timerHapticSwitch.style.removeProperty('height');
+            timerHapticSwitch.checked = false;
+        }
+
         function stopTimerDrag() {
             const pointerId = activePointerId;
+            const target = dragTarget;
+            const wasNative = nativeHapticGesture;
             activePointerId = null;
             dragOrigin = null;
+            dragTarget = null;
             isDragging = false;
-            if (pointerId !== null && timerHitRing.hasPointerCapture(pointerId)) {
-                timerHitRing.releasePointerCapture(pointerId);
+            nativeHapticGesture = false;
+            nativeTouchId = null;
+            lastHapticMinute = null;
+            if (!wasNative && pointerId !== null && target && target.hasPointerCapture(pointerId)) {
+                target.releasePointerCapture(pointerId);
             }
+            if (wasNative) {
+                // 앱 입력은 즉시 잠그되, 네이티브 touchend 기본 처리가 끝날 때까지
+                // 스위치를 비활성화하거나 크기를 되돌리지 않습니다.
+                nativeCleanupPending = true;
+                requestAnimationFrame(() => {
+                    nativeCleanupPending = false;
+                    resetNativeHapticGeometry();
+                    updateHapticOverlay();
+                });
+            } else if (!nativeCleanupPending) {
+                resetNativeHapticGeometry();
+            }
+        }
+
+        function updateHapticOverlay() {
+            const armed = nativeHapticsAvailable && timerHapticsEnabled.checked
+                && isAdjusting && !timerInterval && !nativeCleanupPending;
+            clock.classList.toggle('has-haptic-overlay', armed);
+            if (!armed && nativeHapticGesture) stopTimerDrag();
+            if (nativeCleanupPending) return;
+            timerHapticSwitch.disabled = !armed;
+            if (activePointerId === null) resetNativeHapticGeometry();
         }
 
         function updateAdjustmentState() {
@@ -746,6 +826,7 @@ It took: <br>
                 : isAdjusting ? '원 테두리를 잡고 돌리세요. 손을 떼면 다시 잠겨요.'
                 : '시간 버튼으로 바로 시작하거나 ‘시간 조절’을 눌러주세요.';
             if (timerHint.textContent !== hint) timerHint.textContent = hint;
+            updateHapticOverlay();
         }
 
         adjustTimeBtn.addEventListener('click', () => {
@@ -767,31 +848,97 @@ It took: <br>
             });
         });
 
-        timerHitRing.addEventListener('pointerdown', event => {
-            if (!isAdjusting || timerInterval || !event.isPrimary || event.button !== 0 || activePointerId !== null) return;
+        // 실험 경로는 WebKit의 실제 스위치 터치 추적을 이용합니다.
+        // 전역 진동 API나 포인터 캡처 함수를 덮어쓰지 않습니다.
+        // 참고: https://github.com/WebKit/WebKit/blob/main/Source/WebCore/html/CheckboxSwitch.cpp
+        function positionNativeHapticSwitch(point) {
+            const box = timerHapticLayer.getBoundingClientRect();
+            const fingerX = nativeHapticPhase ? 52.5 : 17.5;
+            timerHapticSwitch.style.width = '70px';
+            timerHapticSwitch.style.height = '31px';
+            timerHapticSwitch.style.left = `${point.clientX - box.left - fingerX}px`;
+            timerHapticSwitch.style.top = `${point.clientY - box.top - 15.5}px`;
+        }
+
+        function beginTimerDrag(event) {
+            if (!isAdjusting || timerInterval || nativeCleanupPending || !event.isPrimary || event.button !== 0 || activePointerId !== null) return;
             activePointerId = event.pointerId;
             dragOrigin = { x: event.clientX, y: event.clientY };
-            timerHitRing.setPointerCapture(event.pointerId);
+            dragTarget = event.currentTarget;
+            nativeHapticGesture = dragTarget === timerHapticSwitch && event.pointerType === 'touch';
+            if (nativeHapticGesture) {
+                nativeHapticPhase = false;
+                lastHapticMinute = Math.round(totalSeconds / 60);
+                nativeTouchStartedAt = performance.now();
+                positionNativeHapticSwitch(event);
+                // 실제 네이티브 touchstart가 전달되어야 하므로 캡처·preventDefault를 하지 않습니다.
+                return;
+            }
+            dragTarget.setPointerCapture(event.pointerId);
             event.preventDefault();
-        });
-        timerHitRing.addEventListener('pointermove', event => {
-            if (event.pointerId !== activePointerId || !dragOrigin) return;
+        }
+        timerHitRing.addEventListener('pointerdown', beginTimerDrag);
+        timerHapticSwitch.addEventListener('pointerdown', beginTimerDrag);
+
+        document.addEventListener('pointermove', event => {
+            if (event.pointerId !== activePointerId || !dragOrigin || nativeHapticGesture) return;
             if (!isDragging && Math.hypot(event.clientX - dragOrigin.x, event.clientY - dragOrigin.y) < 8) return;
             isDragging = true;
             handleSetTime(event);
         });
+
+        function finishTimerDrag() {
+            stopTimerDrag();
+            isAdjusting = false;
+            updateAdjustmentState();
+        }
         ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(type => {
-            timerHitRing.addEventListener(type, event => {
+            document.addEventListener(type, event => {
                 if (event.pointerId !== activePointerId) return;
-                stopTimerDrag();
-                isAdjusting = false;
-                updateAdjustmentState();
+                if (nativeHapticGesture && type !== 'pointercancel') return;
+                finishTimerDrag();
             });
         });
 
-        // 조절 중에도 테두리 밖에서 시작한 동작은 화면 스크롤로 둡니다.
+        timerHapticSwitch.addEventListener('touchstart', event => {
+            if (!nativeHapticGesture) return;
+            if (event.touches.length !== 1) return finishTimerDrag();
+            nativeTouchId = event.changedTouches[0].identifier;
+        }, { passive: true });
+        timerHapticSwitch.addEventListener('touchmove', event => {
+            if (!nativeHapticGesture || !isAdjusting || timerInterval || !dragOrigin) return;
+            const touch = Array.from(event.touches).find(point => point.identifier === nativeTouchId);
+            if (!touch) return;
+            // WebKit은 약 200ms 누른 뒤 스위치를 추적합니다. 그동안 최초 위치를 유지합니다.
+            if (performance.now() - nativeTouchStartedAt < 220) return;
+            if (!isDragging && Math.hypot(touch.clientX - dragOrigin.x, touch.clientY - dragOrigin.y) < 8) return;
+            isDragging = true;
+            handleSetTime(touch);
+            const minute = Math.round(totalSeconds / 60);
+            if (minute !== lastHapticMinute) {
+                lastHapticMinute = minute;
+                nativeHapticPhase = !nativeHapticPhase;
+            }
+            // 분 값이 그대로면 같은 쪽을 따라가고, 바뀌었을 때만 스위치 중간을 건넙니다.
+            positionNativeHapticSwitch(touch);
+        }, { passive: true });
+        ['touchend', 'touchcancel'].forEach(type => {
+            timerHapticSwitch.addEventListener(type, event => {
+                if (!nativeHapticGesture) return;
+                if (Array.from(event.touches).some(point => point.identifier === nativeTouchId)) return;
+                finishTimerDrag();
+            }, { passive: true });
+        });
+        timerHapticSwitch.addEventListener('click', event => event.preventDefault());
+        timerHapticsEnabled.addEventListener('change', () => {
+            if (activePointerId !== null) finishTimerDrag();
+            try { localStorage.setItem('cal-minute-haptics', timerHapticsEnabled.checked ? 'on' : 'off'); } catch (_) {}
+            updateHapticOverlay();
+        });
+
+        // 테두리 밖에서 시작한 동작은 화면 스크롤로 둡니다.
         document.addEventListener('pointerdown', event => {
-            if (!isAdjusting || event.target === timerHitRing || adjustTimeBtn.contains(event.target)) return;
+            if (!isAdjusting || event.target === timerHitRing || event.target === timerHapticSwitch || adjustTimeBtn.contains(event.target)) return;
             isAdjusting = false;
             stopTimerDrag();
             updateAdjustmentState();
