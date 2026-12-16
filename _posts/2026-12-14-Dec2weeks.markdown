@@ -21,6 +21,377 @@ categories: 2026dec
   <summary> Unfold/Fold </summary>
   {% capture markdowncontent %}
 
+---
+12/16
+
+
+1. **[s41467-026-80470-3](https://www.nature.com/articles/s41467-026-80470-3)** Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells (Nature Communications)
+
+1. **[s41598-026-84016-x](https://www.nature.com/articles/s41598-026-84016-x)** FFRM-YOLO: frequency-decoupled feature refinement for metal surface defect detection (Scientific Reports)
+
+1. **[s41598-026-81204-7](https://www.nature.com/articles/s41598-026-81204-7)** Physics-guided hybrid machine learning predicts contamination-induced flashover voltage of outdoor insulators (Scientific Reports)
+
+1. **[s41598-026-80970-8](https://www.nature.com/articles/s41598-026-80970-8)** Spatial permeability estimation in conventional carbonate rocks using spin echo magnetic resonance imaging (Scientific Reports)
+
+1. **[s41467-026-80109-3](https://www.nature.com/articles/s41467-026-80109-3)** Ultrafast spin coherence reveals ion-pairing–mediated molecular dynamics in solution (Nature Communications)
+
+1. **[s42005-026-02967-z](https://www.nature.com/articles/s42005-026-02967-z)** Extending the pulsar radio population through quantum vacuum Cherenkov emission (Communications Physics)
+
+1. **[s41586-026-11514-3](https://www.nature.com/articles/s41586-026-11514-3)** Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism (Nature)
+
+1. **[s41598-026-84092-z](https://www.nature.com/articles/s41598-026-84092-z)** Fast hierarchical detection and classification of electrical faults and shading events in grid-connected PV systems using residual signals, wavelet decomposition, and machine learning (Scientific Reports)
+
+1. **[7ppv-tw3b](http://link.aps.org/doi/10.1103/7ppv-tw3b)** Revealing Temperature Effects on Sliding Friction through Many-Body Phonon Dynamics (PRX)
+
+1. **[x26z-fd3j](http://link.aps.org/doi/10.1103/x26z-fd3j)** Transient relaxation speed and the multi-Mpemba effect in a trapped-ion system (PRR)
+
+1. **[1ylr-fvkn](http://link.aps.org/doi/10.1103/1ylr-fvkn)** On-Site Interaction Energies for Hubbard Models with Shielded Polar Molecules (PRL)
+
+1. **[r7s2-rsgb](http://link.aps.org/doi/10.1103/r7s2-rsgb)** High-Density Ultracold Neutron Source for Low-Energy Particle Physics Experiments (PRL)
+
+1. **[ht2w-t8sz](http://link.aps.org/doi/10.1103/ht2w-t8sz)** 5/9-Magnetization Plateau and Possible Spin Supersolidity in ${\text{YCu}}_{3}(\mathrm{OD}{)}_{7−x}{\text{Br}}_{2+x}$ under Magnetic Fields up to 120 T (PRL)
+
+1. **[nkbs-y17x](http://link.aps.org/doi/10.1103/nkbs-y17x)** Imaging Symmetry-Resolved Electron-Phonon Coupling in Graphene Moiré Superlattices (PRL)
+
+1. **[2612.19060v1](https://arxiv.org/abs/2612.19060)** Multi-Harmonic Josephson Dynamics from Symmetry-Invariant Conversion Channels with an Application to CP-Sensitive Cooper-Pair Conversion (arXiv)
+
+1. **[2612.19133v1](https://arxiv.org/abs/2612.19133)** Finite Temperature Axion Electrodynamics, Dyons, and Anomalies in Topological Insulators (arXiv)
+
+1. **[2612.19162v1](https://arxiv.org/abs/2612.19162)** Emptiness formation in the XXZ spin chain: a hydrodynamic solution (arXiv)
+
+1. **[2612.19205v1](https://arxiv.org/abs/2612.19205)** High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon (arXiv)
+
+1. **[2612.19274v1](https://arxiv.org/abs/2612.19274)** Non-Hermitian solitonic DNA as non-Abelian topological memory (arXiv)
+
+1. **[2612.19278v1](https://arxiv.org/abs/2612.19278)** Feedback control of exceptional points and topological phases (arXiv)
+
+1. **[2612.19305v1](https://arxiv.org/abs/2612.19305)** Beyond Composition: Orientation-Controlled Band-Edge Engineering in van der Waals Heterostructures (arXiv)
+
+1. **[2612.19367v1](https://arxiv.org/abs/2612.19367)** Orbital current, excitonic, and flux phases in an interacting two-dimensional topological model (arXiv)
+
+1. **[2612.19441v1](https://arxiv.org/abs/2612.19441)** Interplay of moir\'e confinement and quantum geometry in paired Wigner crystals (arXiv)
+
+1. **[2612.19444v1](https://arxiv.org/abs/2612.19444)** Exchange response and dipolar selection of magnetic order in DyAgGe (arXiv)
+
+1. **[2612.19450v1](https://arxiv.org/abs/2612.19450)** Long-lived spin demons in layered altermagnetic metals (arXiv)
+
+1. **[2612.19460v1](https://arxiv.org/abs/2612.19460)** Entropy-enabled topological boundary states in mechanical lattices (arXiv)
+
+1. **[2612.19461v1](https://arxiv.org/abs/2612.19461)** Screening of the Out-of-Plane Coulomb Repulsion by Strong Correlations and Robustness of Superconductivity in Bilayer Nickelates (arXiv)
+
+1. **[2612.19501v1](https://arxiv.org/abs/2612.19501)** Stability and selective ion transport in amorphous cathode coatings for Na-ion batteries (arXiv)
+
+1. **[2612.19526v1](https://arxiv.org/abs/2612.19526)** Full diagonalization scheme for correlated quantum systems based on cluster-projected matrix product state with tree network (arXiv)
+
+1. **[2612.19532v1](https://arxiv.org/abs/2612.19532)** Field-direction dependent quasiparticle excitations originating from the gap anisotropy in the Kagome superconductor CsV3Sb5 (arXiv)
+
+1. **[2612.19542v1](https://arxiv.org/abs/2612.19542)** Topological Symmetry-Broken Abrupt $\phi$-Bridge Ordered by the Golden Ratio in Classical and Quantum Phase Transitions of $^4$He (arXiv)
+
+1. **[2612.19609v1](https://arxiv.org/abs/2612.19609)** A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Transistors (arXiv)
+
+1. **[2612.19651v1](https://arxiv.org/abs/2612.19651)** Strain-induced Berry curvature dipole in few layers of two-dimensional polar metal PtBi2 (arXiv)
+
+1. **[2612.19670v1](https://arxiv.org/abs/2612.19670)** Subnanometer interlayer bridges phonons and enhances interfacial thermal conductance across bonded Si/diamond (arXiv)
+
+1. **[2612.19688v1](https://arxiv.org/abs/2612.19688)** Enhanced spin-polarized photocurrent and topological phase transitions in a Floquet altermagnetic Lieb lattice (arXiv)
+
+1. **[2612.19700v1](https://arxiv.org/abs/2612.19700)** Local Cubic Field Theory for Antiferromagnetic Domain Walls under Spin-Orbit Field (arXiv)
+
+1. **[2612.19739v1](https://arxiv.org/abs/2612.19739)** First-Principles Study of Thermal Transport in C15 and C36 Laves Phases of Mg-Al-Ca Alloys (arXiv)
+
+1. **[2612.19740v1](https://arxiv.org/abs/2612.19740)** Strong configurational dependence of the Stoner temperature in 3d metals (arXiv)
+
+1. **[2612.19807v1](https://arxiv.org/abs/2612.19807)** Cyclotron-Resonant Control of Phonon Magnetism and Damping in PbTe (arXiv)
+
+1. **[2612.19847v1](https://arxiv.org/abs/2612.19847)** Rigorous lower bound on the Mott gap in the Hubbard model on arbitrary graphs (arXiv)
+
+1. **[2612.19904v1](https://arxiv.org/abs/2612.19904)** Continuous-time quantum Monte Carlo method for the transverse-field Ising model: algorithmic developments and benchmarks (arXiv)
+
+1. **[2612.19957v1](https://arxiv.org/abs/2612.19957)** Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces (arXiv)
+
+1. **[2612.19958v1](https://arxiv.org/abs/2612.19958)** Curvature-Corrected Liquid-Drop Description of Size-Dependent Thermal Stability in Nanoparticles (arXiv)
+
+1. **[2612.19963v1](https://arxiv.org/abs/2612.19963)** Atomic-scale Josephson interference imaging for probing pairing symmetry in unconventional superconductors (arXiv)
+
+1. **[2612.19964v1](https://arxiv.org/abs/2612.19964)** Coexisting piezo-Hall and electro-Hall effects in a two-dimensional A-type tetragonal altermagnetic metal (arXiv)
+
+1. **[2612.19984v1](https://arxiv.org/abs/2612.19984)** Tunneling-probe microscopy scheme of quantum phase landscape in trapped systems (arXiv)
+
+1. **[2612.20040v1](https://arxiv.org/abs/2612.20040)** Quadratic Dirac fermions and spin-Chern topology in two-dimensional antiferromagnetic CrTe (arXiv)
+
+1. **[2612.20042v1](https://arxiv.org/abs/2612.20042)** Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems (arXiv)
+
+1. **[2612.20050v1](https://arxiv.org/abs/2612.20050)** Opposite Effects of Band Geometry on Charge Order in Massive Dirac Landau Levels (arXiv)
+
+1. **[2612.20073v1](https://arxiv.org/abs/2612.20073)** A magneto-elastoplastic constitutive framework for ferromagnetic materials: Coupled evolution of dislocations and magnetic domains (arXiv)
+
+1. **[2612.20128v1](https://arxiv.org/abs/2612.20128)** Wave-like transport of a memory-driven active particle in periodic and disordered media (arXiv)
+
+1. **[2612.20141v1](https://arxiv.org/abs/2612.20141)** Cryogenic refrigeration and specimen thermalisation: From cooling power to reliable low-temperature measurements (arXiv)
+
+1. **[2612.20153v1](https://arxiv.org/abs/2612.20153)** The Hidden Role of Racah Parameters in Controlling the Thermal Response of Mn4+ Luminescence (arXiv)
+
+1. **[2612.20177v1](https://arxiv.org/abs/2612.20177)** Three-body electroviscosity of screened-repulsive spheres: Sign reversal beyond effective hard-sphere mapping (arXiv)
+
+1. **[2612.20224v1](https://arxiv.org/abs/2612.20224)** Resolving the $A$-pocket mystery in infinite-layer nickelates from first principles calculations and X-ray absorption spectroscopy (arXiv)
+
+1. **[2612.20227v1](https://arxiv.org/abs/2612.20227)** A machine-learned embedded-atom potential with spin-dependent angular terms for magnetostructural transformations (arXiv)
+
+1. **[2612.20336v1](https://arxiv.org/abs/2612.20336)** Spontaneous phonon rotation in nonmagnetic $\mathcal{P}$- and $\mathcal{T}$-symmetric crystals (arXiv)
+
+1. **[2612.20374v1](https://arxiv.org/abs/2612.20374)** Geometrical and Topological Properties of Disordered Ultradense Stealthy Hyperuniform Disk Packings (arXiv)
+
+1. **[2612.20398v1](https://arxiv.org/abs/2612.20398)** Angle-resolved thermoelectric transport in EuTi$_3$Bi$_4$ (arXiv)
+
+1. **[2612.20410v1](https://arxiv.org/abs/2612.20410)** Self-Intercalation induced Triple-$Q$ Noncoplanar Magnetic Order with Local Scalar Spin Chirality in van der Waals Cr$_{4.92}$Te$_{8}$ (arXiv)
+
+1. **[2612.20417v1](https://arxiv.org/abs/2612.20417)** Large Anomalous Hall Response with Pronounced Thickness Dependence in EuTi$_3$Bi$_4$ (arXiv)
+
+1. **[2612.20421v1](https://arxiv.org/abs/2612.20421)** Beyond Bond Dimension: Neural Backflow String-Bond States for Chiral Topological Order (arXiv)
+
+1. **[2612.20426v1](https://arxiv.org/abs/2612.20426)** Hydrogen solution energy in bct V-Fe hydrides: the role of local Fe coordination and magnetic state (arXiv)
+
+1. **[2612.20488v1](https://arxiv.org/abs/2612.20488)** Spontaneous Loop-Current-Order-Induced Massive Dirac Magnetism and Chiral Topological Superconductivity (arXiv)
+
+1. **[2612.20532v1](https://arxiv.org/abs/2612.20532)** Disorder-Driven Conduction and Negative Thermoresistive Behaviour of Manganese-Substituted Brownmillerite: Structural, Topographical, Electrical and Optical Properties (arXiv)
+
+1. **[2612.20540v1](https://arxiv.org/abs/2612.20540)** Composite fermion theory of quantum-geometry-driven fractional quantization and transition beyond Landau-level paradigm (arXiv)
+
+1. **[2612.20545v1](https://arxiv.org/abs/2612.20545)** Robust RKKY-like Magnetism in a Dense-Moment Metal with Nonmagnetic-Site Disorder (arXiv)
+
+1. **[2612.20563v1](https://arxiv.org/abs/2612.20563)** Spin coherence of boron-vacancy centers in atomically-thin hexagonal boron nitride (arXiv)
+
+1. **[2612.20696v1](https://arxiv.org/abs/2612.20696)** The structural stability and lattice dynamics of YCo$_5$ and Y(Co$_{1-x}$Cu$_x$)$_5$ alloys (arXiv)
+
+1. **[2612.20705v1](https://arxiv.org/abs/2612.20705)** Large deviations of nonstationary mass transfer in a weakly asymmetric zero-range process: an exact inverse-scattering solution (arXiv)
+
+1. **[2612.20724v1](https://arxiv.org/abs/2612.20724)** Task-adaptive physical reservoir computing through collective-mode selection in skyrmion spring oscillator (arXiv)
+
+1. **[2612.20731v1](https://arxiv.org/abs/2612.20731)** Interfacial Engineering of Anisotropic Magnetotransport in Non-Collinear Antiferromagnet-Based IrMn3/Py and IrMn3/Au Bilayers (arXiv)
+
+1. **[2612.20764v1](https://arxiv.org/abs/2612.20764)** Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery (arXiv)
+
+1. **[2612.20882v1](https://arxiv.org/abs/2612.20882)** Phase-rigid superconductivity in short nanowires due to non-Hermitian skin effect (arXiv)
+
+1. **[2612.20895v1](https://arxiv.org/abs/2612.20895)** Molecular Dynamics Study of Rayleigh--Taylor Instability at Liquid-Liquid Interfaces (arXiv)
+
+1. **[2612.20918v1](https://arxiv.org/abs/2612.20918)** Quantum phase transition in a two-band $s_\pm$ superconductor with nonmagnetic impurities (arXiv)
+
+1. **[2612.20971v1](https://arxiv.org/abs/2612.20971)** Floquet states resolved: band, orbital, and layer character from real-time TDDFT (arXiv)
+
+1. **[2612.20982v1](https://arxiv.org/abs/2612.20982)** Machine Learning-Accelerated Search for Half-Heusler Compounds with Low Lattice Thermal Conductivity (arXiv)
+
+1. **[2612.21011v1](https://arxiv.org/abs/2612.21011)** Two-band superconductivity in NbSe_(1.8)Te_(0.2) (arXiv)
+
+1. **[2612.21052v1](https://arxiv.org/abs/2612.21052)** Cross-Validated Charge Noise Analysis in FD-SOI Quantum Dots at Millikelvin Temperatures (arXiv)
+
+1. **[2612.21053v1](https://arxiv.org/abs/2612.21053)** Majorana zero modes and mobility edges in a long-range Kitaev chain with a quasiperiodic potential (arXiv)
+
+1. **[2612.21072v1](https://arxiv.org/abs/2612.21072)** Amplification and Entanglement From Quantum Fluctuations in a Quantum Hall Double Layer (arXiv)
+
+1. **[2612.21089v1](https://arxiv.org/abs/2612.21089)** Nanoscale quality-factor collapse and avoided-crossing phonon conversion at a van der Waals step (arXiv)
+
+1. **[2612.21112v1](https://arxiv.org/abs/2612.21112)** Hot exchange-only spin qubits in silicon at 1.5 kelvin and zero magnetic field (arXiv)
+
+1. **[2612.21123v1](https://arxiv.org/abs/2612.21123)** Catalan Criticality in the Prime-Leaf Tree Gas: Entanglement Scaling, Quantum Bush Collapse, and Complex Airy Universality (arXiv)
+
+1. **[2612.21144v1](https://arxiv.org/abs/2612.21144)** Feedback-induced bistability at an Andreev parity crossing in a quantum-dot Josephson junction (arXiv)
+
+1. **[2612.21177v1](https://arxiv.org/abs/2612.21177)** Nuclear-Magnetic Interference Identifies Altermagnets and Electronic Band Symmetry (arXiv)
+
+1. **[2612.21263v1](https://arxiv.org/abs/2612.21263)** Fractional Hall drag and counterpropagating edge modes in reverse-flux composite fermion states of lattice bosons (arXiv)
+
+1. **[2612.21271v1](https://arxiv.org/abs/2612.21271)** Capturing the phonon-defect interaction with femtosecond electron diffuse scattering (arXiv)
+
+1. **[2612.21327v1](https://arxiv.org/abs/2612.21327)** Theoretical study of liquid menisci in narrow slits: Effect of disjoining pressure and implication for nanofluidics (arXiv)
+
+1. **[2612.21333v1](https://arxiv.org/abs/2612.21333)** Exchange interactions in altermagnetic CrSb. I. Chiral magnon splitting (arXiv)
+
+1. **[2612.21347v1](https://arxiv.org/abs/2612.21347)** Impact of off-stoichiometry on magnetic damping in epitaxial Y$_{3}$Fe$_{5}$O$_{12}$ films prepared by single-target sputtering (arXiv)
+
+1. **[2612.21351v1](https://arxiv.org/abs/2612.21351)** An atomic-wavefunction route to rapid screening of rare-earth magnetic anisotropy: Crystal-field levels and anisotropy in RCo$_5$ (arXiv)
+
+1. **[2612.21458v1](https://arxiv.org/abs/2612.21458)** Phonon Drag Nonlinear Anomalous Nernst Effect (arXiv)
+
+1. **[2612.21532v1](https://arxiv.org/abs/2612.21532)** Local electronic states of ordered and disordered Kondo insulator YbB$_{12}$(001) surfaces (arXiv)
+
+1. **[2612.21554v1](https://arxiv.org/abs/2612.21554)** A periodic table of quantum geometric inequalities (arXiv)
+
+1. **[2612.21652v1](https://arxiv.org/abs/2612.21652)** Quantum Monte Carlo calculation of critical temperature of flat-band superconductivity in the Lieb-lattice Hubbard model (arXiv)
+
+1. **[2612.21681v1](https://arxiv.org/abs/2612.21681)** Host-parity-dependent dynamics of a mobile impurity in a driven disordered Kitaev chain (arXiv)
+
+1. **[2612.21730v1](https://arxiv.org/abs/2612.21730)** High - Temperature Superconductivity - A Change of Theoretical Milestones (arXiv)
+
+1. **[2612.21753v1](https://arxiv.org/abs/2612.21753)** Optimal-transport bounds on the quantum geometric response (arXiv)
+
+1. **[2612.21762v1](https://arxiv.org/abs/2612.21762)** Interaction-complete hierarchies of equations of motion for strongly correlated dissipative quantum impurities (arXiv)
+
+1. **[2612.21778v1](https://arxiv.org/abs/2612.21778)** Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$ (arXiv)
+
+1. **[2612.21808v1](https://arxiv.org/abs/2612.21808)** Optically induced charge transfer in a topological insulator observed with 10.8 eV time-resolved photoemission spectroscopy (arXiv)
+
+1. **[2612.21821v1](https://arxiv.org/abs/2612.21821)** Spin-group symmetry indicated magnetic-order orientation enantiomers (arXiv)
+
+1. **[2612.21836v1](https://arxiv.org/abs/2612.21836)** Insights into the Interlayer Dzyaloshinskii-Moriya Interaction in Epitaxial Co/Ir/Co/Pt Heterostructures (arXiv)
+
+1. **[2612.21864v1](https://arxiv.org/abs/2612.21864)** Interpretable prediction of intrinsic spin Hall conductivity in Pt-containing crystals using structural and electronic descriptors (arXiv)
+
+1. **[2612.21866v1](https://arxiv.org/abs/2612.21866)** N\'eel-Controlled Interfacial Spin Chemistry in Altermagnetic Hematite (arXiv)
+
+1. **[2612.21872v1](https://arxiv.org/abs/2612.21872)** Efficient Wannier interpolation for transition metal dichalcogenide homobilayers over a wide range of twist angles (arXiv)
+
+1. **[2612.21881v1](https://arxiv.org/abs/2612.21881)** Frequency as a Selective Switch: Distinct Pathways to Metallization and Localization in a Half-Filled Photo-Driven Peierls-Hubbard Model (arXiv)
+
+1. **[2612.21899v1](https://arxiv.org/abs/2612.21899)** Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems (arXiv)
+
+1. **[2612.21912v1](https://arxiv.org/abs/2612.21912)** Theory of Excitonic Exceptional Points Under Tilted Magnetic Fields in MoSe$_2$ Monolayers (arXiv)
+
+1. **[2612.21951v1](https://arxiv.org/abs/2612.21951)** Singular quantum geometry at a superconducting Lifshitz transition (arXiv)
+
+1. **[2612.21961v1](https://arxiv.org/abs/2612.21961)** How learning shapes connectivity in low-rank recurrent neural networks (arXiv)
+
+1. **[2612.21984v1](https://arxiv.org/abs/2612.21984)** Contrasting orbital and Zeeman responses of $s$- and $p$-shell excitonic transitions in a single GaAlAs quantum dot (arXiv)
+
+1. **[2612.22064v1](https://arxiv.org/abs/2612.22064)** CrB4: An Ambient-Pressure Candidate for Unconventional Superconductivity Promoted by Altermagnetic Spin Fluctuations (arXiv)
+
+1. **[2612.22071v1](https://arxiv.org/abs/2612.22071)** Floquet engineering of Chern topology in altermagnetic mirror Chern insulators (arXiv)
+
+1. **[2612.22077v1](https://arxiv.org/abs/2612.22077)** Generalized Bloch Dynamics of Dissipative Two-Level Systems in Molecular and Condensed Matter Physics (arXiv)
+
+1. **[2612.22082v1](https://arxiv.org/abs/2612.22082)** Evaluation of first-principles Hubbard and Hund corrected DFT for defect formation energies in non-magnetic transition metal oxides (arXiv)
+
+1. **[2612.22126v1](https://arxiv.org/abs/2612.22126)** Spin-orbit coupling and phonon-driven charge order in the Kane-Mele-Holstein model (arXiv)
+
+1. **[2612.22153v1](https://arxiv.org/abs/2612.22153)** FUSED: An electron-density foundation model for large-scale materials (arXiv)
+
+1. **[2612.22245v1](https://arxiv.org/abs/2612.22245)** Growth-temperature control of phonon transport in scandium nitride thin films beyond finite-size effects (arXiv)
+
+1. **[2612.22261v1](https://arxiv.org/abs/2612.22261)** Critical behavior of the susceptible-infected-recovered model with quenched superspreaders and strong disorder (arXiv)
+
+1. **[2612.22386v1](https://arxiv.org/abs/2612.22386)** Chirality without polarity: symmetry-driven second-order optical responses between penta-B$_2$P polymorphs (arXiv)
+
+1. **[2612.22390v1](https://arxiv.org/abs/2612.22390)** Many-body magic and the non-Hermitian skin effect in Hatano-Nelson chains (arXiv)
+
+1. **[2612.22398v1](https://arxiv.org/abs/2612.22398)** Detection of Competing Antiferromagnetic Interlayer Coupling in Bulk Ferromagnetic CrSiTe3 via ESR (arXiv)
+
+1. **[2612.22429v1](https://arxiv.org/abs/2612.22429)** Coupling diffusing particles through surface encounters (arXiv)
+
+1. **[2612.22484v1](https://arxiv.org/abs/2612.22484)** Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+\delta}$Se (arXiv)
+
+1. **[2612.22490v2](https://arxiv.org/abs/2612.22490)** Information Thermodynamics of Electronic Frequency and Phase Synchronization (arXiv)
+
+1. **[2612.22532v1](https://arxiv.org/abs/2612.22532)** Machine-checked limits of topological qubits (arXiv)
+
+1. **[2612.22539v1](https://arxiv.org/abs/2612.22539)** Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs (arXiv)
+
+1. **[2612.22540v1](https://arxiv.org/abs/2612.22540)** Single-atom transport near unitarity through an ultracold gas beyond mean drag (arXiv)
+
+1. **[2612.22559v1](https://arxiv.org/abs/2612.22559)** Rich Charge Density Wave Landscape in the Kagome Metals $A\mathrm{Nb}_6X_6$ (arXiv)
+
+1. **[2612.22590v1](https://arxiv.org/abs/2612.22590)** Twist Redistribution and Mechanical Work Driven by Traveling Growth in a Pre-Twisted Self-Oscillating Gel (arXiv)
+
+1. **[2612.22591v1](https://arxiv.org/abs/2612.22591)** Complementary variational principles for the thermal conductivity of stochastic energy exchange processes (arXiv)
+
+1. **[2612.22607v1](https://arxiv.org/abs/2612.22607)** Persistence in zero temperature dynamics in the Hopfield model (arXiv)
+
+1. **[2612.22615v1](https://arxiv.org/abs/2612.22615)** From Altermagnetic Multipoles to Charge and Pairing Order (arXiv)
+
+1. **[2612.22635v1](https://arxiv.org/abs/2612.22635)** Spinon plasmons in quantum spin ice (arXiv)
+
+1. **[2612.22648v1](https://arxiv.org/abs/2612.22648)** Subgap optical absorption via collective modes in flat-band superconductors (arXiv)
+
+1. **[2612.22653v1](https://arxiv.org/abs/2612.22653)** Entanglement-based inverse design of chiral topological phases (arXiv)
+
+1. **[2612.22678v2](https://arxiv.org/abs/2612.22678)** Plasmons and quantum geometry in superconducting flat-band systems (arXiv)
+
+1. **[2612.22737v1](https://arxiv.org/abs/2612.22737)** Quantization Law for Magic Angles in Chiral Twisted Bilayer Graphene (arXiv)
+
+1. **[2612.22740v1](https://arxiv.org/abs/2612.22740)** Josephson diode effect and $4\pi$-periodic pure spin supercurrent in $p_x$-wave triplet superconductor/$p$-wave magnet junctions (arXiv)
+
+1. **[2612.22808v1](https://arxiv.org/abs/2612.22808)** Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy (arXiv)
+
+1. **[2612.22908v1](https://arxiv.org/abs/2612.22908)** Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning (arXiv)
+
+1. **[2612.22956v1](https://arxiv.org/abs/2612.22956)** Spontaneous Symmetry Breaking on Quantum Impurities in Critical Heisenberg Magnets (arXiv)
+
+1. **[2510.01584v2](https://arxiv.org/abs/2510.01584)** Directionality and quantum backfire in continuous-time quantum walks from delocalized states: Exact results (arXiv)
+
+1. **[2612.17972v1](https://arxiv.org/abs/2612.17972)** Universal Behavior of Transport Properties in Infinite-Layer Nickelates (arXiv)
+
+1. **[2612.19073v1](https://arxiv.org/abs/2612.19073)** Electrical Transport and Mechanical Performance of Expandable Graphite-Carbon Fiber modified Portland Slag and Pozzolana Cement Composites (arXiv)
+
+1. **[2612.19089v1](https://arxiv.org/abs/2612.19089)** Topological parity protection and Anderson orthogonality catastrophe in the Fermi Polaron (arXiv)
+
+1. **[2612.19136v1](https://arxiv.org/abs/2612.19136)** Unraveling a Molecular Chameleon Effect in GLUT1/GLUT5 Transport of Sugar-Functionalized Boron Clusters: A Trojan Horse Strategy for BNCT Delivery (arXiv)
+
+1. **[2612.19244v1](https://arxiv.org/abs/2612.19244)** Classical Simulation of Fermionic Quantum Circuits using Excitation Propagation (arXiv)
+
+1. **[2612.19248v1](https://arxiv.org/abs/2612.19248)** Tensor Network Methods for Excited States: From Vibrations to Electrons (arXiv)
+
+1. **[2612.19250v1](https://arxiv.org/abs/2612.19250)** Spin-based readout of the mechanical motion of a levitated ferromagnet (arXiv)
+
+1. **[2612.19269v1](https://arxiv.org/abs/2612.19269)** Chiral Twist Defects in Quantum Electrodynamics (arXiv)
+
+1. **[2612.19449v1](https://arxiv.org/abs/2612.19449)** The neutral gap and topological triviality of the Laughlin state on a thin torus (arXiv)
+
+1. **[2612.19469v1](https://arxiv.org/abs/2612.19469)** Unified Neural Ansatz for SU(2) Lattice Gauge Theory with Dynamical Fermions in 2+1 Dimensions (arXiv)
+
+1. **[2612.20220v1](https://arxiv.org/abs/2612.20220)** Trustworthy materials discovery from machine learning at a fraction of ab initio cost (arXiv)
+
+1. **[2612.20718v1](https://arxiv.org/abs/2612.20718)** Decoupling transduction efficiency and substrate loss in thin-film AlN surface-acoustic-wave resonators on epitaxy constrained substrates (arXiv)
+
+1. **[2612.20804v1](https://arxiv.org/abs/2612.20804)** Screened Coulomb interactions in deformed semiconductor nanotubes: a boundary integral approach (arXiv)
+
+1. **[2612.20820v1](https://arxiv.org/abs/2612.20820)** Phase transitions from holography to spin glass via a spontaneous symmetry breaking in $d$-commuting SYK model (arXiv)
+
+1. **[2612.20966v1](https://arxiv.org/abs/2612.20966)** Symmetry resolved entanglement entropies and spectrum in the free Schr\"odinger field theory at finite density (arXiv)
+
+1. **[2612.21074v1](https://arxiv.org/abs/2612.21074)** Can a Quantum Impurity Lose an Infinite Amount of Entropy upon Cooling? (arXiv)
+
+1. **[2612.21401v1](https://arxiv.org/abs/2612.21401)** CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis (arXiv)
+
+1. **[2612.21698v1](https://arxiv.org/abs/2612.21698)** Quantification of elastic anisotropy for differentiating myoblasts based on nematic liquid crystal modeling (arXiv)
+
+1. **[2612.21738v1](https://arxiv.org/abs/2612.21738)** Large-scale configuration interaction for nuclear structure: A heat-bath selection algorithm (arXiv)
+
+1. **[2612.21770v1](https://arxiv.org/abs/2612.21770)** Work extraction from monitored quantum trajectories with a finite quantum memory (arXiv)
+
+1. **[2612.21860v1](https://arxiv.org/abs/2612.21860)** Helicity-resolved band structure of one-dimensional chiral photonic crystals: Hill, Mathieu, and Kronig-Penney formulations (arXiv)
+
+1. **[2612.21893v1](https://arxiv.org/abs/2612.21893)** Dynamical readout enrichment for quantum reservoir computing (arXiv)
+
+1. **[2612.21916v1](https://arxiv.org/abs/2612.21916)** Large deviations and fluctuations in the sparse edge-two-star-triangle exponential random graph model (arXiv)
+
+1. **[2612.21958v1](https://arxiv.org/abs/2612.21958)** Analytical set-up for measuring the Infrared Spectral Emissivity of Materials at High Temperature and Microscale (arXiv)
+
+1. **[2612.21989v1](https://arxiv.org/abs/2612.21989)** Harmonicity and the geodesic rule for topological defects (arXiv)
+
+1. **[2612.22127v1](https://arxiv.org/abs/2612.22127)** Plasmonic Mobility Edges through Resonant Light-Matter Coupling (arXiv)
+
+1. **[2612.22150v1](https://arxiv.org/abs/2612.22150)** Stability and Thermodynamic Limit of $N+M$ Fermion Systems with Point Interactions (arXiv)
+
+1. **[2612.22201v1](https://arxiv.org/abs/2612.22201)** Anomalous Klein-type sub-barrier transmission in fractional quantum mechanics (arXiv)
+
+1. **[2612.22258v1](https://arxiv.org/abs/2612.22258)** Single-Molecule Optical Spin Detection at Room Temperature (arXiv)
+
+1. **[2612.22400v1](https://arxiv.org/abs/2612.22400)** Lattice realization of the fermion-rotor model (arXiv)
+
+1. **[2612.22445v1](https://arxiv.org/abs/2612.22445)** Localization of exciton-polaritons in topological honeycomb lattices with disorder (arXiv)
+
+1. **[2612.22582v1](https://arxiv.org/abs/2612.22582)** Polyconvex quantum constitutive networks: Physics-constrained learning of hyperelastic material behaviour (arXiv)
+
+1. **[2612.22603v1](https://arxiv.org/abs/2612.22603)** Machine learned semilocal model for exact exchange: Energies and optimized effective potentials (arXiv)
+
+1. **[2612.22651v1](https://arxiv.org/abs/2612.22651)** Direct Detection of Light Dark Matter via Nitrogen-Vacancy Spin Transitions (arXiv)
+
+1. **[2612.22801v1](https://arxiv.org/abs/2612.22801)** Emission Polarization as a Rapid Screening Tool for the Single-Photon Purity of Room-Temperature Emitters in Drop-Cast Hexagonal Boron Nitride (arXiv)
+
+1. **[2612.22884v1](https://arxiv.org/abs/2612.22884)** Reaching quantum speed limit in a photonic lattice (arXiv)
+
+
+
+
 
 
 ---
