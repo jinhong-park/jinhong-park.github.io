@@ -1,0 +1,289 @@
+---
+layout: post
+title:  "weekly picks (Dec 3 week 2026)"
+date:   2026-12-21 00:16:27
+categories: 2026dec
+---
+
+{% include image.html url="/images/2026dec3weeks.png" caption="A WordCloud of 2026 December 3rd week collection" width=300 align="center" %}
+
+
+===Qwen & Hermes' pick===
+
+
+===This week's pick===
+
+
+
+<details id="myDetails">
+  <summary> Unfold/Fold </summary>
+  {% capture markdowncontent %}
+
+
+
+---
+12/21
+
+
+1. **[s41598-026-83586-0](https://www.nature.com/articles/s41598-026-83586-0)** A hybrid variational mode decomposition and deep learning framework for data-driven fault detection and classification in microgrids (Scientific Reports)
+
+1. **[s41598-026-84658-x](https://www.nature.com/articles/s41598-026-84658-x)** Strong reflection of long-wavelength phonons by a single molecular kink suppresses heat transport in poorly aligned polymer chains (Scientific Reports)
+
+1. **[2612.29459v1](https://arxiv.org/abs/2612.29459)** Deep machine learning interatomic potential for vanadium oxide (arXiv)
+
+1. **[2612.29516v1](https://arxiv.org/abs/2612.29516)** Higgs-Mediated Pinning of Electromagnetic Modes to the Pair-Breaking Edge (arXiv)
+
+1. **[2612.29530v1](https://arxiv.org/abs/2612.29530)** Ergodic in Fock Space, Frozen in Real Space: NEE phase in a Disorder-Free Model (arXiv)
+
+1. **[2612.29534v1](https://arxiv.org/abs/2612.29534)** Exact Constraints on Frustrated Quantum Magnets from Reflection Positivity (arXiv)
+
+1. **[2612.29555v1](https://arxiv.org/abs/2612.29555)** Symmetry-resolved gaps of the square-lattice quantum dimer model from neural-network-guided reptation quantum Monte Carlo (arXiv)
+
+1. **[2612.29588v1](https://arxiv.org/abs/2612.29588)** Influence of AlN Buffer Layer Texture on NbN and NbTiN Thin Films (arXiv)
+
+1. **[2612.29606v1](https://arxiv.org/abs/2612.29606)** Qusager, An Agentic Workflow for Coupled Heat and Charge Transport (arXiv)
+
+1. **[2612.29713v1](https://arxiv.org/abs/2612.29713)** Dynamics of topological spin textures in disordered FeGe thin films (arXiv)
+
+1. **[2612.29734v1](https://arxiv.org/abs/2612.29734)** Strengths and limitations of a strong-coupling impurity solver for dynamical mean-field theory (arXiv)
+
+1. **[2612.29760v1](https://arxiv.org/abs/2612.29760)** Critical behavior of two-dimensional Heisenberg magnets with easy-axis and easy-plane single-ion anisotropy (arXiv)
+
+1. **[2612.29772v1](https://arxiv.org/abs/2612.29772)** Evolution of anisotropy fields and Curie temperature in ultra-thin self-intercalated Fe5GeTe2 epitaxial films probed by multimode X-ray magnetic circular dichroism (arXiv)
+
+1. **[2612.29794v1](https://arxiv.org/abs/2612.29794)** Antisymmetric thermoelectric effect driven by polarization mode coupling in ferroaxial metals without time-reversal symmetry breaking (arXiv)
+
+1. **[2612.29825v1](https://arxiv.org/abs/2612.29825)** Bond-resolved lattice dynamics across the $\alpha\rightarrow\omega\rightarrow\beta$ structural transitions of zirconium probed by EXAFS (arXiv)
+
+1. **[2612.29845v1](https://arxiv.org/abs/2612.29845)** Geometric and topological quantum criticality in the diluted Haldane model (arXiv)
+
+1. **[2612.29897v1](https://arxiv.org/abs/2612.29897)** Self-Organization in Binary Mixtures of Ferromagnetic and Antiferromagnetic Skyrmions (arXiv)
+
+1. **[2612.29916v1](https://arxiv.org/abs/2612.29916)** Quantum geometry encoded in phonon angular momentum (arXiv)
+
+1. **[2612.29923v1](https://arxiv.org/abs/2612.29923)** Hall Effects by Parametric Driving (arXiv)
+
+1. **[2612.29931v1](https://arxiv.org/abs/2612.29931)** Coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet Ba3MnTa2O9 (arXiv)
+
+1. **[2612.29945v1](https://arxiv.org/abs/2612.29945)** Observation of Critical Entanglement in Non-Hermitian Topological Phases (arXiv)
+
+1. **[2612.29972v1](https://arxiv.org/abs/2612.29972)** Superstructures and magnetic orders in heavily Cu-substituted (Fe$_{1-x}$Cu$_x$)$_{1+y}$Te (arXiv)
+
+1. **[2612.29973v1](https://arxiv.org/abs/2612.29973)** Composite Fermion Zero Modes and the Topology of Fractional Chern Insulators (arXiv)
+
+1. **[2612.30008v1](https://arxiv.org/abs/2612.30008)** Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials (arXiv)
+
+1. **[2612.30066v1](https://arxiv.org/abs/2612.30066)** PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields (arXiv)
+
+1. **[2612.30081v1](https://arxiv.org/abs/2612.30081)** Orbital-Order-Driven Altermagnetism with Tunable Spin Transport and Floquet-Engineered Odd-Parity Symmetries (arXiv)
+
+1. **[2612.30092v1](https://arxiv.org/abs/2612.30092)** Wigner entropy production in Gaussian continuous-variable systems: Geometric decomposition and relaxation time bound (arXiv)
+
+1. **[2612.30127v1](https://arxiv.org/abs/2612.30127)** Twisted Bilayer Graphene Hot-Electron Dynamics Near the Magic Angle (arXiv)
+
+1. **[2612.30150v1](https://arxiv.org/abs/2612.30150)** Inverse Scattering Method Solves the Problem of Full Statistics of Local Time in the Symmetric Simple Exclusion Process (arXiv)
+
+1. **[2612.30160v1](https://arxiv.org/abs/2612.30160)** System size dependence of shear band thickness in cyclically sheared glasses (arXiv)
+
+1. **[2612.30177v1](https://arxiv.org/abs/2612.30177)** Addendum: Theory of tunnel magnetoresistance in magnetic tunnel junctions with hexagonal boron nitride barriers: mechanism and application to ferromagnetic alloy electrodes (arXiv)
+
+1. **[2612.30205v1](https://arxiv.org/abs/2612.30205)** Nonvolatile Ferroelectric Switching of the Anomalous Spin Hall Effect in MnBi$_{2}$Te$_{4}$/In$_{2}$Se$_{3}$ Heterostructures (arXiv)
+
+1. **[2612.30272v1](https://arxiv.org/abs/2612.30272)** A site-resolved representation for language-model reasoning on large crystals (arXiv)
+
+1. **[2612.30273v1](https://arxiv.org/abs/2612.30273)** ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing (arXiv)
+
+1. **[2612.30316v1](https://arxiv.org/abs/2612.30316)** Geometric Berezinskii-Kosterlitz-Thouless Transition in Two-Sided Level Set Percolation of the Discrete Gaussian Free Field (arXiv)
+
+1. **[2612.30325v1](https://arxiv.org/abs/2612.30325)** Effect of impurities on the superheating field of superconductors near the type-I--type-II boundary: Implications for impurity-diffused niobium (arXiv)
+
+1. **[2612.30392v1](https://arxiv.org/abs/2612.30392)** Pairing-fluctuation-induced Instability of Fulde-Ferrell Superfluids in Unitary Ultracold Fermi Gases in Three-Dimensional Optical Lattices (arXiv)
+
+1. **[2612.30425v1](https://arxiv.org/abs/2612.30425)** Two-fluid hydrodynamics with fermionic quasiparticles in a superfluid Fermi gas (arXiv)
+
+1. **[2612.30463v1](https://arxiv.org/abs/2612.30463)** Dynamics of hopping-based spin manipulation in germanium heterostructures (arXiv)
+
+1. **[2612.30479v1](https://arxiv.org/abs/2612.30479)** Classification of delicate and multigap topological bands protected by momentum-preserving symmetries (arXiv)
+
+1. **[2612.30493v1](https://arxiv.org/abs/2612.30493)** Intersite Spin-Orbit Coupling as a Topological Band Mechanism (arXiv)
+
+1. **[2612.30504v1](https://arxiv.org/abs/2612.30504)** Long-Time Spectral Signatures of Dissipative Quantum Chaos (arXiv)
+
+1. **[2612.30524v1](https://arxiv.org/abs/2612.30524)** Structured light writes real-space Chern textures in topological insulator films (arXiv)
+
+1. **[2612.30530v1](https://arxiv.org/abs/2612.30530)** Magneto-optical diffraction as a reciprocal-space probe of skyrmion-lattice ordering (arXiv)
+
+1. **[2612.30567v1](https://arxiv.org/abs/2612.30567)** Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice (arXiv)
+
+1. **[2612.30568v1](https://arxiv.org/abs/2612.30568)** Magnetic interactions and spin-flop transition in LiFeP$_2$O$_7$ (arXiv)
+
+1. **[2612.30590v1](https://arxiv.org/abs/2612.30590)** Lattice flux attachment as a framing problem (arXiv)
+
+1. **[2612.30610v1](https://arxiv.org/abs/2612.30610)** Tunable vortex lattices and supersolid-like properties in rotating binary Bose-Einstein condensates (arXiv)
+
+1. **[2612.30618v1](https://arxiv.org/abs/2612.30618)** Restoring boundary-induced effects in open-chain simulations of one-dimensional extended Bose-Hubbard model (arXiv)
+
+1. **[2612.30634v1](https://arxiv.org/abs/2612.30634)** Density functional perturbation theory for meta-GGA functionals: commensurate and incommensurate perturbations (arXiv)
+
+1. **[2612.30705v1](https://arxiv.org/abs/2612.30705)** Quantum kinetic theory for the ultrafast dynamics of superconductors (arXiv)
+
+1. **[2612.30730v1](https://arxiv.org/abs/2612.30730)** Chemical Control of Competing Electronic Orders through Dilute Chain Substitution in ZrTe$_3$ (arXiv)
+
+1. **[2612.30891v1](https://arxiv.org/abs/2612.30891)** Noise-driven ionic transport in single-walled carbon nanotubes (arXiv)
+
+1. **[2612.30921v1](https://arxiv.org/abs/2612.30921)** Probing van der Waals interactions with halo state spectroscopy (arXiv)
+
+1. **[2612.30980v1](https://arxiv.org/abs/2612.30980)** Doping-induced quantum critical point and thermodynamics in the doped Hubbard model (arXiv)
+
+1. **[2612.31003v1](https://arxiv.org/abs/2612.31003)** Order and Packing of Hard Particles in Two Dimensions: Shape, Symmetry, and Phase Boundaries (arXiv)
+
+1. **[2612.31064v1](https://arxiv.org/abs/2612.31064)** Josephson dynamics in a continuously driven polariton molecule revealed by multiport homodyne detection (arXiv)
+
+1. **[2612.31080v1](https://arxiv.org/abs/2612.31080)** Dynamical classification of active Brownian particles with self-induced shear thinning: rheometer-anchored experimental tests (arXiv)
+
+1. **[2612.31161v1](https://arxiv.org/abs/2612.31161)** Tilted antiferromagnetic skyrmion tubes in fcc-stacked multilayers: a minimal spin model (arXiv)
+
+1. **[2612.31207v1](https://arxiv.org/abs/2612.31207)** Anderson noise avalanche and sudden coherence destruction in photonic Su-Schrieffer-Heeger chains with random off-diagonal disorder (arXiv)
+
+1. **[2612.31225v1](https://arxiv.org/abs/2612.31225)** A theory of intermittency in active nematics at a low density of defects (arXiv)
+
+1. **[2612.31256v1](https://arxiv.org/abs/2612.31256)** How topological are the surface states of UTe$_2$? (arXiv)
+
+1. **[2612.31263v1](https://arxiv.org/abs/2612.31263)** Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption (arXiv)
+
+1. **[2612.31273v1](https://arxiv.org/abs/2612.31273)** Plasmons without a Drude weight in magic-angle twisted bilayer graphene (arXiv)
+
+1. **[2612.31295v1](https://arxiv.org/abs/2612.31295)** Static and dynamic optical response of symmetric and symmetry-broken twisted bilayer graphene (arXiv)
+
+1. **[2612.31312v1](https://arxiv.org/abs/2612.31312)** The three-body contact of the unitary Fermi gas (arXiv)
+
+1. **[2612.31332v1](https://arxiv.org/abs/2612.31332)** Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures (arXiv)
+
+1. **[2612.31347v1](https://arxiv.org/abs/2612.31347)** Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices (arXiv)
+
+1. **[2612.29500v1](https://arxiv.org/abs/2612.29500)** Mixed-state quantum topological order without topological entanglement (arXiv)
+
+1. **[2612.29949v1](https://arxiv.org/abs/2612.29949)** Boundary integral equations for multivalued director fields: Immersed bodies in 2D liquid crystals and active nematics (arXiv)
+
+1. **[2612.30030v1](https://arxiv.org/abs/2612.30030)** Asymptotic Decoupling of Thermodynamics and Quantum Theory in Quantum Thermodynamics (arXiv)
+
+1. **[2612.30105v1](https://arxiv.org/abs/2612.30105)** Symmetry breaking and chirality rectification in period-tripled nonlinear oscillators (arXiv)
+
+1. **[2612.30156v1](https://arxiv.org/abs/2612.30156)** Lieb's optimal flux problem at quarter filling on the square lattice (arXiv)
+
+1. **[2612.30184v1](https://arxiv.org/abs/2612.30184)** Dendritic gating and persistent activity enable effective local learning in model recurrent networks (arXiv)
+
+1. **[2612.30346v1](https://arxiv.org/abs/2612.30346)** Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits (arXiv)
+
+1. **[2612.30401v1](https://arxiv.org/abs/2612.30401)** Floquet-coherence-induced nonequilibrium energy transport in a driven spin-boson model with noncommuting bath couplings (arXiv)
+
+1. **[2612.30412v1](https://arxiv.org/abs/2612.30412)** First-order dissolution of quartet condensation by Pauli blocking at finite temperature (arXiv)
+
+1. **[2612.30432v1](https://arxiv.org/abs/2612.30432)** Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration (arXiv)
+
+1. **[2612.30517v1](https://arxiv.org/abs/2612.30517)** Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes (arXiv)
+
+1. **[2612.30535v1](https://arxiv.org/abs/2612.30535)** Dislocations in QCD: Superconductivity and Anomaly-induced Persistent Current (arXiv)
+
+1. **[2612.30541v1](https://arxiv.org/abs/2612.30541)** Contactless Magnetic Field and Temperature Sensing by Magneto-Optical Diffraction from Labyrinth Domains (arXiv)
+
+1. **[2612.30783v1](https://arxiv.org/abs/2612.30783)** Simultaneous magic trapping for two atomic transitions via polarization engineering (arXiv)
+
+1. **[2612.30957v1](https://arxiv.org/abs/2612.30957)** Manhattan-Style Josephson Junction Arrays for Compact Low-Loss Quantum Circuits (arXiv)
+
+1. **[2612.31012v1](https://arxiv.org/abs/2612.31012)** All-microwave CNOT through a strongly $ZZ$-coupled mediator transmon with hardware-aware optimal control (arXiv)
+
+1. **[2612.31182v1](https://arxiv.org/abs/2612.31182)** Quantum Kovacs Effect and the Role of Bath-Induced Coherence (arXiv)
+
+1. **[2612.31234v1](https://arxiv.org/abs/2612.31234)** Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature (arXiv)
+
+1. **[2612.31291v1](https://arxiv.org/abs/2612.31291)** Anisotropic Terahertz Lattice Modes of $\alpha$-Benzophenone (arXiv)
+
+1. **[2612.31354v1](https://arxiv.org/abs/2612.31354)** Bypassing slow metastable relaxation by shaping quantum fluctuations (arXiv)
+
+
+
+
+
+
+
+
+
+  {% endcapture %}
+  {{ markdowncontent | markdownify }}
+ </details>
+
+
+
+<style>
+  details {
+    margin: 10px 0;
+  }
+  summary {
+    cursor: pointer;
+  }
+
+
+</style>
+
+
+<script>
+    // MathJax 설정: $ 기호로도 인라인 수식 허용하게 만들기
+    window.MathJax = {
+      tex: { inlineMath: [['$','$'], ['\\(','\\)']] }
+    };
+
+    // MathJax 먼저 로드 (제일 위에!)
+    const mathjaxScript = document.createElement('script');
+    mathjaxScript.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js';
+    mathjaxScript.async = true;
+    document.head.appendChild(mathjaxScript);
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  // Wait for the DOM to be fully loaded
+  document.addEventListener('DOMContentLoaded', () => {
+    const details = document.getElementById('myDetails');
+
+    // Restore the state from localStorage
+    if (localStorage.getItem('detailsOpen') === 'true') {
+      details.setAttribute('open', '');
+    }
+    
+    // Save the state when the details element is toggled
+    details.addEventListener('toggle', () => {
+      localStorage.setItem('detailsOpen', details.open);
+    });
+  });
+</script>
+

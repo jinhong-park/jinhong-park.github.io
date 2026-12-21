@@ -6,9 +6,380 @@
 </description>
     <link>http://jinhong-park.github.io/</link>
     <atom:link href="http://jinhong-park.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 20 Dec 2026 17:36:21 +0900</pubDate>
-    <lastBuildDate>Sun, 20 Dec 2026 17:36:21 +0900</lastBuildDate>
-    <generator>Jekyll v4.4.1</generator>
+    <pubDate>Mon, 21 Dec 2026 14:43:53 +0900</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:43:53 +0900</lastBuildDate>
+    <generator>Jekyll v4.2.1</generator>
+    
+      <item>
+        <title>weekly picks (Dec 3 week 2026)</title>
+        <description>&lt;dl class=&quot;wp-caption aligncenter&quot; style=&quot;max-width: 300px&quot;&gt;
+
+&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/2026dec3weeks.png&quot; alt=&quot;A WordCloud of 2026 December 3rd week collection&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
+
+&lt;dd&gt;A WordCloud of 2026 December 3rd week collection&lt;/dd&gt;
+&lt;/dl&gt;
+
+&lt;p&gt;===Qwen &amp;amp; Hermes’ pick===&lt;/p&gt;
+
+&lt;p&gt;===This week’s pick===&lt;/p&gt;
+
+&lt;details id=&quot;myDetails&quot;&gt;
+  &lt;summary&gt; Unfold/Fold &lt;/summary&gt;
+  
+  
+&lt;hr /&gt;
+&lt;p&gt;12/21&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.nature.com/articles/s41598-026-83586-0&quot;&gt;s41598-026-83586-0&lt;/a&gt;&lt;/strong&gt; A hybrid variational mode decomposition and deep learning framework for data-driven fault detection and classification in microgrids (Scientific Reports)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.nature.com/articles/s41598-026-84658-x&quot;&gt;s41598-026-84658-x&lt;/a&gt;&lt;/strong&gt; Strong reflection of long-wavelength phonons by a single molecular kink suppresses heat transport in poorly aligned polymer chains (Scientific Reports)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29459&quot;&gt;2612.29459v1&lt;/a&gt;&lt;/strong&gt; Deep machine learning interatomic potential for vanadium oxide (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29516&quot;&gt;2612.29516v1&lt;/a&gt;&lt;/strong&gt; Higgs-Mediated Pinning of Electromagnetic Modes to the Pair-Breaking Edge (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29530&quot;&gt;2612.29530v1&lt;/a&gt;&lt;/strong&gt; Ergodic in Fock Space, Frozen in Real Space: NEE phase in a Disorder-Free Model (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29534&quot;&gt;2612.29534v1&lt;/a&gt;&lt;/strong&gt; Exact Constraints on Frustrated Quantum Magnets from Reflection Positivity (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29555&quot;&gt;2612.29555v1&lt;/a&gt;&lt;/strong&gt; Symmetry-resolved gaps of the square-lattice quantum dimer model from neural-network-guided reptation quantum Monte Carlo (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29588&quot;&gt;2612.29588v1&lt;/a&gt;&lt;/strong&gt; Influence of AlN Buffer Layer Texture on NbN and NbTiN Thin Films (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29606&quot;&gt;2612.29606v1&lt;/a&gt;&lt;/strong&gt; Qusager, An Agentic Workflow for Coupled Heat and Charge Transport (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29713&quot;&gt;2612.29713v1&lt;/a&gt;&lt;/strong&gt; Dynamics of topological spin textures in disordered FeGe thin films (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29734&quot;&gt;2612.29734v1&lt;/a&gt;&lt;/strong&gt; Strengths and limitations of a strong-coupling impurity solver for dynamical mean-field theory (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29760&quot;&gt;2612.29760v1&lt;/a&gt;&lt;/strong&gt; Critical behavior of two-dimensional Heisenberg magnets with easy-axis and easy-plane single-ion anisotropy (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29772&quot;&gt;2612.29772v1&lt;/a&gt;&lt;/strong&gt; Evolution of anisotropy fields and Curie temperature in ultra-thin self-intercalated Fe5GeTe2 epitaxial films probed by multimode X-ray magnetic circular dichroism (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29794&quot;&gt;2612.29794v1&lt;/a&gt;&lt;/strong&gt; Antisymmetric thermoelectric effect driven by polarization mode coupling in ferroaxial metals without time-reversal symmetry breaking (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29825&quot;&gt;2612.29825v1&lt;/a&gt;&lt;/strong&gt; Bond-resolved lattice dynamics across the $\alpha\rightarrow\omega\rightarrow\beta$ structural transitions of zirconium probed by EXAFS (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29845&quot;&gt;2612.29845v1&lt;/a&gt;&lt;/strong&gt; Geometric and topological quantum criticality in the diluted Haldane model (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29897&quot;&gt;2612.29897v1&lt;/a&gt;&lt;/strong&gt; Self-Organization in Binary Mixtures of Ferromagnetic and Antiferromagnetic Skyrmions (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29916&quot;&gt;2612.29916v1&lt;/a&gt;&lt;/strong&gt; Quantum geometry encoded in phonon angular momentum (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29923&quot;&gt;2612.29923v1&lt;/a&gt;&lt;/strong&gt; Hall Effects by Parametric Driving (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29931&quot;&gt;2612.29931v1&lt;/a&gt;&lt;/strong&gt; Coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet Ba3MnTa2O9 (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29945&quot;&gt;2612.29945v1&lt;/a&gt;&lt;/strong&gt; Observation of Critical Entanglement in Non-Hermitian Topological Phases (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29972&quot;&gt;2612.29972v1&lt;/a&gt;&lt;/strong&gt; Superstructures and magnetic orders in heavily Cu-substituted (Fe$&lt;em&gt;{1-x}$Cu$_x$)$&lt;/em&gt;{1+y}$Te (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29973&quot;&gt;2612.29973v1&lt;/a&gt;&lt;/strong&gt; Composite Fermion Zero Modes and the Topology of Fractional Chern Insulators (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30008&quot;&gt;2612.30008v1&lt;/a&gt;&lt;/strong&gt; Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30066&quot;&gt;2612.30066v1&lt;/a&gt;&lt;/strong&gt; PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30081&quot;&gt;2612.30081v1&lt;/a&gt;&lt;/strong&gt; Orbital-Order-Driven Altermagnetism with Tunable Spin Transport and Floquet-Engineered Odd-Parity Symmetries (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30092&quot;&gt;2612.30092v1&lt;/a&gt;&lt;/strong&gt; Wigner entropy production in Gaussian continuous-variable systems: Geometric decomposition and relaxation time bound (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30127&quot;&gt;2612.30127v1&lt;/a&gt;&lt;/strong&gt; Twisted Bilayer Graphene Hot-Electron Dynamics Near the Magic Angle (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30150&quot;&gt;2612.30150v1&lt;/a&gt;&lt;/strong&gt; Inverse Scattering Method Solves the Problem of Full Statistics of Local Time in the Symmetric Simple Exclusion Process (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30160&quot;&gt;2612.30160v1&lt;/a&gt;&lt;/strong&gt; System size dependence of shear band thickness in cyclically sheared glasses (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30177&quot;&gt;2612.30177v1&lt;/a&gt;&lt;/strong&gt; Addendum: Theory of tunnel magnetoresistance in magnetic tunnel junctions with hexagonal boron nitride barriers: mechanism and application to ferromagnetic alloy electrodes (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30205&quot;&gt;2612.30205v1&lt;/a&gt;&lt;/strong&gt; Nonvolatile Ferroelectric Switching of the Anomalous Spin Hall Effect in MnBi$&lt;em&gt;{2}$Te$&lt;/em&gt;{4}$/In$&lt;em&gt;{2}$Se$&lt;/em&gt;{3}$ Heterostructures (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30272&quot;&gt;2612.30272v1&lt;/a&gt;&lt;/strong&gt; A site-resolved representation for language-model reasoning on large crystals (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30273&quot;&gt;2612.30273v1&lt;/a&gt;&lt;/strong&gt; ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30316&quot;&gt;2612.30316v1&lt;/a&gt;&lt;/strong&gt; Geometric Berezinskii-Kosterlitz-Thouless Transition in Two-Sided Level Set Percolation of the Discrete Gaussian Free Field (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30325&quot;&gt;2612.30325v1&lt;/a&gt;&lt;/strong&gt; Effect of impurities on the superheating field of superconductors near the type-I–type-II boundary: Implications for impurity-diffused niobium (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30392&quot;&gt;2612.30392v1&lt;/a&gt;&lt;/strong&gt; Pairing-fluctuation-induced Instability of Fulde-Ferrell Superfluids in Unitary Ultracold Fermi Gases in Three-Dimensional Optical Lattices (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30425&quot;&gt;2612.30425v1&lt;/a&gt;&lt;/strong&gt; Two-fluid hydrodynamics with fermionic quasiparticles in a superfluid Fermi gas (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30463&quot;&gt;2612.30463v1&lt;/a&gt;&lt;/strong&gt; Dynamics of hopping-based spin manipulation in germanium heterostructures (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30479&quot;&gt;2612.30479v1&lt;/a&gt;&lt;/strong&gt; Classification of delicate and multigap topological bands protected by momentum-preserving symmetries (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30493&quot;&gt;2612.30493v1&lt;/a&gt;&lt;/strong&gt; Intersite Spin-Orbit Coupling as a Topological Band Mechanism (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30504&quot;&gt;2612.30504v1&lt;/a&gt;&lt;/strong&gt; Long-Time Spectral Signatures of Dissipative Quantum Chaos (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30524&quot;&gt;2612.30524v1&lt;/a&gt;&lt;/strong&gt; Structured light writes real-space Chern textures in topological insulator films (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30530&quot;&gt;2612.30530v1&lt;/a&gt;&lt;/strong&gt; Magneto-optical diffraction as a reciprocal-space probe of skyrmion-lattice ordering (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30567&quot;&gt;2612.30567v1&lt;/a&gt;&lt;/strong&gt; Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30568&quot;&gt;2612.30568v1&lt;/a&gt;&lt;/strong&gt; Magnetic interactions and spin-flop transition in LiFeP$_2$O$_7$ (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30590&quot;&gt;2612.30590v1&lt;/a&gt;&lt;/strong&gt; Lattice flux attachment as a framing problem (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30610&quot;&gt;2612.30610v1&lt;/a&gt;&lt;/strong&gt; Tunable vortex lattices and supersolid-like properties in rotating binary Bose-Einstein condensates (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30618&quot;&gt;2612.30618v1&lt;/a&gt;&lt;/strong&gt; Restoring boundary-induced effects in open-chain simulations of one-dimensional extended Bose-Hubbard model (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30634&quot;&gt;2612.30634v1&lt;/a&gt;&lt;/strong&gt; Density functional perturbation theory for meta-GGA functionals: commensurate and incommensurate perturbations (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30705&quot;&gt;2612.30705v1&lt;/a&gt;&lt;/strong&gt; Quantum kinetic theory for the ultrafast dynamics of superconductors (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30730&quot;&gt;2612.30730v1&lt;/a&gt;&lt;/strong&gt; Chemical Control of Competing Electronic Orders through Dilute Chain Substitution in ZrTe$_3$ (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30891&quot;&gt;2612.30891v1&lt;/a&gt;&lt;/strong&gt; Noise-driven ionic transport in single-walled carbon nanotubes (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30921&quot;&gt;2612.30921v1&lt;/a&gt;&lt;/strong&gt; Probing van der Waals interactions with halo state spectroscopy (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30980&quot;&gt;2612.30980v1&lt;/a&gt;&lt;/strong&gt; Doping-induced quantum critical point and thermodynamics in the doped Hubbard model (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31003&quot;&gt;2612.31003v1&lt;/a&gt;&lt;/strong&gt; Order and Packing of Hard Particles in Two Dimensions: Shape, Symmetry, and Phase Boundaries (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31064&quot;&gt;2612.31064v1&lt;/a&gt;&lt;/strong&gt; Josephson dynamics in a continuously driven polariton molecule revealed by multiport homodyne detection (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31080&quot;&gt;2612.31080v1&lt;/a&gt;&lt;/strong&gt; Dynamical classification of active Brownian particles with self-induced shear thinning: rheometer-anchored experimental tests (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31161&quot;&gt;2612.31161v1&lt;/a&gt;&lt;/strong&gt; Tilted antiferromagnetic skyrmion tubes in fcc-stacked multilayers: a minimal spin model (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31207&quot;&gt;2612.31207v1&lt;/a&gt;&lt;/strong&gt; Anderson noise avalanche and sudden coherence destruction in photonic Su-Schrieffer-Heeger chains with random off-diagonal disorder (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31225&quot;&gt;2612.31225v1&lt;/a&gt;&lt;/strong&gt; A theory of intermittency in active nematics at a low density of defects (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31256&quot;&gt;2612.31256v1&lt;/a&gt;&lt;/strong&gt; How topological are the surface states of UTe$_2$? (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31263&quot;&gt;2612.31263v1&lt;/a&gt;&lt;/strong&gt; Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31273&quot;&gt;2612.31273v1&lt;/a&gt;&lt;/strong&gt; Plasmons without a Drude weight in magic-angle twisted bilayer graphene (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31295&quot;&gt;2612.31295v1&lt;/a&gt;&lt;/strong&gt; Static and dynamic optical response of symmetric and symmetry-broken twisted bilayer graphene (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31312&quot;&gt;2612.31312v1&lt;/a&gt;&lt;/strong&gt; The three-body contact of the unitary Fermi gas (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31332&quot;&gt;2612.31332v1&lt;/a&gt;&lt;/strong&gt; Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31347&quot;&gt;2612.31347v1&lt;/a&gt;&lt;/strong&gt; Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29500&quot;&gt;2612.29500v1&lt;/a&gt;&lt;/strong&gt; Mixed-state quantum topological order without topological entanglement (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29949&quot;&gt;2612.29949v1&lt;/a&gt;&lt;/strong&gt; Boundary integral equations for multivalued director fields: Immersed bodies in 2D liquid crystals and active nematics (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30030&quot;&gt;2612.30030v1&lt;/a&gt;&lt;/strong&gt; Asymptotic Decoupling of Thermodynamics and Quantum Theory in Quantum Thermodynamics (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30105&quot;&gt;2612.30105v1&lt;/a&gt;&lt;/strong&gt; Symmetry breaking and chirality rectification in period-tripled nonlinear oscillators (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30156&quot;&gt;2612.30156v1&lt;/a&gt;&lt;/strong&gt; Lieb’s optimal flux problem at quarter filling on the square lattice (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30184&quot;&gt;2612.30184v1&lt;/a&gt;&lt;/strong&gt; Dendritic gating and persistent activity enable effective local learning in model recurrent networks (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30346&quot;&gt;2612.30346v1&lt;/a&gt;&lt;/strong&gt; Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30401&quot;&gt;2612.30401v1&lt;/a&gt;&lt;/strong&gt; Floquet-coherence-induced nonequilibrium energy transport in a driven spin-boson model with noncommuting bath couplings (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30412&quot;&gt;2612.30412v1&lt;/a&gt;&lt;/strong&gt; First-order dissolution of quartet condensation by Pauli blocking at finite temperature (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30432&quot;&gt;2612.30432v1&lt;/a&gt;&lt;/strong&gt; Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30517&quot;&gt;2612.30517v1&lt;/a&gt;&lt;/strong&gt; Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30535&quot;&gt;2612.30535v1&lt;/a&gt;&lt;/strong&gt; Dislocations in QCD: Superconductivity and Anomaly-induced Persistent Current (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30541&quot;&gt;2612.30541v1&lt;/a&gt;&lt;/strong&gt; Contactless Magnetic Field and Temperature Sensing by Magneto-Optical Diffraction from Labyrinth Domains (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30783&quot;&gt;2612.30783v1&lt;/a&gt;&lt;/strong&gt; Simultaneous magic trapping for two atomic transitions via polarization engineering (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.30957&quot;&gt;2612.30957v1&lt;/a&gt;&lt;/strong&gt; Manhattan-Style Josephson Junction Arrays for Compact Low-Loss Quantum Circuits (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31012&quot;&gt;2612.31012v1&lt;/a&gt;&lt;/strong&gt; All-microwave CNOT through a strongly $ZZ$-coupled mediator transmon with hardware-aware optimal control (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31182&quot;&gt;2612.31182v1&lt;/a&gt;&lt;/strong&gt; Quantum Kovacs Effect and the Role of Bath-Induced Coherence (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31234&quot;&gt;2612.31234v1&lt;/a&gt;&lt;/strong&gt; Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31291&quot;&gt;2612.31291v1&lt;/a&gt;&lt;/strong&gt; Anisotropic Terahertz Lattice Modes of $\alpha$-Benzophenone (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31354&quot;&gt;2612.31354v1&lt;/a&gt;&lt;/strong&gt; Bypassing slow metastable relaxation by shaping quantum fluctuations (arXiv)&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;
+
+
+ &lt;/details&gt;
+
+&lt;style&gt;
+  details {
+    margin: 10px 0;
+  }
+  summary {
+    cursor: pointer;
+  }
+
+
+&lt;/style&gt;
+
+&lt;script&gt;
+    // MathJax 설정: $ 기호로도 인라인 수식 허용하게 만들기
+    window.MathJax = {
+      tex: { inlineMath: [[&apos;$&apos;,&apos;$&apos;], [&apos;\\(&apos;,&apos;\\)&apos;]] }
+    };
+
+    // MathJax 먼저 로드 (제일 위에!)
+    const mathjaxScript = document.createElement(&apos;script&apos;);
+    mathjaxScript.src = &apos;https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js&apos;;
+    mathjaxScript.async = true;
+    document.head.appendChild(mathjaxScript);
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  // Wait for the DOM to be fully loaded
+  document.addEventListener(&apos;DOMContentLoaded&apos;, () =&gt; {
+    const details = document.getElementById(&apos;myDetails&apos;);
+
+    // Restore the state from localStorage
+    if (localStorage.getItem(&apos;detailsOpen&apos;) === &apos;true&apos;) {
+      details.setAttribute(&apos;open&apos;, &apos;&apos;);
+    }
+    
+    // Save the state when the details element is toggled
+    details.addEventListener(&apos;toggle&apos;, () =&gt; {
+      localStorage.setItem(&apos;detailsOpen&apos;, details.open);
+    });
+  });
+&lt;/script&gt;
+
+</description>
+        <pubDate>Mon, 21 Dec 2026 09:16:27 +0900</pubDate>
+        <link>http://jinhong-park.github.io/arxiv/2026/12/Dec3weeks</link>
+        <guid isPermaLink="true">http://jinhong-park.github.io/arxiv/2026/12/Dec3weeks</guid>
+        
+        
+        <category>2026dec</category>
+        
+      </item>
     
       <item>
         <title>weekly picks (Dec 2 week 2026)</title>
@@ -14111,1207 +14482,6 @@ Matching interests: &lt;strong&gt;Topological · Altermagnet · Skyrmion · Theo
         <pubDate>Mon, 19 Oct 2026 09:16:27 +0900</pubDate>
         <link>http://jinhong-park.github.io/arxiv/2026/10/Oct3weeks</link>
         <guid isPermaLink="true">http://jinhong-park.github.io/arxiv/2026/10/Oct3weeks</guid>
-        
-        
-        <category>2026oct</category>
-        
-      </item>
-    
-      <item>
-        <title>weekly picks (Oct 2 week 2026)</title>
-        <description>&lt;dl class=&quot;wp-caption aligncenter&quot; style=&quot;max-width: 300px&quot;&gt;
-
-&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/2026oct2weeks.png&quot; alt=&quot;A WordCloud of 2026 October 2nd week collection&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
-
-&lt;dd&gt;A WordCloud of 2026 October 2nd week collection&lt;/dd&gt;
-&lt;/dl&gt;
-
-&lt;p&gt;===Qwen &amp;amp; Hermes’ pick===&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;Pick from 2026-10-12 (Oct 2 weeks)&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; Room-Temperature Metallic 2D Ferromagnetism Stabilized by Quantum Metric
-&lt;strong&gt;ID:&lt;/strong&gt; &lt;a href=&quot;https://arxiv.org/abs/2610.19713&quot;&gt;2610.19713v1&lt;/a&gt;
-&lt;strong&gt;Date:&lt;/strong&gt; 10/15 entry&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;why this pick?&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;This paper sits at the direct intersection of two of your core interests — &lt;strong&gt;topological&lt;/strong&gt; (quantum geometry/metric) and &lt;strong&gt;theoretical&lt;/strong&gt; — while delivering a clean magnetic result that is highly relevant to your solid-state theory program. It shows that the prominent quantum metric near topological band-crossing points can reconstruct the magnetic instability of a metallic 2D dice lattice and stabilize a uniform ferromagnetic order (with a predicted Curie temperature above room temperature) over the density-wave order that conventional nesting arguments would favor. Among the many entries this week, it is the one that most cleanly makes quantum geometry the &lt;em&gt;mechanism&lt;/em&gt; that selects and stabilizes a magnetic phase, rather than a secondary diagnostic.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;1. Keyword matching across all six interests&lt;/strong&gt;&lt;/p&gt;
-
-&lt;table&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th&gt;Interest&lt;/th&gt;
-      &lt;th&gt;How this paper connects&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;Topological&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;&lt;strong&gt;Core.&lt;/strong&gt; The driving ingredient is the quantum metric (a fundamental component of quantum geometry) concentrated near topological band-crossing points at the K and K’ points of the dice lattice. The quantum metric reconstructs the magnetic susceptibility, shifting its peak from finite-q (density-wave) to q = 0 and thereby selecting uniform ferromagnetism.&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;Magnon&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Not directly treated — the paper is an electronic/itinerant result on the magnetic instability itself. However, the resulting metallic ferromagnet is precisely the host in which magnon spectra, Berry curvature of magnons, and magnon transport would next be analyzed; the quantum-metric mechanism that stabilizes the order is a natural starting point for those magnon studies.&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;Phonon&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Not addressed.&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;Theoretical&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;&lt;strong&gt;Core.&lt;/strong&gt; Pure theory: random-phase-approximation (RPA) analysis of the magnetic susceptibility plus Hartree–Fock mean-field theory, both incorporating the quantum-metric contribution, yielding consistent high Curie temperatures (well above room temperature).&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;Skyrmion&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Not addressed.&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;Altermagnet&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Not addressed — the order is ordinary ferromagnetism. The platform (dice-lattice electride YCl) is a conventional metallic magnet, not an altermagnet.&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-
-&lt;p&gt;&lt;strong&gt;2. Why this over other candidates?&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;All strong competitors were assessed from their abstracts (and, where needed, more detailed summaries).&lt;/p&gt;
-
-&lt;table&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th&gt;Paper&lt;/th&gt;
-      &lt;th style=&quot;text-align: center&quot;&gt;Topo&lt;/th&gt;
-      &lt;th style=&quot;text-align: center&quot;&gt;Magnon&lt;/th&gt;
-      &lt;th style=&quot;text-align: center&quot;&gt;Phonon&lt;/th&gt;
-      &lt;th style=&quot;text-align: center&quot;&gt;Theoretical&lt;/th&gt;
-      &lt;th style=&quot;text-align: center&quot;&gt;Altermagnet&lt;/th&gt;
-      &lt;th style=&quot;text-align: center&quot;&gt;Skyrmion&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;2610.19713 (pick)&lt;/strong&gt;&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21580&quot;&gt;2610.21580&lt;/a&gt;&lt;/strong&gt; (Flat-band ferrimagnetism → flat magnon continuum)&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O*&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22309&quot;&gt;2610.22309&lt;/a&gt;&lt;/strong&gt; (3D lattice gas of polar skyrmions)&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O*&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21854&quot;&gt;2610.21854&lt;/a&gt;&lt;/strong&gt; (Interlocked vortex order in A₃V₉Te₁₃)&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O*&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12900&quot;&gt;2610.12900&lt;/a&gt;&lt;/strong&gt; (Alter-excitons in altermagnets)&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13584&quot;&gt;2610.13584&lt;/a&gt;&lt;/strong&gt; (Altermagnetic control of charge-4e superconductivity)&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12557&quot;&gt;2610.12557&lt;/a&gt;&lt;/strong&gt; (Frustrated topological orbital magnetism)&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;O&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-      &lt;td style=&quot;text-align: center&quot;&gt;−&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-
-&lt;p&gt;*Indirect or partial: flat-band geometry can carry topological character; polar ionic displacements are phonon-related; vortex order is a chiral spin texture adjacent to skyrmions.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;Only the pick makes quantum geometry (the topological metric) the active control knob that selects and stabilizes a magnetic phase.&lt;/strong&gt; 2610.21580 is an excellent magnon paper (linear spin-wave flat magnon evolving into a many-body continuum on an unfrustrated lattice that hosts ferrimagnetism via sublattice imbalance), but its topology is geometric rather than Berry/quantum-metric driven and it does not address the origin of the magnetic order itself. 2610.22309 and 2610.21854 both bring skyrmion/vortex textures; the former is experimental (3D-ΔPDF of polar skyrmion bubbles) and the latter is a first-principles + Heisenberg study of a vortex antiferromagnet that also hosts Weyl points. Both are valuable, yet neither engages quantum geometry or the mechanism that stabilizes order via band topology. The two altermagnet papers (2610.12900 and 2610.13584) are clean theory and directly hit the altermagnet keyword, but they concern excitons and charge-4e superconductivity, respectively, with no topological-band or magnon content. 2610.12557 is a beautiful theoretical construction of frustrated topological orbital magnetism (Weyl nodes, toroidal order, Hall responses), yet it is orbital rather than spin magnetism and does not involve the quantum metric. The pick is therefore the entry that most directly advances the quantum-geometry side of your program while remaining firmly theoretical and magnetically relevant.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;3. Physical insights from this paper&lt;/strong&gt;&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Quantum metric as a magnetic selector&lt;/strong&gt;: conventional Fermi-surface nesting in the partially filled, weakly dispersive dice-lattice band of YCl would favor density-wave order; the large quantum metric near the topological crossings at K/K’ reconstructs the spin susceptibility, moving its maximum to q = 0 and thereby stabilizing uniform metallic ferromagnetism.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Room-temperature scale from pure theory&lt;/strong&gt;: both RPA and Hartree–Fock calculations (the latter naturally incorporating the quantum-metric correction in the exchange) predict Curie temperatures well above 300 K, establishing the first concrete material platform for quantum-metric-stabilized room-temperature 2D metallic ferromagnetism.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Resolution of an experimental–theoretical tension&lt;/strong&gt;: ARPES shows a uniform flat-band splitting of ~0.5 eV; the quantum-metric mechanism explains why a uniform FM order appears instead of the density-wave state expected from nesting alone.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Conceptual bridge for your program&lt;/strong&gt;: the same quantum-geometry language (quantum metric, Berry curvature, band crossings) that appears here as the stabilizer of itinerant magnetism is precisely the language you use for magnon Berry curvature, symplectic geometry, and topological magnon bands; this paper supplies a clean electronic example of geometry selecting magnetic order that can be carried over to the magnonic setting.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Practical implication&lt;/strong&gt;: a room-temperature 2D metallic ferromagnet whose order is geometry-protected offers a route toward energy-efficient magnetic memories that does not rely on heavy-element spin–orbit coupling.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;TL;DR&lt;/strong&gt;&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;This paper demonstrates that the quantum metric near topological band-crossing points can act as the decisive control knob that stabilizes uniform metallic ferromagnetism (with a predicted Curie temperature above room temperature) in the dice-lattice electride YCl, overriding the density-wave order favored by conventional nesting. It is a pure theoretical result that fuses &lt;strong&gt;topological quantum geometry × itinerant magnetism&lt;/strong&gt;, making it the entry in this week’s list most directly aligned with the quantum-geometry and solid-state-theory core of your research program.&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;===This week’s pick===&lt;/p&gt;
-
-&lt;p&gt;Score : 23274&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21523&quot;&gt;2610.21523v1&lt;/a&gt;&lt;/strong&gt; Non-equilibrium Muon Dynamics Imitating Fractional Spin Excitations in a Quantum Spin Chain (arXiv)&lt;/p&gt;
-
-&lt;p&gt;Score : 22807&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12663&quot;&gt;2610.12663v1&lt;/a&gt;&lt;/strong&gt; Spectral optimization of spherical lattices and applications to classical and quantum interacting spin systems (arXiv)&lt;/p&gt;
-
-&lt;p&gt;Score : 22611&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20096&quot;&gt;2610.20096v1&lt;/a&gt;&lt;/strong&gt; Unconventional quantum spin mixing of two spin-1 atoms beyond the single-mode approximation (arXiv)&lt;/p&gt;
-
-&lt;p&gt;Score : 21202&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13401&quot;&gt;2610.13401v1&lt;/a&gt;&lt;/strong&gt; Temperature evolution of spin dynamics in extended Kitaev models within an Abrikosov fermion theory beyond mean field (arXiv)&lt;/p&gt;
-
-&lt;p&gt;Score : 19997&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/nx3d-1mqf&quot;&gt;nx3d-1mqf&lt;/a&gt;&lt;/strong&gt; Optical Poling of a Quantum Ferroelectric Metal across the Order-Disorder Phase Transition (PRL)&lt;/p&gt;
-
-&lt;p&gt;Score : 19758&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21684&quot;&gt;2610.21684v1&lt;/a&gt;&lt;/strong&gt; Quantum instanton approach to metastable collective spin systems: Numerical implementation and applications (arXiv)&lt;/p&gt;
-
-&lt;p&gt;Score : 17053&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18967&quot;&gt;2610.18967v1&lt;/a&gt;&lt;/strong&gt; Non-Abelian quantum Hall states at strong Landau level mixing: finding anyons with first-principles AI (arXiv)&lt;/p&gt;
-
-&lt;p&gt;Score : 16872&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21317&quot;&gt;2610.21317v1&lt;/a&gt;&lt;/strong&gt; Thermodynamic-limit bootstrap: Solving fractional quantum Hall ground states (arXiv)&lt;/p&gt;
-
-&lt;p&gt;Score : 16452&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20734&quot;&gt;2610.20734v1&lt;/a&gt;&lt;/strong&gt; Quantum oscillations in a solvable model of a Kondo insulator (arXiv)&lt;/p&gt;
-
-&lt;p&gt;Score : 16353&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/2ypb-byqq&quot;&gt;2ypb-byqq&lt;/a&gt;&lt;/strong&gt; Revealing the Nature of the Charge Density Wave Order of ${\mathrm{ErTe}}_{3}$ via Raman Scattering under Anisotropic Strain (PRL)&lt;/p&gt;
-
-&lt;p&gt;Score : 16310&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21631&quot;&gt;2610.21631v1&lt;/a&gt;&lt;/strong&gt; Finite-size geometric crossover toward fragmentation of the potential energy shell in the quantum random energy model (arXiv)&lt;/p&gt;
-
-&lt;details id=&quot;myDetails&quot;&gt;
-  &lt;summary&gt; Unfold/Fold &lt;/summary&gt;
-  
-  
-&lt;hr /&gt;
-&lt;p&gt;10/17&lt;/p&gt;
-
-&lt;ol&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.nature.com/articles/s41567-026-03458-2&quot;&gt;s41567-026-03458-2&lt;/a&gt;&lt;/strong&gt; Cavity-less Brillouin strong coupling in a solid-state continuous system (Nature Physics)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.nature.com/articles/s42005-026-02872-5&quot;&gt;s42005-026-02872-5&lt;/a&gt;&lt;/strong&gt; Beamstop-free small-angle X-ray scattering for multiscale structure measurement of high-energy-density plasma (Communications Physics)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/6d8l-94pv&quot;&gt;6d8l-94pv&lt;/a&gt;&lt;/strong&gt; Thermodynamic Uncertainty Relation with Quantum Feedback (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/4lcf-657x&quot;&gt;4lcf-657x&lt;/a&gt;&lt;/strong&gt; Most Degenerate Chiral Doublet Bands in Nuclei (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/ftsj-hlsw&quot;&gt;ftsj-hlsw&lt;/a&gt;&lt;/strong&gt; Orbitally Tuned Composite-Fermion Pairing Transitions in Bilayer Graphene (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/b8b7-scc5&quot;&gt;b8b7-scc5&lt;/a&gt;&lt;/strong&gt; Interacting Chern Insulator Transition on the Sphere: Revealing the Gross-Neveu-Yukawa Criticality (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/9ft6-nfbj&quot;&gt;9ft6-nfbj&lt;/a&gt;&lt;/strong&gt; Spin-fluctuation-mediated unconventional ${\mathit{d}}_{xy}$-wave superconductivity in ThFeAsN from first principles (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/j864-1gpm&quot;&gt;j864-1gpm&lt;/a&gt;&lt;/strong&gt; Real-space determination of orbital states driving successive phase transitions in ${\mathrm{FeV}}&lt;em&gt;{2}{\mathrm{O}}&lt;/em&gt;{4}$ (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/zhgy-wgv4&quot;&gt;zhgy-wgv4&lt;/a&gt;&lt;/strong&gt; Phase transitions in computation time of Brownian circuits (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/x6n8-hz3k&quot;&gt;x6n8-hz3k&lt;/a&gt;&lt;/strong&gt; Origin of the magnetic ground state of ${\mathrm{Tb}}&lt;em&gt;{2}{\mathrm{Ir}}&lt;/em&gt;{2}{\mathrm{O}}_{7}$ (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/bkxk-dt49&quot;&gt;bkxk-dt49&lt;/a&gt;&lt;/strong&gt; Collective strong coupling of thermal atoms to integrated microring resonators (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/2v8p-lyh5&quot;&gt;2v8p-lyh5&lt;/a&gt;&lt;/strong&gt; Exact nonequilibrium steady states of boundary-driven circuit with XYZ gates (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/9j4f-mw66&quot;&gt;9j4f-mw66&lt;/a&gt;&lt;/strong&gt; High-resolution attosecond interferometry reveals spin-orbit and electron-correlation effects in photoionization delays (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;hr /&gt;
-&lt;p&gt;10/16&lt;/p&gt;
-
-&lt;ol&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.nature.com/articles/s41567-026-03466-2&quot;&gt;s41567-026-03466-2&lt;/a&gt;&lt;/strong&gt; Simultaneous high-fidelity single-qubit gates in a spin qubit array (Nature Physics)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.nature.com/articles/s41567-026-03492-0&quot;&gt;s41567-026-03492-0&lt;/a&gt;&lt;/strong&gt; Monolayer van der Waals kagome lattice for high-temperature flat-band physics (Nature Physics)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.nature.com/articles/s42005-026-02853-8&quot;&gt;s42005-026-02853-8&lt;/a&gt;&lt;/strong&gt; Design and Monte Carlo simulation of a phase grating moiré neutron interferometer to measure the gravitational constant (Communications Physics)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.nature.com/articles/s41598-026-73337-6&quot;&gt;s41598-026-73337-6&lt;/a&gt;&lt;/strong&gt; Spintronic and thermoelectric functionalities in transition-metal-based K₂MCl₆ double perovskites (M = Mn, Mo, Ta, Tc) (Scientific Reports)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/bpc2-zlx5&quot;&gt;bpc2-zlx5&lt;/a&gt;&lt;/strong&gt; Digital Dissipative State Preparation for Frustration-Free Gapless Quantum Systems (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/2w21-qs38&quot;&gt;2w21-qs38&lt;/a&gt;&lt;/strong&gt; Large-Scale Implementation of Quantum Subspace Expansion with Classical Shadows (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/52gk-hh7y&quot;&gt;52gk-hh7y&lt;/a&gt;&lt;/strong&gt; Real-Time String Dynamics in a $2+1\mathrm{D}$ Non-Abelian Lattice Gauge Theory: String Breaking, Glueball Formation, Baryon Blockade, and Tension Reduction (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/vzp5-ttyh&quot;&gt;vzp5-ttyh&lt;/a&gt;&lt;/strong&gt; Precision Hypernuclear Structure from Interaction Cross Sections (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/3np8-ljj1&quot;&gt;3np8-ljj1&lt;/a&gt;&lt;/strong&gt; Stress Relaxation Driven by Elementary Plastic Events in Nonaging Liquid Foams (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/rjj8-wzdq&quot;&gt;rjj8-wzdq&lt;/a&gt;&lt;/strong&gt; Instability-enhanced quantum sensing with tunable multibody interactions (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/wv9d-2wjc&quot;&gt;wv9d-2wjc&lt;/a&gt;&lt;/strong&gt; SIETAS model: Swarm-informed triggering, earthquake diffusion, and multiscaling applied to the current Campi Flegrei unrest (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20713&quot;&gt;2610.20713v1&lt;/a&gt;&lt;/strong&gt; Transport in multilayer graphene: resistance from stacking faults (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20717&quot;&gt;2610.20717v1&lt;/a&gt;&lt;/strong&gt; All-temperature superfluidity in two dimensions (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20723&quot;&gt;2610.20723v1&lt;/a&gt;&lt;/strong&gt; Boundary-induced geometrical frustration in a square Rydberg-atom lattice (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20724&quot;&gt;2610.20724v1&lt;/a&gt;&lt;/strong&gt; Long-lived local coherences at high temperature from frozen domain walls (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20779&quot;&gt;2610.20779v1&lt;/a&gt;&lt;/strong&gt; Enabling large language model agents for high-fidelity many-body perturbation theory calculations (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20812&quot;&gt;2610.20812v1&lt;/a&gt;&lt;/strong&gt; Modeling Transport and Mechanics in Anion Exchange Membranes to Optimize Continuous CO2 Separations (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20837&quot;&gt;2610.20837v1&lt;/a&gt;&lt;/strong&gt; Transition-Metal-Oxygen Covalency Controls Ligand-Hole Stability in Li-Rich Cathode (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20864&quot;&gt;2610.20864v1&lt;/a&gt;&lt;/strong&gt; Grain-Size Dependence of Thermal and Electrical Properties in (Cr,Mo,Ta,V,W)C1-{\delta} High-Entropy Carbide Ceramics (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20883&quot;&gt;2610.20883v1&lt;/a&gt;&lt;/strong&gt; Sb-5$p$-mediated antiparallel Nd-Fe coupling in Nd$_3$Fe$_3$Sb$_7$ (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20886&quot;&gt;2610.20886v1&lt;/a&gt;&lt;/strong&gt; Material dependence of direct light-induced charge injection from metallic nanoparticles into adsorbates (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20897&quot;&gt;2610.20897v1&lt;/a&gt;&lt;/strong&gt; Casimir Sign Reversal from Finite-Range Bogoliubov Fluctuations (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20905&quot;&gt;2610.20905v1&lt;/a&gt;&lt;/strong&gt; One-way electron mirrors from single-layer stacking shifts in rhombohedral graphite (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20963&quot;&gt;2610.20963v1&lt;/a&gt;&lt;/strong&gt; Fisher information analysis of a Langevin System with Thermal and Athermal Noise (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20982&quot;&gt;2610.20982v1&lt;/a&gt;&lt;/strong&gt; The Blume-Capel Model as a $\phi^6$ Field Theory: A Monte Carlo and Flow Model Study (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21015&quot;&gt;2610.21015v1&lt;/a&gt;&lt;/strong&gt; MASON: Materials Atomistic Structure builder Operated in Natural language (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21050&quot;&gt;2610.21050v1&lt;/a&gt;&lt;/strong&gt; Large Language Model-Assisted Systematic Study of Anomalous Adsorption Phenomena (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21130&quot;&gt;2610.21130v1&lt;/a&gt;&lt;/strong&gt; Discontinuous-Property Mechanical Metamaterials: A Framework for Discontinuous Lattice Dynamics (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21154&quot;&gt;2610.21154v1&lt;/a&gt;&lt;/strong&gt; Modified anisotropy and distinct phase diagrams in the nearly isotropic $S=1$ triangular-lattice antiferromagnet $\mathrm{Rb_2Ni(SeO_3)_2}$ (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21155&quot;&gt;2610.21155v1&lt;/a&gt;&lt;/strong&gt; Localized states of the non-Hermitian Schr{&quot;o}dinger equation with a complex $1/r^{2}$ potential: from Efimov states to bipolarons (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21163&quot;&gt;2610.21163v1&lt;/a&gt;&lt;/strong&gt; Strain-enhanced superconductivity in RuO$_2$ thin films: Joint experimental and theoretical studies (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21209&quot;&gt;2610.21209v1&lt;/a&gt;&lt;/strong&gt; Plasmon Collapse in a Directional Strange Metal (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21275&quot;&gt;2610.21275v1&lt;/a&gt;&lt;/strong&gt; Broadband radio-frequency TEM specimen holders for in situ biasing excitation and 100-ps-scale electron beam control (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21288&quot;&gt;2610.21288v1&lt;/a&gt;&lt;/strong&gt; Dynamical phase transition for a logarithm observable in chaotic systems (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21305&quot;&gt;2610.21305v1&lt;/a&gt;&lt;/strong&gt; Unique Charge-density-wave Order and Fluctuation-induced Phonon Softening in the Optimally-doped Trilayer Cuprate Bi$&lt;em&gt;2$Sr$_2$Ca$_2$Cu$_3$O$&lt;/em&gt;{10+\delta}$ (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21310&quot;&gt;2610.21310v1&lt;/a&gt;&lt;/strong&gt; Transdimensional Chern insulators in rhombohedral multilayer graphene superlattices (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21326&quot;&gt;2610.21326v1&lt;/a&gt;&lt;/strong&gt; Critical Ising Model on the Periodic Cubic Lattice $(\mathbb{Z}/L\mathbb{Z})^{3}$ (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21369&quot;&gt;2610.21369v1&lt;/a&gt;&lt;/strong&gt; Pairing-channel reconstruction by Ising spin-orbit coupling in a multiorbital triangular-lattice model (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21416&quot;&gt;2610.21416v1&lt;/a&gt;&lt;/strong&gt; Edge state reconstruction in proximitized graphene and its probe using RKKY interaction (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21542&quot;&gt;2610.21542v1&lt;/a&gt;&lt;/strong&gt; Imaging defects in two-dimensional crystals by convergent beam electron diffraction (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21563&quot;&gt;2610.21563v1&lt;/a&gt;&lt;/strong&gt; Synergistic Graphene and PEDOT:PSS Layers on Silicon for Enhanced Efficiency and Stability in Schottky Junction Solar Cells (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21580&quot;&gt;2610.21580v1&lt;/a&gt;&lt;/strong&gt; Flat-band ferrimagnetism in the edge-centered honeycomb antiferromagnet: From harmonic flat magnon to broad continuum (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21625&quot;&gt;2610.21625v1&lt;/a&gt;&lt;/strong&gt; Universal Dynamic Scaling for Sub-Yield Aging and Over-Yield Rejuvenation in A Cyclically Driven Metallic Glass (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21637&quot;&gt;2610.21637v1&lt;/a&gt;&lt;/strong&gt; Directed impulsive molecular dynamics reveal energy-routing pathways of bond cleavage in TATB (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21652&quot;&gt;2610.21652v1&lt;/a&gt;&lt;/strong&gt; Theory of Dispersion and Exchange Interactions Subjected to Surface Roughness in Application to Signal Transmission through a Nanoswitch (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21670&quot;&gt;2610.21670v1&lt;/a&gt;&lt;/strong&gt; Defect Candidates for Single-Photon Emission in Monolayer GaS and GaSe (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21683&quot;&gt;2610.21683v1&lt;/a&gt;&lt;/strong&gt; Novel high-pressure silicon allotrope with quartz topology from first principles (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21704&quot;&gt;2610.21704v1&lt;/a&gt;&lt;/strong&gt; Indirect Control of Buried CoB Spin Textures via C$_{60}$-Induced Modification of Ir Spin-Orbit Coupling (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21761&quot;&gt;2610.21761v1&lt;/a&gt;&lt;/strong&gt; Probing Deconfined Quantum Criticality Point on a Digital Quantum Computer (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21769&quot;&gt;2610.21769v1&lt;/a&gt;&lt;/strong&gt; Spatiotemporally correlated activity regulation of random-organizing hyperuniform states (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21777&quot;&gt;2610.21777v1&lt;/a&gt;&lt;/strong&gt; Localization induced by Sinai disorder in mass-exchange models (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21816&quot;&gt;2610.21816v1&lt;/a&gt;&lt;/strong&gt; Drying-Induced Size Segregation and Stratification in Colloidal Droplets across Binary, Ternary, and Polydisperse Systems (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21842&quot;&gt;2610.21842v1&lt;/a&gt;&lt;/strong&gt; Synchronization induced by stochastic subsystem resetting in complex networks (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21854&quot;&gt;2610.21854v1&lt;/a&gt;&lt;/strong&gt; Interlocked Vortex Order in the Frustrated $A_3$V$&lt;em&gt;9$Te$&lt;/em&gt;{13}$ Lattice ($A$=Cs,Rb) (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21856&quot;&gt;2610.21856v1&lt;/a&gt;&lt;/strong&gt; Large in-plane optical anisotropy in epitaxial CrN(113) films (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21861&quot;&gt;2610.21861v1&lt;/a&gt;&lt;/strong&gt; Diffusion-Induced Stabilization of Nonreciprocal Wealth Dynamics (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21875&quot;&gt;2610.21875v1&lt;/a&gt;&lt;/strong&gt; Microwave spectroscopic evidence of a moir&apos;e-commensurate electron crystal in monolayer graphene (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21917&quot;&gt;2610.21917v1&lt;/a&gt;&lt;/strong&gt; Phase coexistence and nucleation of aging condensates (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21949&quot;&gt;2610.21949v1&lt;/a&gt;&lt;/strong&gt; Twist-controlled thermodynamic anomalies in bilayer q-state clock models (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21955&quot;&gt;2610.21955v1&lt;/a&gt;&lt;/strong&gt; Spin-1/2 Heisenberg diamond-like decorated honeycomb lattice in a magnetic field from the perspective of localized magnons and exact diagonalization (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21996&quot;&gt;2610.21996v1&lt;/a&gt;&lt;/strong&gt; PANDA-D: Interface-free determination of two dynamic contact angles (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22006&quot;&gt;2610.22006v1&lt;/a&gt;&lt;/strong&gt; Coherent and Incoherent Time-Resolved Diffuse Scattering Intensity from First Principles (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22037&quot;&gt;2610.22037v1&lt;/a&gt;&lt;/strong&gt; Exciton superfluidity in two-dimensional bilayers at zero and high magnetic fields (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22134&quot;&gt;2610.22134v1&lt;/a&gt;&lt;/strong&gt; Putting a Temperature on Electron Correlation (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22140&quot;&gt;2610.22140v1&lt;/a&gt;&lt;/strong&gt; A rigid commensurate host and a defect that switches: vacancies in the frustrated alternating spin-(1, 1/2) Heisenberg chain (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22212&quot;&gt;2610.22212v1&lt;/a&gt;&lt;/strong&gt; $d$-wave superconductivity in quintuple-layer bulk superconductor La$&lt;em&gt;6$Ni$_5$O$&lt;/em&gt;{12}$ (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22253&quot;&gt;2610.22253v1&lt;/a&gt;&lt;/strong&gt; Pt-induced semimetallic transport and enhanced thermoelectric response in the half-Heusler alloy YNi_{0.5}Pt_{0.5}Bi (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22257&quot;&gt;2610.22257v1&lt;/a&gt;&lt;/strong&gt; Local wave-packet spectroscopy of the Drude weight in Tomonaga-Luttinger liquids (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22307&quot;&gt;2610.22307v1&lt;/a&gt;&lt;/strong&gt; Extended strange metal and superconductivity in partially filled moir&apos;e Hubbard bands (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22309&quot;&gt;2610.22309v1&lt;/a&gt;&lt;/strong&gt; From picometre displacements to a three-dimensional lattice gas of polar skyrmions (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22348&quot;&gt;2610.22348v1&lt;/a&gt;&lt;/strong&gt; Parafermions in polarized $\nu=2/3$ Fractional Quantum (Anomalous) Hall Heterostructures (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.22361&quot;&gt;2610.22361v1&lt;/a&gt;&lt;/strong&gt; Band-Resolved Superconducting Gaps via the Thermal Hall Effect in CeRu2 (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20528&quot;&gt;2610.20528v1&lt;/a&gt;&lt;/strong&gt; Quantum Work Statistics from Entanglement-Assisted Invariance (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20614&quot;&gt;2610.20614v1&lt;/a&gt;&lt;/strong&gt; Thermodynamically Consistent Machine Learning for Fracture Prediction in Heterogeneous Materials (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20654&quot;&gt;2610.20654v1&lt;/a&gt;&lt;/strong&gt; The noise cost of reservoir locality in broadband quantum amplifier chains (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20701&quot;&gt;2610.20701v1&lt;/a&gt;&lt;/strong&gt; Region bounds, error margins and certified positivity in the numerical conformal bootstrap; Or the first mathematically rigorous bounds on the 3d Ising CFT critical exponents (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20712&quot;&gt;2610.20712v1&lt;/a&gt;&lt;/strong&gt; Surviving readout errors and incomplete postselection in monitored quantum circuits (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20762&quot;&gt;2610.20762v1&lt;/a&gt;&lt;/strong&gt; Platelet-driven contraction enlarges accessible space in layered fibrin networks without uniformly accelerating particle escape (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20765&quot;&gt;2610.20765v1&lt;/a&gt;&lt;/strong&gt; Standard and Bipolar Rectification in Tilted Periodically-Driven Quantum Systems (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20768&quot;&gt;2610.20768v1&lt;/a&gt;&lt;/strong&gt; The Magic Barrier: A Universal Feature of Quantum Thermalization (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21000&quot;&gt;2610.21000v1&lt;/a&gt;&lt;/strong&gt; monoprop: Scaling Pauli and Majorana propagation via Anticommutation Indices (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21437&quot;&gt;2610.21437v1&lt;/a&gt;&lt;/strong&gt; Casimir forces on suspended thin dielectric membranes covered with graphene (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21478&quot;&gt;2610.21478v1&lt;/a&gt;&lt;/strong&gt; Difference between pair creation and anomaly matching: Nontrivial aspects of invertible symmetries and defects in $SU(N)$ models (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.21723&quot;&gt;2610.21723v1&lt;/a&gt;&lt;/strong&gt; Operator-Space Entanglement Entropy in Random Fermionic Gaussian Dynamics (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;hr /&gt;
-&lt;p&gt;10/15&lt;/p&gt;
-
-&lt;ol&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.nature.com/articles/s41467-026-78657-9&quot;&gt;s41467-026-78657-9&lt;/a&gt;&lt;/strong&gt; Electronic tuning of dynamic imine bonds enables programmable pore gating in metal–organic frameworks (Nature Communications)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/86gq-fyry&quot;&gt;86gq-fyry&lt;/a&gt;&lt;/strong&gt; Geometric Optimization over Quantum State Spaces: Tight Uncertainty Relations and Resource Certification (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/29qr-n6mw&quot;&gt;29qr-n6mw&lt;/a&gt;&lt;/strong&gt; Magnetic Domains Stabilized by Symmetry-Protected Zero Modes (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/zh7p-f7tc&quot;&gt;zh7p-f7tc&lt;/a&gt;&lt;/strong&gt; Distributed Quantum Simulation (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/cxs1-3pzf&quot;&gt;cxs1-3pzf&lt;/a&gt;&lt;/strong&gt; Bayesian Phase Stabilization at the Shot-Noise Limit for Scalable Quantum Networks (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/8ytm-zbf4&quot;&gt;8ytm-zbf4&lt;/a&gt;&lt;/strong&gt; Proton’s Isovector Parton Distribution Function with Updated Analysis of Large-Momentum Lattice Data (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/kwgf-jdbn&quot;&gt;kwgf-jdbn&lt;/a&gt;&lt;/strong&gt; Time-Dependent Wave-Packet Approach to Reactions for Quantum Computation (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/y6z6-h16k&quot;&gt;y6z6-h16k&lt;/a&gt;&lt;/strong&gt; First-Principles Calculations of Internal Conversion Processes in Spin Defects (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/rp26-lscg&quot;&gt;rp26-lscg&lt;/a&gt;&lt;/strong&gt; Multiterminal Quasiballistic Josephson Effect in Monocrystalline Gold (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/4cvy-mym8&quot;&gt;4cvy-mym8&lt;/a&gt;&lt;/strong&gt; Topological Defects Control Dynamic Crossover in Glass-Forming Liquids (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/x3hc-52cp&quot;&gt;x3hc-52cp&lt;/a&gt;&lt;/strong&gt; Hybrid &lt;i&gt;Ab Initio&lt;/i&gt; and Empirical Machine Learning Models for the Potential Energy Surface (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/lch5-7zp4&quot;&gt;lch5-7zp4&lt;/a&gt;&lt;/strong&gt; Insulating Out-of-Plane Transport in Anisotropic Metals: The Case of ${\mathrm{Sr}}&lt;em&gt;{2}{\mathrm{RuO}}&lt;/em&gt;{4}$ and Related Layered Oxides (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/xz7k-zd8c&quot;&gt;xz7k-zd8c&lt;/a&gt;&lt;/strong&gt; Restoring the Surface Magnetic Gap in ${\mathrm{MnBi}}&lt;em&gt;{2}{\mathrm{Te}}&lt;/em&gt;{4}$ (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/2fwz-cw5h&quot;&gt;2fwz-cw5h&lt;/a&gt;&lt;/strong&gt; Transport and Temperature: Exact Spectrum and Drude Weight for the One-Dimensional Infinite-$U$ Hubbard Model (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/621t-vx16&quot;&gt;621t-vx16&lt;/a&gt;&lt;/strong&gt; Orbitronics: Orbit-Spin Interconversions for Long-Range Orbital Propagation Enabled by Spin Current (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/nc5g-3yw9&quot;&gt;nc5g-3yw9&lt;/a&gt;&lt;/strong&gt; Fourier-Space Approach to Physics-Informed Magnetization Reconstruction from Nitrogen-Vacancy Measurements (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/kcbw-6zkv&quot;&gt;kcbw-6zkv&lt;/a&gt;&lt;/strong&gt; Physics of Local Optimization in Complex Disordered Systems (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/y3dz-4xtx&quot;&gt;y3dz-4xtx&lt;/a&gt;&lt;/strong&gt; Erratum: Dynamical Orbital Angular Momentum Induced by Circularly Polarized Phonons [Phys. Rev. Lett. &lt;b&gt;137&lt;/b&gt;, 066301 (2026)] (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/Physics.19.s132&quot;&gt;Physics.19.s132&lt;/a&gt;&lt;/strong&gt; Illuminating Quantum Ferroelectrics (P)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/l1vq-9zhr&quot;&gt;l1vq-9zhr&lt;/a&gt;&lt;/strong&gt; Spin-qubit leapfrogging: Dynamics of shuttling electrons on top of another (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/92jc-nlz8&quot;&gt;92jc-nlz8&lt;/a&gt;&lt;/strong&gt; Heisenberg-limited metrology from the quantum-quench dynamics of an anisotropic ferromagnet (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/w9q1-yk99&quot;&gt;w9q1-yk99&lt;/a&gt;&lt;/strong&gt; Population pumping of vibrational and rotational quantum states in the triatomic hydrogen ion observed by electron-beam-assisted high-resolution spectroscopy (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/ybt7-yh9v&quot;&gt;ybt7-yh9v&lt;/a&gt;&lt;/strong&gt; From coupled ${\mathbb{Z}}&lt;em&gt;{3}$ Rabi models to the ${\mathbb{Z}}&lt;/em&gt;{3}$ Potts model (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/3cj6-dmj4&quot;&gt;3cj6-dmj4&lt;/a&gt;&lt;/strong&gt; Super-Klein tunneling in two-dimensional Lorentzian-type barriers in graphene (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/5tjw-9z42&quot;&gt;5tjw-9z42&lt;/a&gt;&lt;/strong&gt; Intrinsic Floquet generation and $1\text{/}I$ quantum oscillations in a sliding charge-density wave (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/gz25-y2v2&quot;&gt;gz25-y2v2&lt;/a&gt;&lt;/strong&gt; Pressure-induced unconventional charge-density-wave states in kagome metal ${\mathrm{AV}}&lt;em&gt;{3}{\mathrm{Sb}}&lt;/em&gt;{5}$ ($\mathrm{A}=\mathrm{K}$, Rb, Cs) (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/cvmv-86bh&quot;&gt;cvmv-86bh&lt;/a&gt;&lt;/strong&gt; Ultraslow diffusion emerging from local symmetry breaking in quenched disorder (PRRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/5k4z-dgn2&quot;&gt;5k4z-dgn2&lt;/a&gt;&lt;/strong&gt; High-fidelity molecular quantum logic gates resilient to interaction fluctuation (PRRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18882&quot;&gt;2610.18882v1&lt;/a&gt;&lt;/strong&gt; Phase separating microdomains in highly coarse-grained lipids (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18949&quot;&gt;2610.18949v1&lt;/a&gt;&lt;/strong&gt; Virtual-Alloy Physics-Aware Semantic System for extrapolative prediction of perovskite solar cells (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18965&quot;&gt;2610.18965v1&lt;/a&gt;&lt;/strong&gt; Measurement-induced criticality for non-Abelian anyons: The monitored golden chain (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18980&quot;&gt;2610.18980v1&lt;/a&gt;&lt;/strong&gt; Transmission representation of the Josephson free energy beyond the short-junction limit (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18994&quot;&gt;2610.18994v1&lt;/a&gt;&lt;/strong&gt; Full-Continuum Ultrafast Quantum Gas Microscopy (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18999&quot;&gt;2610.18999v1&lt;/a&gt;&lt;/strong&gt; Electron-Mediated Phonon Polaritons in Quantum Cavities (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19006&quot;&gt;2610.19006v1&lt;/a&gt;&lt;/strong&gt; Nanoscale Mapping of Strain-engineered Excitons in Monolayer WSe$_2$ (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19017&quot;&gt;2610.19017v1&lt;/a&gt;&lt;/strong&gt; Topological superconductivity in layered d-wave altermagnetic metals (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19057&quot;&gt;2610.19057v1&lt;/a&gt;&lt;/strong&gt; A Conservative Darcy-Brinkman-Stokes Formulation for PHREEQC-Coupled Reactive Transport with Cell-Based Surface Complexation (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19061&quot;&gt;2610.19061v1&lt;/a&gt;&lt;/strong&gt; Cooperative Boundary Switching of Mesoscopic Real Spectra in a Non-Hermitian Chain Family (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19112&quot;&gt;2610.19112v1&lt;/a&gt;&lt;/strong&gt; Engineering Correlated Transparent Conductors via Metal-Insulator Transition Proximity (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19140&quot;&gt;2610.19140v1&lt;/a&gt;&lt;/strong&gt; Pseudo-relativistic fermions and topological states in zinc-blende semiconductors and their heterostructures (Habilitation thesis) (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19168&quot;&gt;2610.19168v1&lt;/a&gt;&lt;/strong&gt; Symmetry-selected extreme shear compliance in a stable carbon monolayer (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19269&quot;&gt;2610.19269v1&lt;/a&gt;&lt;/strong&gt; Spectral signatures of spin textures and the emergence of a pseudogap (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19276&quot;&gt;2610.19276v1&lt;/a&gt;&lt;/strong&gt; Signatures of symmetry-stabilized Dirac fermions in correlated oxide CaNbO3 thin films (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19284&quot;&gt;2610.19284v1&lt;/a&gt;&lt;/strong&gt; Chern insulator optics (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19334&quot;&gt;2610.19334v1&lt;/a&gt;&lt;/strong&gt; Evidence for hidden order and its potential correlation with electron-hole asymmetry in iridate superlattices (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19370&quot;&gt;2610.19370v1&lt;/a&gt;&lt;/strong&gt; Odd-to-Even-Layer Switch of Spontaneous Excitonic State in $\rm{TiSe_{2}}$ Thin Films (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19383&quot;&gt;2610.19383v1&lt;/a&gt;&lt;/strong&gt; Phase Stability and Anisotropic Superconductivity in Ternary M2B4C2 (M=Ca, Mg) Monolayer (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19406&quot;&gt;2610.19406v1&lt;/a&gt;&lt;/strong&gt; Multiple Superconducting Phases under Pressure for Different Field Directions in UTe2 (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19542&quot;&gt;2610.19542v1&lt;/a&gt;&lt;/strong&gt; Pressure engineering of the excitonic moir&apos;e-potential landscape and exciton-charge interplay in semiconductor moir&apos;e superlattices (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19582&quot;&gt;2610.19582v1&lt;/a&gt;&lt;/strong&gt; Magnetic proximity beyond the interface: Layer-sequence-dependent exchange in WSe$_2$/CrI$_3$ heterostructures (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19713&quot;&gt;2610.19713v1&lt;/a&gt;&lt;/strong&gt; Room-Temperature Metallic 2D Ferromagnetism Stabilized by Quantum Metric (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19727&quot;&gt;2610.19727v1&lt;/a&gt;&lt;/strong&gt; Role of Gd 5d-Au 5d hybridization for the magnetic properties of Au-Al-Gd quasicrystal approximants (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19744&quot;&gt;2610.19744v1&lt;/a&gt;&lt;/strong&gt; Resolving Structural Uncertainty in Stochastic Dynamical Systems via Ensemble-Based Bayesian Inference (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19770&quot;&gt;2610.19770v1&lt;/a&gt;&lt;/strong&gt; Beyond Kitaev exchange: $\Gamma’$-driven magnetism in Ag$_3$LiRh$_2$O$_6$ (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19793&quot;&gt;2610.19793v1&lt;/a&gt;&lt;/strong&gt; Orientation-Dependent Universality of Spin-Transport Fluctuations in Two-Dimensional Altermagnets (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19809&quot;&gt;2610.19809v1&lt;/a&gt;&lt;/strong&gt; Interplay of electric field and electronic correlations in pairing competition in bilayer nickelates (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19816&quot;&gt;2610.19816v1&lt;/a&gt;&lt;/strong&gt; Nonadiabatic dynamics under slow parametric modulation in nonlinear graphene resonators (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19833&quot;&gt;2610.19833v1&lt;/a&gt;&lt;/strong&gt; Magnetic field induced modulation of heat transport in CrPS$_4$ probed by TaIrTe$_4$ transverse Seebeck thermometry (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19842&quot;&gt;2610.19842v1&lt;/a&gt;&lt;/strong&gt; Nonadiabatic polaron dynamics from machine-learned hopping trajectories (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19846&quot;&gt;2610.19846v1&lt;/a&gt;&lt;/strong&gt; A practical route to amorphous solid-state electrolyte structures by hybrid reverse Monte Carlo with foundation potentials (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19851&quot;&gt;2610.19851v1&lt;/a&gt;&lt;/strong&gt; Andreev-reflection spectroscopy of SrPt3P single crystals (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19870&quot;&gt;2610.19870v1&lt;/a&gt;&lt;/strong&gt; Understanding the Mpemba Effect through a Rule of Thumb (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19950&quot;&gt;2610.19950v1&lt;/a&gt;&lt;/strong&gt; Observation of correlations beyond the single-particle picture in fermionic counting statistics (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19995&quot;&gt;2610.19995v1&lt;/a&gt;&lt;/strong&gt; Deep Learning of Phase Transitions for Bilinear-Biquadratic Spin-1 Chains from Correlation Aspects (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20043&quot;&gt;2610.20043v1&lt;/a&gt;&lt;/strong&gt; Dicke model of open-shell atoms with tensor polarizability (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20061&quot;&gt;2610.20061v1&lt;/a&gt;&lt;/strong&gt; Transverse magneto-gyrotropy driven by spin-induced ferroaxiality (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20063&quot;&gt;2610.20063v1&lt;/a&gt;&lt;/strong&gt; Sorption Molecular Dynamics of Point Defects in 2D Materials with a Machine Learning Potential (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20127&quot;&gt;2610.20127v1&lt;/a&gt;&lt;/strong&gt; Identification of carbon-related color centers in hBN by high-resolution ab initio photoluminescence modeling (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20128&quot;&gt;2610.20128v1&lt;/a&gt;&lt;/strong&gt; Disorder-Induced Griffiths like Phase and Charge Localization in Sr2FeRuO6 (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20211&quot;&gt;2610.20211v1&lt;/a&gt;&lt;/strong&gt; High-Frequency Mass Transfer Enabling Over-Limiting Currents in Porous Electrodes (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20216&quot;&gt;2610.20216v1&lt;/a&gt;&lt;/strong&gt; A Topological-Geometrical Descriptor (TGD) for Scalable and Interpretable Modeling of Two-Dimensional Carbon Networks (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20249&quot;&gt;2610.20249v1&lt;/a&gt;&lt;/strong&gt; Bulk superconductivity in quintuple-layer square-planar nickelate La6Ni5O12 (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20268&quot;&gt;2610.20268v1&lt;/a&gt;&lt;/strong&gt; Transport regimes in tunnel ferromagnetic Josephson junctions (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20307&quot;&gt;2610.20307v1&lt;/a&gt;&lt;/strong&gt; Making Weak Interlayer Excitons Absorb: Manipulating the Effective Oscillator Strength via Purcell Engineering of Critical Coupling (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20314&quot;&gt;2610.20314v1&lt;/a&gt;&lt;/strong&gt; Coherent and dissipative coupling of multiple photon-magnon hybrids in a chiral microwave resonator (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20380&quot;&gt;2610.20380v1&lt;/a&gt;&lt;/strong&gt; Designing Hamiltonians with Exactly Flat Higher-Vortexable Bands (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20383&quot;&gt;2610.20383v1&lt;/a&gt;&lt;/strong&gt; Influence of the N&apos;eel vector on the bulk electronic structure of MnTe measured from the $(1 \bar1 00)$ surface (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20434&quot;&gt;2610.20434v1&lt;/a&gt;&lt;/strong&gt; Universal enhancement of the pairing gap in a dilute Fermi superfluid (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20446&quot;&gt;2610.20446v1&lt;/a&gt;&lt;/strong&gt; Large-Tiny Spin-Stripe SDW Order in La$_3$Ni$_2$O$_7$ via $^{139}$La-NQR Spectroscopy: Reconsideration Based on the $Am2m$ Structure (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20454&quot;&gt;2610.20454v1&lt;/a&gt;&lt;/strong&gt; Orbitronics in Zero-dimensional Graphene Nanoflakes via Electrode Coupling (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20455&quot;&gt;2610.20455v1&lt;/a&gt;&lt;/strong&gt; Magnetic Susceptibility of Superconducting Films in the Meissner-London Regime (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20491&quot;&gt;2610.20491v1&lt;/a&gt;&lt;/strong&gt; Testing Replica Symmetry Breaking in the three-dimensional Edwards-Anderson model by using vanishing fields (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20498&quot;&gt;2610.20498v1&lt;/a&gt;&lt;/strong&gt; Structural identification in general crystalline systems via Voronoi cell topology (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20522&quot;&gt;2610.20522v1&lt;/a&gt;&lt;/strong&gt; Anyons at impurities: Fractional charge measurement and “wrong sign” binding (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20523&quot;&gt;2610.20523v1&lt;/a&gt;&lt;/strong&gt; Growth-induced trade-off between polarity, electrical isolation, and structural quality in AlN grown on Si(111) by plasma-assisted molecular beam epitaxy (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20553&quot;&gt;2610.20553v1&lt;/a&gt;&lt;/strong&gt; Metallic electron crystals in rhombohedral graphene as a bridge to twisted WSe$_2$ (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20564&quot;&gt;2610.20564v1&lt;/a&gt;&lt;/strong&gt; Exchange Interactions and Magnon Spectra in bcc Fe(001) Thin Films: A Computational Study (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20569&quot;&gt;2610.20569v1&lt;/a&gt;&lt;/strong&gt; Droplets obstruct Onsager-type solutions of the Ising model in a magnetic field (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20595&quot;&gt;2610.20595v1&lt;/a&gt;&lt;/strong&gt; Landau quantization of $C_3$ high-fold fermions in honeycomb lattices (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20605&quot;&gt;2610.20605v1&lt;/a&gt;&lt;/strong&gt; Nodal nematic superconductivity in moir&apos;e graphene (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18875&quot;&gt;2610.18875v1&lt;/a&gt;&lt;/strong&gt; A Boson-informed neural network for Ground States of Many-Body Schr&quot;{o}dinger equations (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18892&quot;&gt;2610.18892v1&lt;/a&gt;&lt;/strong&gt; Two-Species Boltzmann–Kac Kinetics with Matsumoto–Yor Nonlinear Collisions: Conserved Energy and Conic Equilibria (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18908&quot;&gt;2610.18908v1&lt;/a&gt;&lt;/strong&gt; Supercell-enabled inverse design of boundary-state dispersion for group-velocity control in pseudomagnetic phononic crystals (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18953&quot;&gt;2610.18953v1&lt;/a&gt;&lt;/strong&gt; Invertible subalgebras for chiral semion topological order (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18954&quot;&gt;2610.18954v1&lt;/a&gt;&lt;/strong&gt; Optimal Disorder Strength for Approximate Unitary $k$-Designs in Spin Chains (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.18970&quot;&gt;2610.18970v1&lt;/a&gt;&lt;/strong&gt; Programmable Polaron Models and Tomography in Trapped-Ion Quantum Simulators (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19004&quot;&gt;2610.19004v1&lt;/a&gt;&lt;/strong&gt; Anomalies, higher symmetries, and homotopy theory I: crossed precosheaves and a nonabelian Cech construction (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19219&quot;&gt;2610.19219v1&lt;/a&gt;&lt;/strong&gt; Selective Control and Imaging of Higgs and Goldstone Modes with a Quantum Simulator (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19286&quot;&gt;2610.19286v1&lt;/a&gt;&lt;/strong&gt; Mutual Information of Measurement in Conformal Field Theories (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19487&quot;&gt;2610.19487v1&lt;/a&gt;&lt;/strong&gt; How Long Is the Coast of a Neuron? Resolution-Dependent Interaction Order and Computational Capacity (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19577&quot;&gt;2610.19577v1&lt;/a&gt;&lt;/strong&gt; Two-Way Coupled Dynamics of Quantized Vortex Bundle Formation in Spatially Periodic Normal-Fluid Turbulence (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19676&quot;&gt;2610.19676v1&lt;/a&gt;&lt;/strong&gt; Dynamical Decoupling of Nonclassical States in a Biased-Noise Spin Qudit (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19904&quot;&gt;2610.19904v1&lt;/a&gt;&lt;/strong&gt; Single and coupled quantum van der Pol oscillators: Wigner-function dynamics, exact qutrit solutions, and synchronization (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19919&quot;&gt;2610.19919v1&lt;/a&gt;&lt;/strong&gt; Beyond DFT electronic band structures via dual-space orbital learning (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19923&quot;&gt;2610.19923v1&lt;/a&gt;&lt;/strong&gt; Majorana Edge Modes Reshape Kibble-Zurek Scaling in Kitaev Honeycomb Ribbons (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.19967&quot;&gt;2610.19967v1&lt;/a&gt;&lt;/strong&gt; High-Harmonic Generation Probes Quantum Nuclear Fluctuations in Liquid Water (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20103&quot;&gt;2610.20103v1&lt;/a&gt;&lt;/strong&gt; Polaritonic self-hybridized critical coupling by Brillouin zone folding induced quasi-bound states in the continuum in bulk WS2 metasurfaces (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20130&quot;&gt;2610.20130v1&lt;/a&gt;&lt;/strong&gt; Near-field contributions to cavity-mediated radiative heat transfer (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.20147&quot;&gt;2610.20147v1&lt;/a&gt;&lt;/strong&gt; Online training of Echo State Networks to predict chaotic dynamical systems (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;hr /&gt;
-&lt;p&gt;10/14&lt;/p&gt;
-
-&lt;ol&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/jj8p-zmw2&quot;&gt;jj8p-zmw2&lt;/a&gt;&lt;/strong&gt; Far-from-Equilibrium Thermodynamics of Non-Abelian Thermal States (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/qpsf-nlp9&quot;&gt;qpsf-nlp9&lt;/a&gt;&lt;/strong&gt; Multipartite Mixed-Species Entanglement over a Quantum Network (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/qygr-6xcg&quot;&gt;qygr-6xcg&lt;/a&gt;&lt;/strong&gt; Photon-Statistics Time Delay in Quantum Attosecond Photoelectron Interferometry (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/wx56-plcm&quot;&gt;wx56-plcm&lt;/a&gt;&lt;/strong&gt; High-Performance Quantum Frequency Conversion from Ultraviolet to Telecom Band (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/x4f8-pfj2&quot;&gt;x4f8-pfj2&lt;/a&gt;&lt;/strong&gt; Magnon Kerr Effect in a Magnetic Thin Film Strongly Coupled to a Microwave Resonator (PRL)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/Physics.19.133&quot;&gt;Physics.19.133&lt;/a&gt;&lt;/strong&gt; Quantum Probability Requires Probability (P)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/Physics.19.s125&quot;&gt;Physics.19.s125&lt;/a&gt;&lt;/strong&gt; Time Delay Probes Quantum Light (P)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/lb3n-qply&quot;&gt;lb3n-qply&lt;/a&gt;&lt;/strong&gt; Quantum sensing in the presence of pulse errors and qubit leakage (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/p5d3-l7mt&quot;&gt;p5d3-l7mt&lt;/a&gt;&lt;/strong&gt; Observable scaling hierarchies in multiphoton dissipative quantum sensing (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/fn1m-wn2b&quot;&gt;fn1m-wn2b&lt;/a&gt;&lt;/strong&gt; Quantitative study of sustained focus in large language models via repetitive deterministic prediction tasks (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/wsl6-bjb7&quot;&gt;wsl6-bjb7&lt;/a&gt;&lt;/strong&gt; Unified geometric formalism for dissipation and its fluctuations in finite-time microscopic heat engines (PRR)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://link.aps.org/doi/10.1103/6kv2-kbnx&quot;&gt;6kv2-kbnx&lt;/a&gt;&lt;/strong&gt; Mesoscopic viscous-to-elastic transition as a signature of aging of biomolecular condensates (PRRL)&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;hr /&gt;
-&lt;p&gt;10/12&lt;/p&gt;
-
-&lt;ol&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12511&quot;&gt;2610.12511v1&lt;/a&gt;&lt;/strong&gt; Spinodal-controlled freeze-out and nucleation at the first-order superfluid-supersolid transition of a dipolar gas (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12555&quot;&gt;2610.12555v1&lt;/a&gt;&lt;/strong&gt; Flat-band quantum geometry from embedded quench dynamics (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12557&quot;&gt;2610.12557v1&lt;/a&gt;&lt;/strong&gt; Frustrated Topological Orbital Magnetism (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12563&quot;&gt;2610.12563v1&lt;/a&gt;&lt;/strong&gt; Enhanced Coulomb pseudopotentials in high-pressure hydrides from first principles (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12573&quot;&gt;2610.12573v1&lt;/a&gt;&lt;/strong&gt; Odd-parity surface magnetism in a Kondo insulator (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12645&quot;&gt;2610.12645v1&lt;/a&gt;&lt;/strong&gt; Search for free non-Abelian anyons in paired composite-fermion states (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12652&quot;&gt;2610.12652v1&lt;/a&gt;&lt;/strong&gt; Entropy Production in Mesoscopic Electronic Transport Beyond Weak-Coupling (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12714&quot;&gt;2610.12714v1&lt;/a&gt;&lt;/strong&gt; Electron binding by charge disorder surrounding gapped bilayer graphene (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12726&quot;&gt;2610.12726v1&lt;/a&gt;&lt;/strong&gt; Homogeneous to multi-scale inhomogeneous complex magnetism in Ba3LnRu2O9 (Ln = Gd, Ho), Revealed by muSR and Machine-Learned Muon-Site Calculations (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12746&quot;&gt;2610.12746v1&lt;/a&gt;&lt;/strong&gt; The quantum geometry of the chemical bond (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12749&quot;&gt;2610.12749v1&lt;/a&gt;&lt;/strong&gt; Corrugated Niobene: Stability, Mechanical and Electronic Properties from First-Principles Calculations (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12753&quot;&gt;2610.12753v1&lt;/a&gt;&lt;/strong&gt; Nonlocal Josephson coupling and current redistribution in a large-area graphene multiterminal Josephson junction (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12791&quot;&gt;2610.12791v1&lt;/a&gt;&lt;/strong&gt; Realizing Two-Dimensional Altermagnets with 100% Spin Polarization along the [110] Direction in Ambidentate-Ligand Based Square Organometallic Lattices (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12798&quot;&gt;2610.12798v1&lt;/a&gt;&lt;/strong&gt; Quadratic XY-anisotropy correction to the spontaneous staggered magnetization of the gapped XYZ spin-$1/2$ chain (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12799&quot;&gt;2610.12799v1&lt;/a&gt;&lt;/strong&gt; Drude, Where’s My Charge? End-to-End Learning of Polarizable Drude Force Fields for Polymer Electrolytes (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12840&quot;&gt;2610.12840v1&lt;/a&gt;&lt;/strong&gt; Ground-State Phase Diagram of the Effective Model with Antiferromagnetic Nearest-Neighbor and Ferromagnetic Next-Nearest-Neighbor Interactions in 1/1 Periodic Approximants to Icosahedral Quasicrystals (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12892&quot;&gt;2610.12892v1&lt;/a&gt;&lt;/strong&gt; Room-temperature ferroelectric p-wave magnet (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12925&quot;&gt;2610.12925v1&lt;/a&gt;&lt;/strong&gt; Symmetry-Enforced Topology and Van Hove Saddle Points in Hexagonal TiAs (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12956&quot;&gt;2610.12956v1&lt;/a&gt;&lt;/strong&gt; Vacuum-field-mediated Landau-level reconstruction in a cavity-coupled two-dimensional electron gas (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12965&quot;&gt;2610.12965v1&lt;/a&gt;&lt;/strong&gt; High-Throughput Discovery of Chiral Carbon-Boron Semimetals with Weyl Topology and Phonon-Mediated Superconductivity (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12996&quot;&gt;2610.12996v1&lt;/a&gt;&lt;/strong&gt; Real-Time Relaxation Dynamics of Dark Excitons in Mirror-Symmetric Monolayers (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13009&quot;&gt;2610.13009v1&lt;/a&gt;&lt;/strong&gt; Odd-Parity Crystalline Electric Field and Multipoles in Icosahedral Quasicrystal and Approximant: Magnetic Toroidal and Electric Dipoles in Ce-Based Systems (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13017&quot;&gt;2610.13017v1&lt;/a&gt;&lt;/strong&gt; Parity-Anomalous Hall Response of Chiral Lifshitz Fermions (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13084&quot;&gt;2610.13084v1&lt;/a&gt;&lt;/strong&gt; Evolution and breakdown of chiral anomaly in Weyl semiconductor tellurium (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13107&quot;&gt;2610.13107v1&lt;/a&gt;&lt;/strong&gt; Role of composition-tuned disorder on magnetic exchange interactions in NiRuMnGa (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13115&quot;&gt;2610.13115v1&lt;/a&gt;&lt;/strong&gt; Assessing quantitative phase reliability in electron ptychography using a twisted trilayer WS2 thickness staircase (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13124&quot;&gt;2610.13124v1&lt;/a&gt;&lt;/strong&gt; Electron- and hole-doped superconductivity in two-dimensional electride ZrX$_2$ (X = Cl, Br, I) (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13149&quot;&gt;2610.13149v1&lt;/a&gt;&lt;/strong&gt; Orbital transfer reveals material-selective structure in Rydberg excitons (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13169&quot;&gt;2610.13169v1&lt;/a&gt;&lt;/strong&gt; Imbibition dynamics under dissolution-driven fluid thickening (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13193&quot;&gt;2610.13193v1&lt;/a&gt;&lt;/strong&gt; Equal-Spin local and nonlocal Andreev reflection in altermagnet/superconductor/altermagnet junction (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13196&quot;&gt;2610.13196v1&lt;/a&gt;&lt;/strong&gt; Graphene double quantum dot as a solid-state two-level system in the THz range (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13246&quot;&gt;2610.13246v1&lt;/a&gt;&lt;/strong&gt; Theory of exciton-exciton interactions in crystalline systems (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13251&quot;&gt;2610.13251v1&lt;/a&gt;&lt;/strong&gt; Ultrafast laser-stimulated field emission from a metal: a non-equilibrium Green’s functions approach (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13342&quot;&gt;2610.13342v1&lt;/a&gt;&lt;/strong&gt; Atomic Edge Resonators Flatten Phonon Bands in Biphenylene Nanoribbons (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13346&quot;&gt;2610.13346v1&lt;/a&gt;&lt;/strong&gt; Interplay of disorder and spin liquid physics in the triangular-lattice antiferromagnet YbZn2GaO5 (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13400&quot;&gt;2610.13400v1&lt;/a&gt;&lt;/strong&gt; Quantitative Eshelby stability: local and finite-shape theory through AI-assisted mechanics (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13410&quot;&gt;2610.13410v1&lt;/a&gt;&lt;/strong&gt; The Stone-Wales trefoil: a new topological defect in graphene (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13420&quot;&gt;2610.13420v1&lt;/a&gt;&lt;/strong&gt; Predicting Nanofabrication Variance: A Conditional Diffusion Model (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13444&quot;&gt;2610.13444v1&lt;/a&gt;&lt;/strong&gt; Magnetic-field-induced detwinning of orientational domains in altermagnet $\alpha$-MnTe: A single-crystal neutron diffraction study (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13493&quot;&gt;2610.13493v1&lt;/a&gt;&lt;/strong&gt; Controlling the Atomic Reconstruction in Twisted MoSe$_2$/WSe$_2$ with a Monolayer hBN Spacer (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13499&quot;&gt;2610.13499v1&lt;/a&gt;&lt;/strong&gt; The effects of non-stoichiometric lattice structure and secondary phase {\alpha}-Fe2O3 on modifying the magnetic, electrical, and magneto-electric properties of Eu doped BaFe12O19 hexaferrite (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13519&quot;&gt;2610.13519v1&lt;/a&gt;&lt;/strong&gt; Latin squares as a model of perfect mixing of high-entropy alloys (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13523&quot;&gt;2610.13523v1&lt;/a&gt;&lt;/strong&gt; How Fluctuations Control Chiral Symmetry Breaking in Reacting Mixtures of Chiral Molecules (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13542&quot;&gt;2610.13542v1&lt;/a&gt;&lt;/strong&gt; Giant geometric nonlinear transport in inhomogeneously strained Bi$_2$Se$_3$ single crystalline slabs (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13584&quot;&gt;2610.13584v1&lt;/a&gt;&lt;/strong&gt; Altermagnetic Control of Charge-4e Superconductivity (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13619&quot;&gt;2610.13619v1&lt;/a&gt;&lt;/strong&gt; Ferroelectric Domain-Wall Motion, Stability, and Frequency Responses under Different Screening-Charge Conservation Laws (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13638&quot;&gt;2610.13638v1&lt;/a&gt;&lt;/strong&gt; Parametric Glassiness in Graphene-based Electronic L&apos;evy Glass (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13666&quot;&gt;2610.13666v1&lt;/a&gt;&lt;/strong&gt; A new approach to the Kondo effect: sophomore’s dream function and Lee-Yang zeros (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13748&quot;&gt;2610.13748v1&lt;/a&gt;&lt;/strong&gt; Arrested phase separation and amorphous patterns in charged binary fluids (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13795&quot;&gt;2610.13795v1&lt;/a&gt;&lt;/strong&gt; Improved screening of doped ZrO$_2$ catalysts for CO$_2$ hydrogenation from graph-based machine learning (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13802&quot;&gt;2610.13802v1&lt;/a&gt;&lt;/strong&gt; Replica Transition at Measurement-Altered Ising Criticality (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13825&quot;&gt;2610.13825v1&lt;/a&gt;&lt;/strong&gt; Phononic Frequency Combs in Twisted Bilayer Transition Metal Dichalcogenide Heterostructures from First Principles (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13859&quot;&gt;2610.13859v1&lt;/a&gt;&lt;/strong&gt; Doubly Metastable Synthesis for Accelerated Quantum Materials Discovery (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.10710&quot;&gt;2610.10710v1&lt;/a&gt;&lt;/strong&gt; Cooper Instability of a Magnetic Wigner Crystal (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12560&quot;&gt;2610.12560v1&lt;/a&gt;&lt;/strong&gt; Quantum limit to transparency (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12578&quot;&gt;2610.12578v1&lt;/a&gt;&lt;/strong&gt; Separating Field–Camp Alignment from Structural Balance in a Frustrated Random-Field Ising Model of Social Networks (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12579&quot;&gt;2610.12579v1&lt;/a&gt;&lt;/strong&gt; Correlated Pair Creation with Positive- and Negative-Frequency Oscillators in a Trapped-Ion Quantum Simulator (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12597&quot;&gt;2610.12597v1&lt;/a&gt;&lt;/strong&gt; Error correction and quantum information spreading on sparse random graphs (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12607&quot;&gt;2610.12607v1&lt;/a&gt;&lt;/strong&gt; Dissipative Majorana Chain—Anomalies and Non-Invertible Symmetries (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12653&quot;&gt;2610.12653v1&lt;/a&gt;&lt;/strong&gt; Tropical QFT and the sine-Gordon model (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12800&quot;&gt;2610.12800v1&lt;/a&gt;&lt;/strong&gt; Analog quantum simulation of Shastry-Sutherland Ising materials (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12900&quot;&gt;2610.12900v1&lt;/a&gt;&lt;/strong&gt; Alter-excitons in Altermagnets: Symmetry, Splitting and Dispersion (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.12929&quot;&gt;2610.12929v1&lt;/a&gt;&lt;/strong&gt; An Instability of the Quantum Markov Length (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13033&quot;&gt;2610.13033v1&lt;/a&gt;&lt;/strong&gt; When irrelevance governs: dissipation-regression scaling in open quantum criticality (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13233&quot;&gt;2610.13233v1&lt;/a&gt;&lt;/strong&gt; Percolation of Data Constraints and Reorganization of Boolean Function States in Parity Learning (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13250&quot;&gt;2610.13250v1&lt;/a&gt;&lt;/strong&gt; Zak Phase Quantization without Global Symmetry through Destructive Interference (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13417&quot;&gt;2610.13417v1&lt;/a&gt;&lt;/strong&gt; Modelling Josephson Junctions with Boundary Conditions: Towards High-Fidelity Models for Superconducting Qubits (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13538&quot;&gt;2610.13538v1&lt;/a&gt;&lt;/strong&gt; Aubry-Andr&apos;e transition in photonic time quasicrystals (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13582&quot;&gt;2610.13582v1&lt;/a&gt;&lt;/strong&gt; Efficient Transport Networks through Edge Pruning by Relative Resistance (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13614&quot;&gt;2610.13614v1&lt;/a&gt;&lt;/strong&gt; Some remarks on the connection between generative diffusion and optimal transport (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13621&quot;&gt;2610.13621v1&lt;/a&gt;&lt;/strong&gt; Encoding Matters: A Qubit-Efficient Reformulation for Quantum Resilient Routing (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13727&quot;&gt;2610.13727v1&lt;/a&gt;&lt;/strong&gt; Anomaly induced transport in holographic superconductors (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13784&quot;&gt;2610.13784v1&lt;/a&gt;&lt;/strong&gt; Locality-Preparation Time Tradeoffs in Dissipative Quantum Systems (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://arxiv.org/abs/2610.13946&quot;&gt;2610.13946v1&lt;/a&gt;&lt;/strong&gt; An entangling Hubbard quasiparticle collider on a digital quantum processor (arXiv)&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ol&gt;
-
-
- &lt;/details&gt;
-
-&lt;style&gt;
-  details {
-    margin: 10px 0;
-  }
-  summary {
-    cursor: pointer;
-  }
-
-
-&lt;/style&gt;
-
-&lt;script&gt;
-    // MathJax 설정: $ 기호로도 인라인 수식 허용하게 만들기
-    window.MathJax = {
-      tex: { inlineMath: [[&apos;$&apos;,&apos;$&apos;], [&apos;\\(&apos;,&apos;\\)&apos;]] }
-    };
-
-    // MathJax 먼저 로드 (제일 위에!)
-    const mathjaxScript = document.createElement(&apos;script&apos;);
-    mathjaxScript.src = &apos;https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js&apos;;
-    mathjaxScript.async = true;
-    document.head.appendChild(mathjaxScript);
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  // Wait for the DOM to be fully loaded
-  document.addEventListener(&apos;DOMContentLoaded&apos;, () =&gt; {
-    const details = document.getElementById(&apos;myDetails&apos;);
-
-    // Restore the state from localStorage
-    if (localStorage.getItem(&apos;detailsOpen&apos;) === &apos;true&apos;) {
-      details.setAttribute(&apos;open&apos;, &apos;&apos;);
-    }
-    
-    // Save the state when the details element is toggled
-    details.addEventListener(&apos;toggle&apos;, () =&gt; {
-      localStorage.setItem(&apos;detailsOpen&apos;, details.open);
-    });
-  });
-&lt;/script&gt;
-
-</description>
-        <pubDate>Mon, 12 Oct 2026 09:16:27 +0900</pubDate>
-        <link>http://jinhong-park.github.io/arxiv/2026/10/Oct2weeks</link>
-        <guid isPermaLink="true">http://jinhong-park.github.io/arxiv/2026/10/Oct2weeks</guid>
         
         
         <category>2026oct</category>
