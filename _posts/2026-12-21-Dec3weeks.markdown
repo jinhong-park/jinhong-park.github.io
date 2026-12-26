@@ -11,8 +11,107 @@ categories: 2026dec
 ===Qwen & Hermes' pick===
 
 
+**Pick from 2026-12-21 (Dec 3 week 2026, entries 12/21–12/25)**
+
+**Score:** 9.5/10 — **Topological + Magnon + Theoretical + Skyrmion + Altermagnet**. This is my reading-priority score based on your interests.
+
+**Title:** Spin-wave-driven skyrmions in *d*-wave altermagnets  
+**ID:** [arXiv:2612.38471v2](https://arxiv.org/html/2612.38471v2)  
+**Authors:** Minghao Cong, Nicolai Timon Bechler, Jilei Chen, Haiming Yu, Sai Li, Jan Masell, Weisheng Zhao  
+**Date:** 12/24 collection entry (submitted 23 December 2026, revised 24 December 2026).  
+**Status:** The collection lists [v1](https://arxiv.org/abs/2612.38471v1). This pick follows [preprint v2](https://arxiv.org/abs/2612.38471v2).  
+**Full text:** [PDF, preprint v2](https://arxiv.org/pdf/2612.38471v2)
+
+**why this pick?**
+
+Last week, a coherent phonon reversed the energy ordering of two magnon branches every half cycle. This week, keep the drive fixed and watch a skyrmion move away from the spin-wave source. It drifts to one side, goes straight for an instant, then drifts the other way. How can two waves that both grow weaker make the skyrmion change course?
+
+**1. Keyword matching across the six interests**
+
+| Interest | How this paper connects |
+|:---|:---|
+| **Topological** | The two sublattice spin textures have opposite winding numbers. Their gyrotropic forces cancel. |
+| **Magnon** | Two spin-wave branches transfer opposite transverse momenta to the skyrmion. |
+| **Phonon** | A linearly polarized magnetic field drives the waves. The model omits lattice vibrations. |
+| **Theoretical** | The authors combine linear spin-wave theory, the Thiele equation, and micromagnetic simulations. |
+| **Skyrmion** | The local Hall angle tracks the direction of motion of a single Néel skyrmion. |
+| **Altermagnet** | A 90° rotation interchanges the stiff and soft exchange axes of the two sublattices. |
+
+I would keep two cancellations separate. The opposite windings cancel the gyrotropic terms throughout the motion. The sideways forces from magnon scattering can still differ in magnitude. Along a principal axis, they balance at one particular distance from the source. [Fig. 1](https://arxiv.org/pdf/2612.38471v2#page=1) · [Eqs. (7)–(8)](https://arxiv.org/pdf/2612.38471v2#page=3)
+
+**2. Why this over other candidates?**
+
+| Paper | Matching interests | Assessment |
+|:---|:---|:---|
+| **2612.38471 — this week's pick** | **Topological · Magnon · Theoretical · Skyrmion · Altermagnet** | You can read the competition between two magnon branches from the bend in a single skyrmion trajectory. |
+| [2612.37949 — First-Gap Magnon Topology in Ferromagnetic Skyrmion Crystals](https://arxiv.org/abs/2612.37949) | Topological · Magnon · Theoretical · Skyrmion | My closest alternative. Lowering the field can reverse magnon edge propagation while the skyrmion density and topological charge stay fixed. |
+| [2612.40724 — Spin waves, spin-lattice coupling and chirality in altermagnetic MnTe](https://arxiv.org/abs/2612.40724) | Altermagnet · Magnon · Phonon | A Raman study that attributes an extra peak to a magnon and a phonon carrying opposite momenta. |
+| [2612.40403 — Fractional-power magnon damping in altermagnetic Fermi liquids](https://arxiv.org/abs/2612.40403) | Altermagnet · Magnon · Theoretical | The authors show how the order of a node on the Fermi surface sets the power law for magnon damping. |
+
+**Selection criterion**
+
+I gave the most weight to how the five interests fit together. In the skyrmion crystal paper, the texture shapes the magnon bands. Here the magnons move the texture, and the crystal symmetry tells you which way it will turn. That makes the Hall angle a particularly useful quantity to follow.
+
+**3. Physical insights from this paper**
+
+- **Start without the skyrmion.** Both sublattices have the same Gilbert damping. Along a principal axis, the faster spin wave travels farther before its amplitude falls by the same fraction. At 45°, the two decay lengths coincide. [Fig. 2](https://arxiv.org/pdf/2612.38471v2#page=2)
+- **Put the skyrmion back.** Each branch exerts a sideways force proportional to its local intensity times its transverse scattering cross section. The branch that starts with the larger force can lose out downstream if it decays faster. [Eq. (8)](https://arxiv.org/pdf/2612.38471v2#page=3)
+- **Rotate the crystal.** To first order in the exchange anisotropy, the transverse velocity varies as cos(2φ). Rotating the crystal by 90° reverses the sideways drift. At 45° the skyrmion travels straight. [Fig. 3(b)](https://arxiv.org/pdf/2612.38471v2#page=3)
+- **Find the common crossing.** In the simulations at φ = 0°, increasing the exchange anisotropy steepens the Hall-angle curves. For all the nonzero anisotropies shown, the curves cross zero near **230 nm**. The skyrmion keeps moving forward through that point. [Fig. 4(a) and Eq. (14)](https://arxiv.org/pdf/2612.38471v2#page=4)
+
+I would trust the predicted angular dependence more than the absolute speed. The Thiele calculation captures the symmetry, but its velocities differ from the simulations by up to about 40%. The authors trace this uncertainty to the force approximation and the extraction of scattering cross sections. [Discussion](https://arxiv.org/pdf/2612.38471v2#page=4)
+
+**Questions to explore while reading — my interpretation**
+
+Could you tune the two branches' initial intensities with the source polarization and move the zero crossing? If a coherent phonon modulated the exchange anisotropy, would the Hall-angle slope oscillate while the crossing stayed put? I would start with Eq. (14) and ask which other parameters the phonon might change.
+
+**TL;DR**
+
+> My pick for **Magnons × Skyrmions × Altermagnetism**. Start with the shared zero in Fig. 4(a), then go back to Fig. 2 and ask which spin wave survives farther from the source. [Read the full preprint](https://arxiv.org/pdf/2612.38471v2).
+
+
+
+
+
 ===This week's pick===
 
+Score : 40761
+
+**[2612.39930v1](https://arxiv.org/abs/2612.39930)** Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase (arXiv)
+
+
+
+Score : 27580
+
+**[2612.37747v1](https://arxiv.org/abs/2612.37747)** The Non-Abelian Quantum Geometry of the Intrinsic Spin Hall Effect (arXiv)
+
+
+Score : 26283
+
+**[2612.38279v1](https://arxiv.org/abs/2612.38279)** A Semiclassical theory of Quantum Geometry induced Third-order Anomalous Thermal Hall effect (arXiv)
+
+
+Score : 23758
+
+**[3r91-nhyg](http://link.aps.org/doi/10.1103/3r91-nhyg)** Spin Dynamics from Atomistic Quantum Simulations (PRL)
+
+Score : 23132
+
+**[2612.39020v1](https://arxiv.org/abs/2612.39020)** Boundary interactions in bilayer fractional quantum Hall systems from a doubled Nappi-Witten Chern-Simons Theory (arXiv)
+
+
+Score : 22724
+
+**[2612.34505v1](https://arxiv.org/abs/2612.34505)** High-Harmonic Electrically Driven Spin Resonance by Quantum Spin Torques (arXiv)
+
+Score : 22517
+
+**[2612.36731v1](https://arxiv.org/abs/2612.36731)** Spin control and tunnel-sign engineering in vertically-stacked germanium quantum dots (arXiv)
+
+
+Score : 22117
+
+**[2612.36667v1](https://arxiv.org/abs/2612.36667)** Valley-balanced reentrant integer quantum Hall effect in bilayer graphene (arXiv)
 
 
 <details id="myDetails">
@@ -40,7 +139,6 @@ categories: 2026dec
 
 1. **[ybwy-f53n](http://link.aps.org/doi/10.1103/ybwy-f53n)** Stripe-Tuned Superconductivity in Single-Flavor Metals with Nontrivial Quantum Geometry (PRL)
 
-1. **[3r91-nhyg](http://link.aps.org/doi/10.1103/3r91-nhyg)** Spin Dynamics from Atomistic Quantum Simulations (PRL)
 
 1. **[tq6k-wy73](http://link.aps.org/doi/10.1103/tq6k-wy73)** Magnetic Order, Magnons, and Crystal Fields in van der Waals CeSiI (PRL)
 
@@ -63,7 +161,6 @@ categories: 2026dec
 
 1. **[2612.39868v1](https://arxiv.org/abs/2612.39868)** The shape of rare charge fluctuations in quantum ground states (arXiv)
 
-1. **[2612.39930v1](https://arxiv.org/abs/2612.39930)** Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase (arXiv)
 
 1. **[2612.39989v1](https://arxiv.org/abs/2612.39989)** Non-monotonic Anomalous Hall Scaling and Anisotropic Magneto-transport in Textured Films of Noncollinear Antiferromagnetic Mn3SnN (arXiv)
 
@@ -298,7 +395,6 @@ categories: 2026dec
 
 1. **[2612.38274v1](https://arxiv.org/abs/2612.38274)** Stochastic atomistic spin dynamics with nonlocal Gilbert damping: application to skyrmion and skyrmionium dynamics (arXiv)
 
-1. **[2612.38279v1](https://arxiv.org/abs/2612.38279)** A Semiclassical theory of Quantum Geometry induced Third-order Anomalous Thermal Hall effect (arXiv)
 
 1. **[2612.38283v1](https://arxiv.org/abs/2612.38283)** Overcoming Stochastic Flux Trapping in Superconducting Circuits (arXiv)
 
@@ -370,7 +466,6 @@ categories: 2026dec
 
 1. **[2612.38986v1](https://arxiv.org/abs/2612.38986)** All-electron reconstruction for multireference calculations in plane-wave DFT (arXiv)
 
-1. **[2612.39020v1](https://arxiv.org/abs/2612.39020)** Boundary interactions in bilayer fractional quantum Hall systems from a doubled Nappi-Witten Chern-Simons Theory (arXiv)
 
 1. **[2612.39047v1](https://arxiv.org/abs/2612.39047)** Odd-parity chiral magnons probed by circularly polarized x-rays (arXiv)
 
@@ -626,15 +721,12 @@ categories: 2026dec
 
 1. **[2612.36614v1](https://arxiv.org/abs/2612.36614)** Exchange-symmetry obstructs detection of time-reversal breaking from density - why a bad measurement apparatus can be advantageous (arXiv)
 
-1. **[2612.36667v1](https://arxiv.org/abs/2612.36667)** Valley-balanced reentrant integer quantum Hall effect in bilayer graphene (arXiv)
-
 1. **[2612.36697v1](https://arxiv.org/abs/2612.36697)** Thermoelectric Transport of Doped Dirac Electrons Close to Merging in Organic Conductor $\alpha$-(STF)$_2$I$_3$ (arXiv)
 
 1. **[2612.36703v1](https://arxiv.org/abs/2612.36703)** Harmonic signatures of altermagnetic bond order in the planar Hall effect at a topological insulator--altermagnet interface (arXiv)
 
 1. **[2612.36717v1](https://arxiv.org/abs/2612.36717)** Dynamical transitions between scattering and bound states of magnons driven by complex interactions (arXiv)
 
-1. **[2612.36731v1](https://arxiv.org/abs/2612.36731)** Spin control and tunnel-sign engineering in vertically-stacked germanium quantum dots (arXiv)
 
 1. **[2612.36732v1](https://arxiv.org/abs/2612.36732)** Electrostatic limits of label-free optical biosensing with interlayer excitons in van der Waals heterobilayers (arXiv)
 
@@ -696,7 +788,6 @@ categories: 2026dec
 
 1. **[2612.37745v1](https://arxiv.org/abs/2612.37745)** Learning to Control Topological Correlations in Superconducting Neural Fields (arXiv)
 
-1. **[2612.37747v1](https://arxiv.org/abs/2612.37747)** The Non-Abelian Quantum Geometry of the Intrinsic Spin Hall Effect (arXiv)
 
 1. **[2609.37596v3](https://arxiv.org/abs/2609.37596)** Bias-field and nitrogen-isotope dependence of nitrogen-vacancy ensemble coherence: a semiclassical spin-bath analysis for diamond magnetometry (arXiv)
 
@@ -978,7 +1069,6 @@ categories: 2026dec
 
 1. **[2612.34490v1](https://arxiv.org/abs/2612.34490)** Data-Driven Adaptive Multi-Fidelity Free Energy Modeling for Polymeric Phase Diagram Prediction (arXiv)
 
-1. **[2612.34505v1](https://arxiv.org/abs/2612.34505)** High-Harmonic Electrically Driven Spin Resonance by Quantum Spin Torques (arXiv)
 
 1. **[2612.34524v1](https://arxiv.org/abs/2612.34524)** Topological band crossings across the Curie transition in the kagome Weyl semimetal Co3Sn2S2 (arXiv)
 
